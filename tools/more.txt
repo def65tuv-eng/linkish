@@ -1,0 +1,197 @@
+# 問題番号ごとの追加分（sentences.txt の外れ3つの後ろに足す。順番を変えると過去の記録とずれるので、足すときは各番号の最後に）
+# * 人の聞き分け（出題にも使う）  ~ 人の聞き分け（解説だけ）  + 似ている音（出題にも使う）
+1
+*What are we going to do?|ワラウィ ガナ ドゥ|私たち、どうする？
+*What's he going to do?|ワッツィ ガナ ドゥ|彼、どうするつもり？
+*What's she going to do?|ワッツ シ ガナ ドゥ|彼女、どうするつもり？
+2
+*I'll get her.|アイゥ ゲラ|彼女を呼んでくるよ。
+*He'll get it.|ヒゥ ゲリッ|彼が出るよ。
+*She'll get it.|シゥ ゲリッ|彼女が出るよ。
+3
+~He's not a big eater.|ヒーズ ナラ ビッ ギーラ|彼はあまり食べないよ。
+~She's not a big eater.|シーズ ナラ ビッ ギーラ|彼女はあまり食べないよ。
+~You're not a big eater.|ユア ナラ ビッ ギーラ|あなたはあまり食べないね。
++It's not a big meal.|イッツ ナラ ビッ ミーゥ|たいした量の食事じゃないよ。
+4
+*Put them on the table.|プッ ゼモン ザ テイボゥ|それ全部、テーブルに置いて。
+*Put him on the phone.|プリモン ザ フォウン|彼に電話を代わって。
+*Put her on the phone.|プラロン ザ フォウン|彼女に電話を代わって。
+5
+*I thought about him a lot.|アイ ソーラバウリマ ラッ|彼のこと、すごく考えたよ。
+*I thought about her a lot.|アイ ソーラバウラ ラッ|彼女のこと、すごく考えたよ。
+*He thought about it a lot.|ヒ ソーラバウリラ ラッ|彼、そのことをすごく考えたよ。
+6
+~You look beautiful today.|ユ ルッ ビューリフォゥ トゥデイ|あなた、今日きれいだね。
+~She looks beautiful today.|シ ルックス ビューリフォゥ トゥデイ|彼女、今日きれいだね。
+~He looks beautiful today.|ヒ ルックス ビューリフォゥ トゥデイ|彼、今日きれいだね。
+7
+*Can you get a glass of water?|ケニュ ゲラ グラサ ワーラ|お水を1杯持ってきてくれる？
+*Can he get a glass of water?|ケニ ゲラ グラサ ワーラ|彼にお水を1杯もらえる？
+*Can she get a glass of water?|ケン シ ゲラ グラサ ワーラ|彼女にお水を1杯もらえる？
+8
+*She's better at it than me.|シーズ ベラ ラリッ ザン ミ|彼女は私よりうまいよ。
+*You're better at it than me.|ユア ベラ ラリッ ザン ミ|あなたは私よりうまいよ。
+*He's better at it than her.|ヒーズ ベラ ラリッ ザナ|彼は彼女よりうまいよ。
+9
+~Can you wait a minute?|ケニュ ウェイラ ミニッ|あなた、ちょっと待てる？
+~Can he wait a minute?|ケニ ウェイラ ミニッ|彼、ちょっと待てる？
+~Can she wait a minute?|ケン シ ウェイラ ミニッ|彼女、ちょっと待てる？
+10
+~Did you eat out tonight?|ディジュ イーラウッ トゥナイッ|あなた、今夜は外で食べたの？
+~Did he eat out tonight?|ディディ イーラウッ トゥナイッ|彼、今夜は外で食べたの？
+~Did she eat out tonight?|ディッ シ イーラウッ トゥナイッ|彼女、今夜は外で食べたの？
+11
+*Did she want to get a cup of coffee?|ディッ シ ワナ ゲラ カッパ コーフィ|彼女、コーヒー飲みたがってた？
+*Did they want to get a cup of coffee?|ディッ ゼイ ワナ ゲラ カッパ コーフィ|あの人たち、コーヒー飲みたがってた？
+12
+~Did you come in?|ディジュ カミン|あなた、入ってきたの？
+~Did he come in?|ディディ カミン|彼、入ってきたの？
+~Did she come in?|ディッ シ カミン|彼女、入ってきたの？
+13
+*I'm in love with you.|アイミン ラヴ ウィズユ|あなたに恋してるんだ。
+*He's in love with her.|ヒーズィン ラヴ ウィザ|彼は彼女に恋してるんだ。
+*She's in love with him.|シーズィン ラヴ ウィズィム|彼女は彼に恋してるんだ。
+14
+*Pick him up.|ピキマップ|彼を迎えに行って。
+*Pick them up.|ピッ ゼマップ|それ全部、拾って。
+15
+*Turn them off.|ターン ゼモフ|それ全部、消して。
+~Did you turn it off?|ディジュ ターニロフ|あなた、それ消した？
+~Did he turn it off?|ディディ ターニロフ|彼、それ消した？
+~Did she turn it off?|ディッ シ ターニロフ|彼女、それ消した？
+16
+~Are you over it?|アユ オウヴァリッ|あなた、もう立ち直った？
+~Is he over it?|イズィ オウヴァリッ|彼、もう立ち直った？
+~Is she over it?|イシ オウヴァリッ|彼女、もう立ち直った？
+17
+~Can you hang on a second?|ケニュ ハンゴナ セカン|あなた、ちょっと待てる？
+~Can he hang on a second?|ケニ ハンゴナ セカン|彼、ちょっと待てる？
+~Can she hang on a second?|ケン シ ハンゴナ セカン|彼女、ちょっと待てる？
+18
+*This is his old apartment.|ディスィズィズ オウルダパーッメン|ここ、彼が前に住んでたアパートなんだ。
+*This is her old apartment.|ディスィザ ロウルダパーッメン|ここ、彼女が前に住んでたアパートなんだ。
+*This is your old apartment.|ディスィズユア オウルダパーッメン|ここ、あなたが前に住んでたアパートだよ。
+19
+~Do you like it at all?|ドゥユ ライキラローゥ|あなた、少しは気に入った？
+~Does he like it at all?|ダズィ ライキラローゥ|彼、少しは気に入った？
+~Does she like it at all?|ダッ シ ライキラローゥ|彼女、少しは気に入った？
+20
+*Give him a try.|ギヴィマ チュライ|彼に任せてみなよ。
+*Give them a try.|ギヴ ゼマ チュライ|あの人たちに任せてみなよ。
+21
+*Are you coming?|アユ カミン|あなた、来る？
+*Are they coming?|ア ゼイ カミン|あの人たち、来る？
++Is he calling?|イズィ コーリン|彼、電話してる？
+22
+*Tell them I'm sorry.|テゥ ゼマイム ソーリ|あの人たちにごめんって伝えて。
+*Tell her he's sorry.|テラ ヒーズ ソーリ|彼が謝ってるって、彼女に伝えて。
+*Tell her she's sorry.|テラ シーズ ソーリ|あの子が謝ってるって、彼女に伝えて。
+23
+*What's my name?|ワッツ マイ ネイム|私の名前、何だっけ？
+*What's their name?|ワッツ ゼア ネイム|あの人たちの名前、何だっけ？
+24
+*You just don't get it.|ユ ジャス ドウン ゲリッ|あなたはわかってないよ。
+*They just don't get it.|ゼイ ジャス ドウン ゲリッ|あの人たちはわかってないよ。
+*I just don't get him.|アイ ジャス ドウン ゲリム|彼のことが、どうしてもわからないんだよね。
+25
+*She must be joking.|シ マス ビ ジョウキン|彼女、冗談に決まってるよ。
+*You must be joking.|ユ マス ビ ジョウキン|あなた、冗談でしょ。
+*They must be joking.|ゼイ マス ビ ジョウキン|あの人たち、冗談に決まってるよ。
+26
+~Did you go last week?|ディジュ ゴウ ラス ウィーク|あなた、先週行ったの？
+~Did he go last week?|ディディ ゴウ ラス ウィーク|彼、先週行ったの？
+~Did she go last week?|ディッ シ ゴウ ラス ウィーク|彼女、先週行ったの？
+27
+*I can't believe him.|アイ キャーン ビリーヴィム|彼のことが信じられない。
+*I can't believe her.|アイ キャーン ビリーヴァ|彼女のことが信じられない。
+*He can't believe it.|ヒ キャーン ビリーヴィッ|彼、信じられないって。
+28
+*Have you met before?|ハヴュ メッ ビフォー|あなたたち、前に会ったことある？
+*Have they met before?|ハヴ ゼイ メッ ビフォー|あの人たち、前に会ったことある？
+29
+*You're my best friend.|ユア マイ ベス フレン|あなたは親友だよ。
+*She's his best friend.|シーズィズ ベス フレン|彼女は彼の親友なの。
+*She's your best friend.|シーズ ユア ベス フレン|彼女はあなたの親友でしょ。
+30
+*Ask them about it.|アスク ゼマバウリッ|あの人たちに聞いてみて。
+*Ask him about her.|アスキマバウラ|彼女のことを、彼に聞いてみて。
+*Ask him about them.|アスキマバウッ ゼム|あの人たちのことを、彼に聞いてみて。
+31
+*I'm going to call her back.|アイム ガナ コーラ バック|彼女にかけ直すね。
+*I'm going to call them back.|アイム ガナ コーゥ ゼム バック|あの人たちにかけ直すね。
+*He's going to call you back.|ヒーズ ガナ コーリュ バック|彼がかけ直すって。
+32
+*I should have told you about it.|アイ シュダ トウルジュ アバウリッ|あなたにそのことを言っておけばよかった。
+*I should have told them about it.|アイ シュダ トウゥ ゼマバウリッ|あの人たちにそのことを言っておけばよかった。
+*You should have told him about it.|ユ シュダ トウルディ マバウリッ|あなた、彼にそのことを言えばよかったのに。
+33
+*You've got to go.|ユヴ ガラ ゴウ|あなた、もう行かなきゃ。
+*He's got to go.|ヒーズ ガラ ゴウ|彼、もう行かなきゃ。
+*She's got to go.|シーズ ガラ ゴウ|彼女、もう行かなきゃ。
+34
+*I don't have to do that.|アイ ドウン ハフタ ドゥ ザッ|私はそんなことしなくていいの。
+*We don't have to do that.|ウィ ドウン ハフタ ドゥ ザッ|私たちはそんなことしなくていいよ。
+*They don't have to do that.|ゼイ ドウン ハフタ ドゥ ザッ|あの人たちはそんなことしなくていいよ。
+35
+*Let her see it.|レラ スィーイッ|彼女に見せてあげて。
+*Let me see him.|レミ スィーイム|彼に会わせて。
+*Let me see her.|レミ スィーア|彼女に会わせて。
+36
+*I kind of like him.|アイ カイナ ライキム|彼のこと、わりと好きかも。
+*I kind of like her.|アイ カイナ ライカ|彼女のこと、わりと好きかも。
+*I kind of like you.|アイ カイナ ライキュ|あなたのこと、わりと好きかも。
+37
+*You're out of milk.|ユア アウラ ミゥク|あなたの家、牛乳切れてるよ。
+*He's out of milk.|ヒーズ アウラ ミゥク|彼の家、牛乳切れてるよ。
+*They're out of milk.|ゼア アウラ ミゥク|あの店、牛乳切れてるよ。
+38
+*They don't know what to say.|ゼイ ダノウ ワッタ セイ|あの人たち、何て言えばいいかわからないんだよ。
+*I don't know what he said.|アイ ダノウ ワリ セッ|彼が何て言ったかわからない。
+*I don't know what she said.|アイ ダノウ ワッ シ セッ|彼女が何て言ったかわからない。
+39
+*She could have called me.|シ クダ コーゥド ミ|彼女、電話くれてもよかったのに。
+*You could have called him.|ユ クダ コーゥディム|彼に電話すればよかったのに。
+*You could have called her.|ユ クダ コーゥダ|彼女に電話すればよかったのに。
+40
+*Give her a break.|ギヴァラ ブレイク|彼女を大目に見てあげて。
+*Give them a break.|ギヴ ゼマ ブレイク|あの人たちを大目に見てあげて。
+*Give us a break.|ギヴァサ ブレイク|私たちを大目に見てよ。
+41
+*Nice to meet her.|ナイス タ ミーラ|彼女に会えてよかった。
+*Nice to meet him.|ナイス タ ミーリム|彼に会えてよかった。
+*Nice to meet them.|ナイス タ ミーッ ゼム|あの人たちに会えてよかった。
+42
+*Would she help me?|ウッ シ ヘゥプ ミ|彼女、手伝ってくれるかな？
+*Would you help him?|ウジュ ヘゥピム|彼を手伝ってくれる？
+*Would you help her?|ウジュ ヘゥパ|彼女を手伝ってくれる？
+43
+*Doesn't he like it?|ダズニ ライキッ|彼、気に入らないの？
+*Doesn't she like it?|ダズン シ ライキッ|彼女、気に入らないの？
+*Don't you like him?|ドウンチュ ライキム|彼のこと、好きじゃないの？
+44
+*What did she say?|ワディッ シ セイ|彼女、何て言ったの？
+*What did they say?|ワディッ ゼイ セイ|あの人たち、何て言ったの？
+*What did I say?|ワディダイ セイ|私、何て言った？
+45
+*I miss him so much.|アイ ミスィム ソウ マッチ|彼にすごく会いたい。
+*I miss her so much.|アイ ミサ ソウ マッチ|彼女にすごく会いたい。
+*I miss them so much.|アイ ミス ゼム ソウ マッチ|あの人たちにすごく会いたい。
+46
+*How did she know?|ハウ ディッ シ ノウ|彼女、なんでわかったの？
+*How did they know?|ハウ ディッ ゼイ ノウ|あの人たち、なんでわかったの？
+47
+*I told her so.|アイ トウルダ ソウ|彼女にはそう言ったよ。
+*I told them so.|アイ トウゥ ゼム ソウ|あの人たちにはそう言ったよ。
+*He told you so.|ヒ トウルジュ ソウ|彼がそう言ったでしょ。
+48
+*Can't she stay?|キャーン シ ステイ|彼女はいられないの？
+*Can't they stay?|キャーン ゼイ ステイ|あの人たちはいられないの？
+*Can he stay?|ケニ ステイ|彼、いてくれる？
+49
+*Where did she put it?|ウェア ディッ シ プリッ|彼女、どこに置いたの？
+*Where did they put it?|ウェア ディッ ゼイ プリッ|あの人たち、どこに置いたの？
+*Where did you put them?|ウェア ディジュ プッ ゼム|それ全部、どこに置いたの？
+50
+*I bet she's tired.|アイ ベッ シーズ タイアド|彼女、きっと疲れてるよね。
+*I bet they're tired.|アイ ベッ ゼア タイアド|あの人たち、きっと疲れてるよね。

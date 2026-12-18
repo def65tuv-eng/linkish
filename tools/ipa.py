@@ -1,6 +1,6 @@
 """英文 → ネイティブの崩れた発音記号。自動で合わない文は FIX に手で書く。"""
 import re
-TXT=[(r"\b"+a+r"\b",b) for a,b in [("going to","gonna"),("want to","wanna"),("I've got to","I gotta"),("I've got a","I gotta"),("have to","hafta"),("should have","shoulda"),("could have","coulda"),("kind of","kinda"),("out of","outta"),("Let me","Lemme"),("Give me","Gimme"),("don't know","dunno")]]
+TXT=[(r"\b"+a+r"\b",b) for a,b in [("going to","gonna"),("want to","wanna"),("I've got to","I gotta"),("I've got a","I gotta"),("got to","gotta"),("have to","hafta"),("should have","shoulda"),("could have","coulda"),("kind of","kinda"),("out of","outta"),("Let me","Lemme"),("Give me","Gimme"),("don't know","dunno")]]
 V='aeiouæɑɔəɚɛɜɪʊʌᵻɐ'
 FIX={}
 def native(en,g2p):

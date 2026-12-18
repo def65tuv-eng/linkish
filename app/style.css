@@ -43,6 +43,7 @@ body.quiz #nav{display:none}
 .opt.ja{word-break:normal}
 .opt:disabled{cursor:default;color:inherit;opacity:.55}.opt.ok{background:var(--okb);opacity:1}.opt.ng{background:var(--ngb);opacity:1}
 .opt em{flex:none;font-style:normal;font-size:14px}.ok em{color:var(--ok)}.ng em{color:var(--ng)}
+.opt.sel{box-shadow:inset 0 0 0 3px var(--ink);background:light-dark(#fff3bf,#4a3d08)}.opts+.big{margin-top:12px}.big:disabled{opacity:.3;cursor:default}
 .uns{width:100%;margin-top:8px;border:1px solid var(--line);font-size:15px}.uns[aria-pressed=true]{border:2px solid var(--ink);font-weight:700}
 .fb{margin-top:14px;display:grid;gap:8px}.fb .row button{background:var(--soft);font-size:15px;font-weight:700}
 .fb .row button.on,.snd.on{background:var(--y)!important;color:#141414}
@@ -53,6 +54,8 @@ body.quiz #nav{display:none}
 .mean{font-size:18px;margin-top:4px}
 .snd{display:flex;align-items:center;gap:12px;width:100%;text-align:left;background:var(--soft);margin-top:8px;line-height:1.4;word-break:keep-all;overflow-wrap:anywhere}
 .snd svg{flex:none;width:18px;height:18px;fill:currentColor}.snd small{display:block;font-size:13px;font-weight:500}.snd b{font-weight:700}
+.snd i{font-style:normal;font-size:13px;margin-left:8px;color:var(--sub)}.snd.on i{color:inherit}.snd .e{font-size:15px}mark{background:var(--y);color:#141414;border-radius:4px;padding:0 3px}.snd.on mark{background:#fff}
+.tips{list-style:none;padding:0;margin-top:12px}.tips li{display:grid;grid-template-columns:52px minmax(0,1fr);gap:8px;padding:7px 0;border-top:1px solid var(--line);font-size:15px}
 .why{padding-left:1.2em}.why li{margin-bottom:6px}
 .res{list-style:none;padding:0}.res li{display:flex;justify-content:space-between;gap:10px;padding:8px 0;border-top:1px solid var(--line)}
 .num{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.num div{background:var(--soft);border-radius:12px;padding:12px 8px;text-align:center;font-size:13px}.num b{display:block;font-size:30px;line-height:1.2;font-variant-numeric:tabular-nums}

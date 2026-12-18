@@ -98,10 +98,10 @@ I just don't get_it.|アイ ジャスト ドント ゲット イット|アイ �
 I just didn't get it.|アイ ジャス ディドゥン ゲリッ|どうしてもわからなかったんだよね。
 I just got it.|アイ ジャス ガリッ|今わかったところ。
 I just don't want it.|アイ ジャス ドウン ウォニッ|ただ、ほしくないんだよね。
-He must be joking.|ヒー マスト ビー ジョーキング|ヒ マス ビ ジョウキン|冗談に決まってるよ。|must の t は、次が子音だと消えて「マス」になる;be は弱まって、短い「ビ」になる
-He must be jogging.|ヒ マス ビ ジャーギン|ジョギング中に決まってるよ。
-He might be joking.|ヒ マイッ ビ ジョウキン|冗談かもしれないよ。
-He wasn't joking.|ヒ ワズン ジョウキン|冗談じゃなかったよ。
+He must be joking.|ヒー マスト ビー ジョーキング|ヒ マス ビ ジョウキン|彼、冗談に決まってるよ。|must の t は、次が子音だと消えて「マス」になる;be は弱まって、短い「ビ」になる
+He must be jogging.|ヒ マス ビ ジャーギン|彼、ジョギング中に決まってるよ。
+He might be joking.|ヒ マイッ ビ ジョウキン|彼、冗談かもしれないよ。
+He wasn't joking.|ヒ ワズン ジョウキン|彼、冗談じゃなかったよ。
 Let's go next week.|レッツ ゴー ネクスト ウィーク|レッツ ゴウ ネクス ウィーク|来週行こうよ。|next の t は、次が子音だと消えて「ネクス」になる
 Let's go next weekend.|レッツ ゴウ ネクス ウィーケン|来週末行こうよ。
 Let's go this week.|レッツ ゴウ ディス ウィーク|今週行こうよ。
@@ -180,7 +180,7 @@ What_did_you say?|ワット ディド ユー セイ|ワディジュ セイ|何�
 What did he say?|ワディディ セイ|彼、何て言ったの？
 What would you say?|ワッ ウジュ セイ|あなたなら何て言う？
 Why did you stay?|ワイ ディジュ ステイ|なんで残ったの？
-I miss_you so much.|アイ ミス ユー ソー マッチ|アイ ミシュ ソウ マッチ|すごく会いたい。|miss you は s と y が混ざって「ミシュ」になる
+I miss_you so much.|アイ ミス ユー ソー マッチ|アイ ミシュ ソウ マッチ|あなたにすごく会いたい。|miss you は s と y が混ざって「ミシュ」になる
 I need you so much.|アイ ニージュ ソウ マッチ|あなたがすごく必要なの。
 I missed him so much.|アイ ミスティム ソウ マッチ|彼にすごく会いたかった。
 I owe you so much.|アイ オウユ ソウ マッチ|すごく感謝してる。

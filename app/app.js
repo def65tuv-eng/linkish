@@ -4,8 +4,9 @@ const STEP=['音→カタカナ','カタカナ→英文','英文→意味'],SP={
 const $=q=>document.querySelector(q),$$=q=>[...document.querySelectorAll(q)],app=$('#app');
 const esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
 const plain=s=>s.replace(/_/g,' '),no=i=>String(i).padStart(3,'0'),by=i=>DATA.find(s=>s.id==i);
-// 選択肢 k：-1＝正解、0〜2＝外れ
+// 選択肢 k：-1＝正解、0〜＝似ている文。4つ目の印は * 人の聞き分け、~ 人の聞き分け（解説だけ）、+ と - 似ている音
 const opt=(s,k)=>k<0?{en:plain(s.en),nv:s.nv,ja:s.ja}:{en:s.d[k][0],nv:s.d[k][1],ja:s.d[k][2]};
+const who=d=>d[3]=='*'||d[3]=='~';
 const day=(t=Date.now())=>{const d=new Date(t);return Math.floor((t-d.getTimezoneOffset()*6e4)/864e5)};
 const md=t=>{const d=new Date(t);return `${d.getMonth()+1}/${d.getDate()}`};
 const PL='<svg viewBox="0 0 18 18" aria-hidden="true"><path d="M3 1l13 8-13 8z"/></svg>';
@@ -30,14 +31,15 @@ const raw=async u=>{const c=await cacheP;let r=c&&await c.match(u);if(r)return r
 const load=s=>mem[s.id]??=raw(url(s)).then(r=>r.json()).then(p=>{const o={};for(const k in p)o[k]=URL.createObjectURL(new Blob([Uint8Array.from(atob(p[k]),c=>c.charCodeAt(0))],{type:'audio/mpeg'}));return o}).catch(e=>{delete mem[s.id];throw e});
 const drop=keep=>{for(const i in mem)if(!keep.includes(+i)){mem[i].then(o=>Object.values(o).forEach(URL.revokeObjectURL)).catch(()=>{});delete mem[i]}};
 const lit=b=>{onb?.classList.remove('on');onb=b;b?.classList.add('on')};
-au.onended=()=>lit(null);
-const stop=()=>{tk++;au.pause();try{sy?.cancel()}catch{}lit(null)};
+let seqN=null;au.onended=()=>{lit(null);const f=seqN;seqN=null;f&&f()};
+const stop=()=>{tk++;seqN=null;au.pause();try{sy?.cancel()}catch{}lit(null)};
 // iPhoneは、押した直後に1度鳴らしておくと、読み込み後でも再生できる
 const SIL='data:audio/wav;base64,UklGRiQAAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YQAAAAA=';let unlocked=0;
 const unlock=()=>{if(!unlocked++){au.src=SIL;au.play().catch(()=>{})}};
 const play=async(s,k,b,auto)=>{stop();const id=tk;lit(b);
  try{const o=await load(s);if(id!=tk)return;au.src=o[(k<0?'c':k)+(k>=0&&D.sp=='q'?'n':D.sp)];await au.play()}
  catch(e){if(id!=tk||e?.name=='AbortError')return;lit(null);if(e?.name=='NotAllowedError'){if(!auto)toast('もう一度押してみて。')}else toast('音を読み込めなかった。電波のあるところで一度開いてね。')}};
+const seq=(s,ks)=>{const go=async i=>{if(i>=ks.length)return;await play(s,ks[i],$(`.snd[data-a=sim][data-k="${ks[i]}"]`));const id=tk;if(onb)seqN=()=>setTimeout(()=>id==tk&&go(i+1),450)};go(0)};
 const sayJa=(t,b)=>{stop();const id=tk,bad=()=>{if(id==tk){lit(null);toast('このスマホでは日本語の読み上げが使えないみたい。')}};if(!sy)return bad();lit(b);
  const u=new SpeechSynthesisUtterance(t);u.lang='ja-JP';u.rate={s:.6,n:1,q:1.2}[D.sp];const v=sy.getVoices().find(v=>v.lang.replace('_','-')=='ja-JP');if(v)u.voice=v;
  let ok=0;u.onstart=()=>ok=1;u.onend=()=>{if(id==tk)lit(null)};u.onerror=bad;sayJa.u=u;sy.speak(u);setTimeout(()=>{if(!ok&&!sy.speaking)bad()},2500)};
@@ -50,7 +52,8 @@ const mix=a=>{a=[...a];for(let i=a.length;i>1;){const j=Math.random()*i--|0;[a[i
 const pick=p=>{const f=a=>p?a.filter(s=>s.p==p):a,a=f(due()).slice(0,PER);a.push(...f(fresh()).slice(0,PER-a.length));
  if(a.length<PER)a.push(...f(DATA).filter(s=>!a.includes(s)).sort((x,y)=>(D.sr[x.id]?.due||0)-(D.sr[y.id]?.due||0)).slice(0,PER-a.length));return a};
 const start=l=>{const ids=mix(l).map(s=>s.id);D.ses={ids,i:0,step:0,ans:[],cur:[],t:Date.now()};turn(1)};
-const turn=auto=>{const S=D.ses;S.ord=mix([-1,0,1,2]);S.got=null;S.uns=0;S.pl={};save();const s=by(S.ids[S.i]);drop(S.ids.slice(S.i,S.i+2));const n=by(S.ids[S.i+1]);quiz();if(auto)hit(s);if(n)load(n).catch(()=>{})};
+const pool=s=>{const ks=s.d.map((_,i)=>i).filter(i=>s.d[i][3]!='~'),h=mix(ks.filter(i=>s.d[i][3]!='-')).slice(0,2);return[...h,...mix(ks.filter(i=>!h.includes(i))).slice(0,3-h.length)]};
+const turn=auto=>{const S=D.ses;const s=by(S.ids[S.i]);S.ord=mix([-1,...pool(s)]);S.got=null;S.sel=null;S.uns=0;S.pl={};save();drop(S.ids.slice(S.i,S.i+2));const n=by(S.ids[S.i+1]);quiz();if(auto)hit(s);if(n)load(n).catch(()=>{})};
 const hit=s=>{D.ses.pl[D.sp]=(D.ses.pl[D.sp]||0)+1;play(s,-1,$('.play'),1)};
 
 const show=(h,v)=>{app.innerHTML=h;document.body.classList.toggle('quiz',v=='quiz');$$('#nav button').forEach(b=>b.dataset.go==v?b.setAttribute('aria-current','page'):b.removeAttribute('aria-current'));scrollTo(0,0);upd()};
@@ -58,9 +61,10 @@ const top=S=>`<div class="in top"><button data-a="quit">やめる</button><div c
 const quiz=()=>{const S=D.ses,s=by(S.ids[S.i]),n=S.step,f=['nv','en','ja'][n],done=S.got!=null;
  const head=n==0?'':n==1?`<p class="kata">${esc(s.nv)}</p>`:`<p class="kata" lang="en">${esc(plain(s.en))}</p>`;
  show(top(S)+`<div class="ear"><div class="in">${head}<button class="play" data-a="hear">${PL}<span>もう一度聞く</span></button>${seg()}</div></div>
- <div class="in"><p class="q">${['なんて聞こえた？','英語にすると？','どういう意味？'][n]}</p><div class="opts">${S.ord.map(k=>`<button class="opt ${f=='ja'?'ja':''} ${done?k<0?'ok':k==S.got?'ng':'':''}" data-o="${k}" ${f=='en'?'lang="en"':''} ${done?'disabled':''}>${esc(opt(s,k)[f])}${done&&k<0?'<em>正解</em>':done&&k==S.got?'<em>選んだ答え</em>':''}</button>`).join('')}</div>
+ <div class="in"><p class="q">${['なんて聞こえた？','英語にすると？','どういう意味？'][n]}</p><div class="opts">${S.ord.map(k=>`<button class="opt ${f=='ja'?'ja':''} ${done?k<0?'ok':k==S.got?'ng':'':k===S.sel?'sel':''}" data-o="${k}" ${f=='en'?'lang="en"':''} ${done?'disabled':`aria-pressed="${k===S.sel}"`}>${esc(opt(s,k)[f])}${done&&k<0?'<em>正解</em>':done&&k==S.got?'<em>選んだ答え</em>':''}</button>`).join('')}</div>
  ${done?`<div class="fb">${S.got>=0?`<p class="sub">あなたの答えは「${esc(opt(s,S.got).en)}」。${esc(opt(s,S.got).ja)}</p><div class="row"><button data-a="cmpng">選んだほうの音</button><button data-a="cmpok">正解の音</button></div>`:''}<button class="big main" data-a="next">${n<2?'次へ':'解説を見る'}</button></div>`
- :`<button class="uns" data-a="uns" aria-pressed="${!!S.uns}">自信なし（当たっても復習に回す）</button>`}</div>`,'quiz')};
+ :`<button class="big main" data-a="fix" ${S.sel==null?'disabled':''}>これで答える</button><button class="uns" data-a="uns" aria-pressed="${!!S.uns}">自信なし（当たっても復習に回す）</button>`}</div>`,'quiz')};
+const choose=k=>{D.ses.sel=k;save();$$('.opt').forEach(b=>{const on=+b.dataset.o===k;b.classList.toggle('sel',on);b.setAttribute('aria-pressed',on)});$('[data-a=fix]').disabled=false};
 const answer=k=>{const S=D.ses;if(S.got!=null)return;S.got=k;S.cur.push({k,u:S.uns,pl:S.pl});if(S.step==2)finish(S);save();const y=scrollY;quiz();scrollTo(0,y);$('[data-a=next]').scrollIntoView({block:'nearest'});$('[data-a=next]').focus({preventScroll:true})};
 const finish=S=>{const id=S.ids[S.i],r={id,t:Date.now(),a:S.cur};D.log.push(r);S.ans.push(r);const good=S.cur.every(x=>x.k<0&&!x.u),o=D.sr[id]||{b:0,due:0},early=o.due>day();
  const b=good?(early?o.b:Math.min(o.b+1,GAP.length)):0;D.sr[id]={b,due:good&&early?o.due:day()+(good?GAP[b-1]:1)}};
@@ -68,12 +72,22 @@ const finish=S=>{const id=S.ids[S.i],r={id,t:Date.now(),a:S.cur};D.log.push(r);S
 /* 解説 */
 const last=id=>{for(let i=D.log.length;i--;)if(D.log[i].id==id)return D.log[i]};
 const mark=x=>(x.k<0?'○':'×')+(x.u?'（自信なし）':'');
+const PRO=[['you','「ユ」。前が t なら「チュ」、d なら「ジュ」に混ざる'],['he','文の途中だと h が消えて「イ」。文の頭では「ヒ」'],['she','「シ」。息の音はいつも残るので、聞こえたら彼女'],['it','「イッ」。最後が詰まって止まる'],['him','h が消えて「イム」。最後に口を閉じる'],['her','h が消えて「ア」。舌を引いたまま伸びる'],['his','h が消えて「イズ」。最後がにごる'],['they','「ゼイ」。舌先を歯に当てる、にごった音で始まる'],['them','「ゼム」。him と似るけど、頭ににごった音が付く'],['we','「ウィ」。唇を丸めてから開く'],['I','「アイ」。前の語にくっつきやすい'],['me','「ミ」。短く弱い'],['us','「アス」。最後は息だけ'],['your','「ユア」。you より後ろが伸びる'],['my','「マイ」。弱まりにくく、はっきり聞こえる'],['their','「ゼア」。they や them と頭の音が同じ']];
+const prs=t=>plain(t).toLowerCase().match(/[a-z]+(?=['’ .,?!])/g)||[];
+const whos=s=>[-1,...s.d.map((_,i)=>i).filter(i=>who(s.d[i]))],sims=s=>s.d.map((_,i)=>i).filter(i=>!who(s.d[i]));
+// 行ごとに数が違う語だけを出す
+const diff=s=>{const L=whos(s).map(k=>prs(opt(s,k).en));return PRO.map(p=>p[0]).filter(w=>{const n=L.map(l=>l.filter(x=>x==w.toLowerCase()).length);return n.some(x=>x!=n[0])})};
+const tips=s=>{const d=diff(s);return PRO.filter(p=>d.includes(p[0]))};
+const hl=(s,t)=>{const d=diff(s);return esc(t).replace(/(&#39;)|\b([A-Za-z]+)\b/g,(m,q)=>!q&&d.some(w=>w.toLowerCase()==m.toLowerCase())?`<mark>${m}</mark>`:m)};
+const row=(s,k,h)=>{const o=opt(s,k);return `<button class="snd" data-a="sim" data-k="${k}" data-id="${s.id}">${PL}<span><b>${esc(o.nv)}${k<0?'<i>この問題</i>':''}</b><small lang="en" class="e">${h?hl(s,o.en):esc(o.en)}</small><small>${esc(o.ja)}</small></span></button>`};
 const card=(s,r)=>`<div class="ans"><p class="kata">${esc(s.nv)}</p><p class="en" lang="en">${ties(s.en)}</p><p class="mean">${esc(s.ja)}</p>
 <h2>聞き比べ</h2>${seg('s2')}<button class="snd" data-a="nat" data-id="${s.id}">${PL}<span><b>ネイティブの音</b><small>${esc(s.nv)}</small></span></button><button class="snd" data-a="jpn" data-id="${s.id}">${PL}<span><b>日本読みの音</b><small>${esc(s.jp)}</small></span></button>
 <h2>なんでそうなる？</h2><p class="sub">弧でつないだところで音が変わる。パターンは「${PAT[s.p][0]}」。</p><ul class="why" style="margin-top:8px">${s.why.map(w=>`<li>${esc(w)}</li>`).join('')}</ul>
-<h2>似ている音</h2>${s.d.map((d,i)=>`<button class="snd" data-a="sim" data-k="${i}" data-id="${s.id}">${PL}<span><b>${esc(d[1])}</b><small>${esc(d[0])}　${esc(d[2])}</small></span></button>`).join('')}
+<h2>だれの話？ 聞き分け</h2><p class="sub">黄色のところだけに集中して、続けて聞いてみて。</p><button class="line" style="width:100%;margin-top:8px" data-a="seq" data-id="${s.id}">続けて聞き比べる</button>${whos(s).map(k=>row(s,k,1)).join('')}<ul class="tips">${tips(s).map(([w,t])=>`<li><b lang="en">${w}</b><span>${t}</span></li>`).join('')}</ul>
+<h2>似ている音</h2>${sims(s).map(k=>row(s,k)).join('')}
 ${r?`<h2>あなたの答え</h2><ul class="res">${r.a.map((x,i)=>`<li><span>${STEP[i]}</span><b>${mark(x)}</b></li>`).join('')}</ul>`:''}<button class="line" style="width:100%;margin-top:14px" data-a="c1" data-id="${s.id}">この問題をコピー（AIに質問用）</button></div>`;
 const explain=()=>{const S=D.ses,s=by(S.ids[S.i]);S.step=3;save();show(top(S)+`<div class="in">${card(s,S.ans.at(-1))}<button class="big main" style="margin-top:12px" data-a="nexts">${S.i+1<S.ids.length?'次の文へ':'結果を見る'}</button></div>`,'quiz')};
+const line=(s,k)=>{const o=opt(s,k);return `・${o.en}／${o.nv}／${o.ja}`};
 const c1=s=>{const r=last(s.id);return `【英語リスニング 問題${no(s.id)}】
 英文：${plain(s.en)}
 日本読み：${s.jp}
@@ -82,6 +96,12 @@ const c1=s=>{const r=last(s.id);return `【英語リスニング 問題${no(s.id
 音のパターン：${PAT[s.p][0]}
 解説：
 ${s.why.map(w=>'・'+w).join('\n')}
+
+だれの話？ 聞き分け
+${whos(s).slice(1).map(k=>line(s,k)).join('\n')}
+
+似ている音
+${sims(s).map(k=>line(s,k)).join('\n')}
 ${r?`
 私の答え（${md(r.t)}）
 ${r.a.map((x,i)=>{const p=Object.entries(x.pl||{}).map(([k,n])=>SP[k]+n+'回').join('・');return `${STEP[i]}：${mark(x)}${x.k<0?'':' '+opt(s,x.k)[['nv','en','ja'][i]]}${p?`（再生 ${p}）`:''}`}).join('\n')}
@@ -90,13 +110,14 @@ ${r.a.map((x,i)=>{const p=Object.entries(x.pl||{}).map(([k,n])=>SP[k]+n+'回').j
 
 /* 集計 */
 const pct=(a,b)=>b?Math.round(a/b*100)+'%':'–';
-const stat=L=>{const st=[0,1,2].map(i=>L.filter(r=>r.a[i].k<0).length),pa={},mi={};let un=0;
- for(const r of L){const s=by(r.id);if(!s)continue;const p=pa[s.p]??=[0,0];p[1]++;if(r.a[0].k<0)p[0]++;r.a.forEach((x,i)=>{if(x.u)un++;if(x.k>=0){const f=['nv','en','ja'][i],m=`${opt(s,-1)[f]} → ${opt(s,x.k)[f]}`;mi[m]=(mi[m]||0)+1}})}
- return{n:L.length,st,pa,un,mi:Object.entries(mi).sort((a,b)=>b[1]-a[1]).slice(0,5),bad:[...new Set(L.filter(r=>r.a.some(x=>x.k>=0||x.u)).map(r=>r.id))].filter(by)}};
+const stat=L=>{const st=[0,1,2].map(i=>L.filter(r=>r.a[i].k<0).length),pa={},mi={};let un=0,wh=0;
+ for(const r of L){const s=by(r.id);if(!s)continue;const p=pa[s.p]??=[0,0];p[1]++;if(r.a[0].k<0)p[0]++;r.a.forEach((x,i)=>{if(x.u)un++;if(x.k>=0){if(who(s.d[x.k]))wh++;const f=['nv','en','ja'][i],m=`${opt(s,-1)[f]} → ${opt(s,x.k)[f]}`;mi[m]=(mi[m]||0)+1}})}
+ return{n:L.length,st,pa,un,wh,mi:Object.entries(mi).sort((a,b)=>b[1]-a[1]).slice(0,5),bad:[...new Set(L.filter(r=>r.a.some(x=>x.k>=0||x.u)).map(r=>r.id))].filter(by)}};
 const c2=(L,name)=>{const x=stat(L);return `【Linkish 学習結果 ${name}】
 解いた文：${x.n}
 ${STEP.map((n,i)=>`${n}：${pct(x.st[i],x.n)}`).join('\n')}
 自信なし：${x.un}回
+人の聞き間違い（you / he / she など）：${x.wh}回
 
 音のパターン別（音→カタカナの正解率）
 ${Object.entries(x.pa).map(([p,[a,b]])=>`・${PAT[p][0]}：${pct(a,b)}（${a}/${b}）`).join('\n')}
@@ -131,17 +152,17 @@ const log=()=>{const L=logs(),x=stat(L);show(`<div class="in" style="padding-top
 const curS=()=>by(D.ses.ids[D.ses.i]);
 const act={start:b=>start(pick(b.dataset.p)),
  resume:()=>D.ses.step==3?explain():(quiz(),D.ses.got==null&&hit(curS())),quit:()=>{stop();home();toast('途中から再開できるよ。')},
- hear:()=>hit(curS()),uns:b=>{D.ses.uns=+!D.ses.uns;b.setAttribute('aria-pressed',!!D.ses.uns);save()},
+ hear:()=>hit(curS()),fix:()=>D.ses.sel!=null&&answer(D.ses.sel),uns:b=>{D.ses.uns=+!D.ses.uns;b.setAttribute('aria-pressed',!!D.ses.uns);save()},
  cmpng:b=>play(curS(),D.ses.got,b),cmpok:b=>play(curS(),-1,b),
  next:()=>{stop();const S=D.ses;if(S.step<2){S.step++;turn(1)}else explain()},
  nexts:()=>{stop();const S=D.ses;if(++S.i<S.ids.length){S.step=0;S.cur=[];turn(1)}else result()},
- nat:b=>play(by(b.dataset.id),-1,b),jpn:b=>sayJa(by(b.dataset.id).jp,b),sim:b=>play(by(b.dataset.id),+b.dataset.k,b),
+ nat:b=>play(by(b.dataset.id),-1,b),jpn:b=>sayJa(by(b.dataset.id).jp,b),seq:b=>{const s=by(b.dataset.id);seq(s,whos(s))},sim:b=>play(by(b.dataset.id),+b.dataset.k,b),
  c1:b=>copy(c1(by(b.dataset.id)),'コピーしたよ。貼って、最後に質問を書いてね。'),
  c2:()=>copy(c2(D.last.ans,md(Date.now())),'結果をコピーしたよ。'),c3:()=>copy(c2(logs(),pn()),'結果をコピーしたよ。'),
  open:b=>{stop();open1(by(b.dataset.id))},back:()=>{stop();back()},upd:()=>{wait?.postMessage('skip')}};
 document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;unlock();const d=b.dataset;
  if(d.go){stop();({home,list,log})[d.go]()}
- else if(d.o)answer(+d.o);
+ else if(d.o)choose(+d.o);
  else if(d.sp){D.sp=d.sp;save();$$('[data-sp]').forEach(x=>x.setAttribute('aria-pressed',x.dataset.sp==D.sp));if($('.play'))hit(curS());else{const n=$('[data-a=nat]');if(n)act.nat(n)}}
  else if(d.per){per=+d.per;log()}
  else act[d.a]?.(b)});

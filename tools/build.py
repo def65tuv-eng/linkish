@@ -2,7 +2,9 @@
 文ごとに内容のハッシュを見て、変わった文だけ音声を作り直す。"""
 import sys,os,re,json,base64,hashlib,subprocess,tempfile,difflib
 sys.path.insert(0,os.path.dirname(__file__))
+import ipa as _ipa
 from ipa import native
+_ipa.FIX.update(json.load(open(os.path.dirname(os.path.abspath(__file__))+'/fix.json')))  # 発音記号の手直し
 from concurrent.futures import ProcessPoolExecutor
 ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__)));M,W=sys.argv[1:3]
 REV=3;SLOW,FAST=.5,1.2;VO={'f':('af_heart',1.12),'m':('am_michael',1.2)};PREF={38:'f'}
@@ -14,6 +16,21 @@ def load():
   for i in range(0,len(L),4):
     p,h=L[i];en,jp,nv,ja,why=h.split('|')
     out.append(dict(id=i//4+1,p=p,en=en,jp=jp,nv=nv,ja=ja,why=why.split(';'),d=[x[1].split('|') for x in L[i+1:i+4]]))
+  return more(out)
+PRO='i you he she it we they me him her us them my your his its our their an a'.split()
+def bare(t): return [re.sub(r"^("+'|'.join(PRO)+r")(?='|$)",'#',w) for w in re.sub(r"[^a-z' ]",'',t.lower().replace('_',' ')).split()]
+def more(out):
+  for s in out:
+    for d in s['d']: d.append('*' if bare(d[0])==bare(s['en']) else '-')
+  n=None
+  for l in open(ROOT+'/tools/more.txt').read().split('\n'):
+    if l.isdigit(): n=int(l)
+    elif l and l[0] in '*~+': out[n-1]['d'].append(l[1:].split('|')+[l[0]])
+  for s in out:
+    A=[[s['en'].replace('_',' '),s['nv'],s['ja'],'']]+s['d']
+    for f in range(3):
+      c=[x[f] for x in A]; assert len(set(c))==len(c),(s['id'],[x for x in c if c.count(x)>1])
+    assert all(len(x)==4 for x in A),s['id']
   return out
 def init():
   global k,rec
@@ -58,7 +75,7 @@ def one(s):
 if __name__=='__main__':
   S=load();ipa=open(ROOT+'/tools/ipa.py').read();A=ROOT+'/app/a';idx=ROOT+'/tools/voices.json'
   vo=json.load(open(idx)) if os.path.exists(idx) else {}
-  for s in S: s['h']=hashlib.md5(json.dumps([REV,ipa,PREF.get(s['id']),s['en'],[d[0] for d in s['d']]]).encode()).hexdigest()[:8]
+  for s in S: s['h']=hashlib.md5(json.dumps([REV,ipa,PREF.get(s['id']),s['en'],[d[0] for d in s['d']]]+[[d[0],_ipa.FIX[d[0]]] for d in s['d'] if d[0] in _ipa.FIX]).encode()).hexdigest()[:8]
   todo=[s for s in S if not os.path.exists(f"{A}/{s['id']}-{s['h']}.json")]
   with ProcessPoolExecutor(2,initializer=init) as ex:
     for i,v,P,log in ex.map(one,todo):
