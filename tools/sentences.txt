@@ -1,0 +1,206 @@
+# _ はリンキング（音がつながる・混ざる・縮む場所）。1行目：英文|日本読み|ネイティブ読み|意味|解説;解説  続く3行：外れの 英文|ネイティブ読み|意味
+@t
+What_are_you going_to do?|ワット アー ユー ゴーイング トゥ ドゥ|ワラユ ガナ ドゥ|どうするつもり？|What の t が母音に挟まれて、ラ行っぽい音になる;are は弱まって、What と you の間に溶け込む;going to は gonna（ガナ）に縮む
+What did you do?|ワディジュ ドゥ|何をしたの？
+Where are you going to go?|ウェラユ ガナ ゴウ|どこに行くつもり？
+What are you doing?|ワラユ ドゥーイン|何をしてるの？
+I'll get_it.|アイル ゲット イット|アイゥ ゲリッ|私が出るよ。|get it の t が母音に挟まれて「ゲリッ」になる;最後の t は息を止めるだけで、ほとんど聞こえない;電話や玄関のチャイムが鳴ったときの決まり文句
+I'll get him.|アイゥ ゲリム|彼を呼んでくるよ。
+I've got it.|アイヴ ガリッ|わかった、任せて。
+I'll do it.|アイゥ ドゥイッ|私がやるよ。
+It's not_a big deal.|イッツ ノット ア ビッグ ディール|イッツ ナラ ビッ ディーゥ|たいしたことないよ。|not a の t がラ行っぽくなって「ナラ」になる;big の g は、次の d の前で飲み込まれる;deal の l は「ゥ」に近い音
+It's not a good deal.|イッツ ナラ グッ ディーゥ|お得じゃないよ。
+It's another big deal.|イッツ アナザ ビッ ディーゥ|また大ごとだよ。
+It was a big deal.|イッ ワザ ビッ ディーゥ|大ごとだったよ。
+Put_it_on the table.|プット イット オン ザ テーブル|プリロン ザ テイボゥ|テーブルに置いて。|Put it の t も、it on の t も、ラ行っぽくなる;3語が1語みたいにつながって「プリロン」になる;table の le は「ボゥ」に近い
+Put it under the table.|プリランダ ザ テイボゥ|テーブルの下に置いて。
+Get it off the table.|ゲリロフ ザ テイボゥ|テーブルからどけて。
+Put my phone on the table.|プッ マイ フォウノン ザ テイボゥ|私の電話をテーブルに置いて。
+I thought_about_it_a lot.|アイ ソート アバウト イット ア ロット|アイ ソーラバウリラ ラッ|そのこと、すごく考えたよ。|thought about / about it / it a の t が、3つともラ行っぽくなる;そのまま全部つながって「ソーラバウリラ」になる;lot の最後の t は飲み込まれる
+I talked about it a lot.|アイ トークタバウリラ ラッ|そのこと、たくさん話したよ。
+I bought a lot of it.|アイ ボーラ ラーラヴィッ|それ、たくさん買ったよ。
+I forgot about it a lot.|アイ ファガーラバウリラ ラッ|しょっちゅう忘れてたよ。
+What_a beautiful day!|ワット ア ビューティフル デイ|ワラ ビューリフォゥ デイ|なんていい天気！|What a の t がラ行っぽくなって「ワラ」になる;beautiful の t も同じで「ビューリフォゥ」;1つの単語の中でも、同じルールが働く
+What a terrible day!|ワラ テリボゥ デイ|なんてひどい日！
+It's a beautiful day.|イッツァ ビューリフォゥ デイ|いい天気だね。
+What a beautiful dog!|ワラ ビューリフォゥ ドーグ|なんてきれいな犬！
+Can_I get_a glass_of water?|キャン アイ ゲット ア グラス オブ ウォーター|ケナイ ゲラ グラサ ワーラ|お水を1杯もらえる？|Can I はつながって「ケナイ」になる;get a の t と water の t がラ行っぽくなる;glass of の of は弱まって「グラサ」になる
+Can I get a bottle of water?|ケナイ ゲラ バーロゥヴ ワーラ|ボトルの水をもらえる？
+Can I get a glass of wine?|ケナイ ゲラ グラサ ワイン|ワインを1杯もらえる？
+Did I get a glass of water?|ディライ ゲラ グラサ ワーラ|私、お水もらったっけ？
+He's better_at_it than me.|ヒー イズ ベター アット イット ザン ミー|ヒーズ ベラ ラリッ ザン ミ|彼は私よりうまいよ。|better の t がラ行っぽくなって「ベラ」になる;at it の t も同じで「アリッ」;better の r が次の a にくっついて「ベラ ラリッ」とつながる
+He's better off without me.|ヒーズ ベラ ロフ ウィザウッ ミ|彼は私がいないほうが幸せだよ。
+He's bad at it like me.|ヒーズ バーダリッ ライク ミ|彼は私と同じで下手だよ。
+She's better at it than him.|シーズ ベラ ラリッ ザニム|彼女は彼よりうまいよ。
+Wait_a minute.|ウェイト ア ミニット|ウェイラ ミニッ|ちょっと待って。|Wait a の t がラ行っぽくなって「ウェイラ」になる;minute の最後の t は飲み込まれる
+Wait until midnight.|ウェイランティゥ ミッナイッ|夜中まで待って。
+It was a minute.|イッ ワザ ミニッ|1分だったよ。
+Stay a minute.|ステイア ミニッ|ちょっといてよ。
+Let's eat_out tonight.|レッツ イート アウト トゥナイト|レッツ イーラウッ トゥナイッ|今夜は外で食べよう。|eat out の t がラ行っぽくなって「イーラウッ」になる;out と tonight は t が重なるので、1回しか言わない
+Let's eat at home tonight.|レッツ イーラッ ホウム トゥナイッ|今夜は家で食べよう。
+Let's go out tonight.|レッツ ゴウ アウッ トゥナイッ|今夜は出かけよう。
+Let's meet up tonight.|レッツ ミーラップ トゥナイッ|今夜会おうよ。
+@l
+Did_you want_to get_a cup_of coffee?|ディド ユー ウォント トゥ ゲット ア カップ オブ コーヒー|ディジャ ワナ ゲラ カッパ コーフィ|コーヒーでも飲みに行く？|cup of は p と o がつながり、f が消えて「カッパ」になる;Did you は d と y が混ざって「ディジャ」になる;want to は wanna（ワナ）に縮む;過去形の Did you want to は、やわらかく誘う言い方でもある
+Did you want to get a couple of coffees?|ディジャ ワナ ゲラ カポゥ コーフィーズ|コーヒーを2つ買う？
+Do you want to get a cup of tea?|ドゥユ ワナ ゲラ カッパ ティー|お茶でも飲みに行く？
+Did he want to get a cup of coffee?|ディディ ワナ ゲラ カッパ コーフィ|彼、コーヒー飲みたがってた？
+Come_on_in.|カム オン イン|カモニン|どうぞ、入って。|Come の m が on にくっついて「カモン」になる;on の n が in にくっついて「ニン」になる;子音で終わる語と母音で始まる語は、1語みたいにつながる
+Come on out.|カモナウッ|出ておいでよ。
+Come on over.|カモノウヴァ|うちにおいでよ。
+Come and eat.|カメニーッ|食べにおいで。
+I'm_in love with_her.|アイム イン ラブ ウィズ ハー|アイミン ラヴ ウィザ|彼女に恋してるんだ。|I'm in は m がくっついて「アイミン」になる;her の h が消えて、with とつながり「ウィザ」になる
+I'm in love with him.|アイミン ラヴ ウィズィム|彼に恋してるんだ。
+I'm in line with her.|アイミン ライン ウィザ|彼女と列に並んでるんだ。
+I've never loved her.|アイヴ ネヴァ ラヴダ|彼女を愛したことはないよ。
+Pick_it_up.|ピック イット アップ|ピキラップ|それ、拾って。|Pick の k が it にくっついて「ピキ」になる;it up の t がラ行っぽくなって「ラップ」になる
+Pack it up.|パキラップ|それ、片づけて。
+Pick her up.|ピカラップ|彼女を迎えに行って。
+Pick one up.|ピック ワナップ|1つ買ってきて。
+Turn_it_off.|ターン イット オフ|ターニロフ|それ、消して。|Turn の n が it にくっついて「ニ」になる;it off の t がラ行っぽくなって「ロフ」になる
+Turn it on.|ターニロン|それ、つけて。
+Turn it up.|ターニラップ|音を大きくして。
+Take it off.|テイキロフ|それ、脱いで。
+It's_all_over.|イッツ オール オーバー|イッツォー ロウヴァ|もう全部終わったよ。|It's の s が all にくっついて「ツォー」になる;all の l が over にくっついて「ロウヴァ」になる
+It's almost over.|イッツォーモウス トウヴァ|もうすぐ終わるよ。
+It's not over.|イッツ ナーロウヴァ|まだ終わってないよ。
+It's only an hour.|イッツォウンリ アナワ|たった1時間だよ。
+Hang_on_a second.|ハング オン ア セカンド|ハンゴナ セカン|ちょっと待って。|Hang on はつながって「ハンゴン」に近い音になる;on の n が a にくっついて「ナ」になる;second の最後の d はほとんど聞こえない
+Hang on to it.|ハンゴン トゥイッ|しっかり持ってて。
+Come in a second.|カミナ セカン|ちょっと入って。
+It's gone in a second.|イッツ ゴーニナ セカン|一瞬でなくなるよ。
+This_is_an_old_apartment.|ディス イズ アン オールド アパートメント|ディスィザ ノウルダパーッメン|ここ、古いアパートなんだ。|This is は s がくっついて「ディスィズ」になる;an old は n がくっついて「ア ノウルド」になる;old の d が apartment にくっつく;apartment の t は、2つともほとんど聞こえない
+This is a cold apartment.|ディスィザ コウルダパーッメン|ここ、寒いアパートなんだ。
+This is our apartment.|ディスィザワ アパーッメン|ここ、私たちのアパートなんだ。
+This isn't an apartment.|ディスィズナナパーッメン|ここ、アパートじゃないんだ。
+Not_at_all.|ノット アット オール|ナーラローゥ|ぜんぜん。|Not at の t も at all の t もラ行っぽくなる;3語が1語みたいにつながって「ナーラローゥ」になる
+Not a lot.|ナーラ ラッ|そんなに多くないよ。
+That's all.|ザッツォーゥ|それで全部だよ。
+Not at home.|ナーラッ ホウム|家にはいないよ。
+Give_it_a try.|ギブ イット ア トライ|ギヴィラ チュライ|やってみなよ。|Give の v が it にくっついて「ギヴィ」になる;it a の t がラ行っぽくなって「ラ」になる;try の tr は「チュ」に近く聞こえる
+Give it a rest.|ギヴィラ レスト|もうやめなよ。
+Give her a try.|ギヴァラ チュライ|彼女に任せてみなよ。
+I gave it a try.|アイ ゲイヴィラ チュライ|やってみたよ。
+@d
+Is_he coming?|イズ ヒー カミング|イズィ カミン|彼、来る？|he の h が消えて、Is とつながり「イズィ」になる;he / him / his / her の h は、文の途中だとよく消える;coming の ng は「ン」に近くなる
+Is she coming?|イシ カミン|彼女、来る？
+Is it coming?|イズィッ カミン|それ、来る？
+When's he coming?|ウェンズィ カミン|彼、いつ来る？
+Tell_her_I'm sorry.|テル ハー アイム ソーリー|テラ ライム ソーリ|彼女にごめんって伝えて。|her の h が消えて、Tell とつながり「テラ」になる;her の r が I'm にくっついて「ライム」になる
+Tell him I'm sorry.|テリ マイム ソーリ|彼にごめんって伝えて。
+I told her I'm sorry.|アイ トウルダ ライム ソーリ|彼女にごめんって言ったよ。
+Tell her I'm starving.|テラ ライム スターヴィン|彼女におなかペコペコって伝えて。
+What's_his name?|ワッツ ヒズ ネーム|ワッツィズ ネイム|彼の名前、何だっけ？|his の h が消えて、What's の s とつながり「ツィズ」になる
+What's her name?|ワッツァ ネイム|彼女の名前、何だっけ？
+What's your name?|ワッチュア ネイム|あなたの名前は？
+What's in it?|ワッツィニッ|それ、何が入ってるの？
+I just don't get_it.|アイ ジャスト ドント ゲット イット|アイ ジャス ドウン ゲリッ|どうしてもわからないんだよね。|just の t は、次が子音だと消えて「ジャス」になる;don't の t も消えて「ドウン」になる;get it は t がラ行っぽくなって「ゲリッ」
+I just didn't get it.|アイ ジャス ディドゥン ゲリッ|どうしてもわからなかったんだよね。
+I just got it.|アイ ジャス ガリッ|今わかったところ。
+I just don't want it.|アイ ジャス ドウン ウォニッ|ただ、ほしくないんだよね。
+He must be joking.|ヒー マスト ビー ジョーキング|ヒ マス ビ ジョウキン|冗談に決まってるよ。|must の t は、次が子音だと消えて「マス」になる;be は弱まって、短い「ビ」になる
+He must be jogging.|ヒ マス ビ ジャーギン|ジョギング中に決まってるよ。
+He might be joking.|ヒ マイッ ビ ジョウキン|冗談かもしれないよ。
+He wasn't joking.|ヒ ワズン ジョウキン|冗談じゃなかったよ。
+Let's go next week.|レッツ ゴー ネクスト ウィーク|レッツ ゴウ ネクス ウィーク|来週行こうよ。|next の t は、次が子音だと消えて「ネクス」になる
+Let's go next weekend.|レッツ ゴウ ネクス ウィーケン|来週末行こうよ。
+Let's go this week.|レッツ ゴウ ディス ウィーク|今週行こうよ。
+Let's talk next week.|レッツ トーク ネクス ウィーク|来週話そうよ。
+I can't believe_it.|アイ キャント ビリーブ イット|アイ キャーン ビリーヴィッ|信じられない。|can't の t は、ほとんど聞こえない;見分けるコツは a の強さ。can't は「キャーン」と強く、can は「クン」と弱い;believe it は v がくっついて「ビリーヴィッ」
+I can believe it.|アイ クン ビリーヴィッ|それは信じられるよ。
+I can't leave it.|アイ キャーン リーヴィッ|それは置いていけない。
+I didn't believe it.|アイ ディドゥン ビリーヴィッ|信じなかったよ。
+Have we met before?|ハブ ウィー メット ビフォー|ハヴィ メッ ビフォー|前に会ったことある？|Have we は弱く速く言うので「ハヴィ」に近くなる;met の t は、次の b の前で飲み込まれて「メッ」になる
+Have we met her before?|ハヴィ メラ ビフォー|前に彼女に会ったことある？
+We've met before.|ウィヴ メッ ビフォー|前に会ったことあるよ。
+Have we been here before?|ハヴィ ビン ヒア ビフォー|前にここに来たことある？
+She's my best friend.|シー イズ マイ ベスト フレンド|シーズ マイ ベス フレン|彼女は親友なの。|best の t は、次が子音だと消えて「ベス」になる;friend の最後の d もほとんど聞こえない
+She's my first friend.|シーズ マイ ファース フレン|彼女は最初の友達なの。
+He's my best friend.|ヒーズ マイ ベス フレン|彼は親友なの。
+She was my best friend.|シ ワズ マイ ベス フレン|彼女は親友だったの。
+Ask_him_about_it.|アスク ヒム アバウト イット|アスキマバウリッ|彼に聞いてみて。|him の h が消えて、Ask とつながり「アスキム」になる;him の m が about にくっついて「マバウ」になる;about it の t がラ行っぽくなる
+Ask her about it.|アスカラバウリッ|彼女に聞いてみて。
+Ask me about it.|アスク ミ アバウリッ|私に聞いて。
+I asked him about it.|アイ アスティマバウリッ|彼に聞いてみたよ。
+@s
+I'm going_to call_you back.|アイム ゴーイング トゥ コール ユー バック|アイム ガナ コーリュ バック|かけ直すね。|going to は gonna（ガナ）に縮む;call の l と you がくっついて「コーリュ」になる
+I'm going to pay you back.|アイム ガナ ペイユ バック|お金、返すね。
+I'm going to call him back.|アイム ガナ コーリム バック|彼にかけ直すね。
+I want you to call back.|アイ ウォンチュ タ コーゥ バック|かけ直してほしいな。
+I should_have told_him_about_it.|アイ シュッド ハブ トールド ヒム アバウト イット|アイ シュダ トウルディ マバウリッ|彼にそのことを言っておけばよかった。|should have は shoulda（シュダ）に縮む;him の h が消えて、told とつながり「トウルディム」になる;about it の t がラ行っぽくなる
+I should tell him about it.|アイ シュッ テリ マバウリッ|彼にそのことを言わなきゃ。
+I could have told him about it.|アイ クダ トウルディ マバウリッ|彼にそのことを言えたのに。
+I should have told her about it.|アイ シュダ トウルダ ラバウリッ|彼女にそのことを言っておけばよかった。
+I've got_to go.|アイブ ゴット トゥ ゴー|アイ ガラ ゴウ|もう行かなきゃ。|got to は gotta に縮み、t がラ行っぽくなって「ガラ」になる;I've の 've は、会話ではほぼ消える
+I want to go.|アイ ワナ ゴウ|行きたいな。
+I've got to know.|アイ ガラ ノウ|どうしても知りたい。
+I've got a cold.|アイ ガラ コウルド|風邪ひいちゃった。
+You don't have_to do that.|ユー ドント ハブ トゥ ドゥ ザット|ユ ドウン ハフタ ドゥ ザッ|そんなことしなくていいよ。|have to は v が f に変わって hafta（ハフタ）になる;don't の t は、次が子音だと消える
+You don't want to do that.|ユ ドウン ワナ ドゥ ザッ|それはやめたほうがいいよ。
+You didn't have to do that.|ユ ディドゥン ハフタ ドゥ ザッ|そんなことしなくてよかったのに。
+You just have to do that.|ユ ジャス ハフタ ドゥ ザッ|それをやるしかないよ。
+Let_me see_it.|レット ミー シー イット|レミ スィーイッ|見せて。|Let me は t が消えて lemme（レミ）に縮む;see it は間を空けずに「スィーイッ」とつなぐ
+Let me sit.|レミ スィッ|座らせて。
+Let me eat.|レミ イーッ|食べさせて。
+Let him see it.|レリム スィーイッ|彼に見せてあげて。
+I kind_of like_it.|アイ カインド オブ ライク イット|アイ カイナ ライキッ|わりと好きかも。|kind of は kinda（カイナ）に縮んで、d も f も消える;like it は k がくっついて「ライキッ」
+I don't like it.|アイ ドウン ライキッ|好きじゃないな。
+I kind of miss it.|アイ カイナ ミスィッ|ちょっと恋しいかも。
+I really like it.|アイ リーリ ライキッ|すごく好き。
+We're out_of milk.|ウィー アー アウト オブ ミルク|ウィア アウラ ミゥク|牛乳、切らしてるよ。|out of は outta に縮み、t がラ行っぽくなって「アウラ」になる;milk の l は「ゥ」に近い音
+We're out of money.|ウィア アウラ マニ|お金がないよ。
+We bought a lot of milk.|ウィ ボーラ ラーラ ミゥク|牛乳、たくさん買ったよ。
+We're out of luck.|ウィア アウラ ラック|ついてないね。
+I don't_know what_to say.|アイ ドント ノウ ワット トゥ セイ|アイ ダノウ ワッタ セイ|何て言えばいいかわからない。|don't know は dunno（ダノウ）に縮む;what to は t が重なって1つになり「ワッタ」になる;to は弱まって「タ」になる
+I don't know where to stay.|アイ ダノウ ウェア タ ステイ|どこに泊まればいいかわからない。
+I know what to say.|アイ ノウ ワッタ セイ|何て言えばいいかわかってる。
+I don't know what to see.|アイ ダノウ ワッタ スィー|何を見ればいいかわからない。
+You could_have called me.|ユー クッド ハブ コールド ミー|ユ クダ コーゥド ミ|電話くれてもよかったのに。|could have は coulda（クダ）に縮む;You は弱まって、短い「ユ」になる
+You could call me.|ユ クッ コーゥ ミ|電話してくれてもいいよ。
+You couldn't call me.|ユ クドゥン コーゥ ミ|電話できなかったんだね。
+He could have called me.|ヒ クダ コーゥド ミ|彼、電話くれてもよかったのに。
+Give_me_a break.|ギブ ミー ア ブレイク|ギミア ブレイク|勘弁してよ。|Give me は v が消えて gimme（ギミ）に縮む;a は弱まって、me のあとに軽くくっつく
+Give me a bag.|ギミア バーグ|袋をちょうだい。
+Give him a break.|ギヴィマ ブレイク|彼を大目に見てあげて。
+Give me a ride.|ギミア ライド|車に乗せてって。
+@m
+Nice to meet_you.|ナイス トゥ ミート ユー|ナイス タ ミーチュ|はじめまして。|meet you は t と y が混ざって「チュ」になる;to は弱まって「タ」になる
+Nice to see you.|ナイス タ スィーユ|会えてうれしい。
+I need to meet you.|アイ ニーッ タ ミーチュ|あなたに会わなきゃ。
+I'm here to meet you.|アイム ヒア タ ミーチュ|あなたに会いに来たの。
+Would_you help me?|ウッド ユー ヘルプ ミー|ウジュ ヘゥプ ミ|手伝ってくれる？|Would you は d と y が混ざって「ウジュ」になる;help の l は「ゥ」に近い音
+Could you tell me?|クジュ テゥ ミ|教えてくれる？
+Did you help me?|ディジュ ヘゥプ ミ|手伝ってくれたの？
+Would he help me?|ウディ ヘゥプ ミ|彼、手伝ってくれるかな？
+Don't_you like_it?|ドント ユー ライク イット|ドウンチュ ライキッ|気に入らない？|Don't you は t と y が混ざって「ドウンチュ」になる;like it は k がくっついて「ライキッ」
+Don't they like it?|ドウン ゼイ ライキッ|彼ら、気に入らないの？
+Do you like it?|ドゥユ ライキッ|気に入った？
+Didn't you like it?|ディドゥンチュ ライキッ|気に入らなかった？
+What_did_you say?|ワット ディド ユー セイ|ワディジュ セイ|何て言ったの？|What did は t が消えて「ワディ」になる;did you は d と y が混ざって「ディジュ」になる
+What did he say?|ワディディ セイ|彼、何て言ったの？
+What would you say?|ワッ ウジュ セイ|あなたなら何て言う？
+Why did you stay?|ワイ ディジュ ステイ|なんで残ったの？
+I miss_you so much.|アイ ミス ユー ソー マッチ|アイ ミシュ ソウ マッチ|すごく会いたい。|miss you は s と y が混ざって「ミシュ」になる
+I need you so much.|アイ ニージュ ソウ マッチ|あなたがすごく必要なの。
+I missed him so much.|アイ ミスティム ソウ マッチ|彼にすごく会いたかった。
+I owe you so much.|アイ オウユ ソウ マッチ|すごく感謝してる。
+How did_you know?|ハウ ディド ユー ノウ|ハウ ディジュ ノウ|なんでわかったの？|did you は d と y が混ざって「ディジュ」になる;過去の did か現在の do かは、「ジュ」が聞こえるかで見分けられる
+How do you know?|ハウ ドゥユ ノウ|なんで知ってるの？
+How would you know?|ハウ ウジュ ノウ|あなたにわかるわけないでしょ。
+How did he know?|ハウ ディディ ノウ|彼、なんでわかったの？
+I told_you so.|アイ トールド ユー ソー|アイ トウルジュ ソウ|だから言ったでしょ。|told you は d と y が混ざって「トウルジュ」になる
+I told him so.|アイ トウルディム ソウ|彼にはそう言ったよ。
+I'll tell you soon.|アイゥ テリュ スーン|もうすぐ教えるね。
+I thought so.|アイ ソーッ ソウ|そうだと思った。
+Can't_you stay?|キャント ユー ステイ|キャンチュ ステイ|いられないの？|Can't you は t と y が混ざって「キャンチュ」になる;「チュ」が聞こえたら can't、聞こえなければ can
+Can you stay?|ケニュ ステイ|いてくれる？
+Can't he stay?|キャーニ ステイ|彼はいられないの？
+Can't you say?|キャンチュ セイ|言えないの？
+Where did_you put_it?|ウェア ディド ユー プット イット|ウェア ディジュ プリッ|どこに置いたの？|did you は d と y が混ざって「ディジュ」になる;put it は t がラ行っぽくなって「プリッ」
+Where did he put it?|ウェア ディディ プリッ|彼、どこに置いたの？
+Where do you put it?|ウェア ドゥユ プリッ|いつもどこに置くの？
+When did you put it on?|ウェン ディジュ プリロン|いつ着たの？
+I bet_you're tired.|アイ ベット ユー アー タイアード|アイ ベチュア タイアド|きっと疲れてるよね。|bet you're は t と y が混ざって「ベチュア」になる;I bet は「賭けてもいい」から「きっと〜だよね」の意味
+I bet he's tired.|アイ ベリーズ タイアド|彼、きっと疲れてるよね。
+I know you're tired.|アイ ノウ ユア タイアド|疲れてるのはわかってるよ。
+I bet you're tied up.|アイ ベチュア タイダップ|きっと手が離せないよね。
