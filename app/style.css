@@ -14,7 +14,7 @@ h1 span{display:inline-block}h1 svg{display:block;width:100%;height:24px;margin-
 h2{font-size:21px;font-weight:700;margin:28px 0 10px}
 .sub{color:var(--sub);font-size:14px}
 .big{display:block;width:100%;min-height:60px;font-size:19px;font-weight:700;background:#141414;color:#fff}
-.hero .big{margin-top:18px}.hero .side{padding:0 20px;margin-top:14px}
+.hero .big{margin-top:14px}.lvp{font-size:14px;margin-top:8px}.num.one{grid-template-columns:minmax(0,1fr);margin-top:8px}.hero .side{padding:0 20px;margin-top:14px}
 .main{background:var(--ink);color:var(--bg)}
 .line{border:2px solid var(--ink);font-weight:700}
 .row{display:flex;flex-wrap:wrap;gap:8px}.row>*{flex:1 1 auto}
@@ -34,7 +34,7 @@ body.quiz #nav{display:none}
 .play svg{width:34px;height:34px;fill:var(--y)}.play.on{box-shadow:inset 0 0 0 5px #fff}
 .kata{font-size:clamp(25px,7.4vw,36px);font-weight:800;line-height:1.3;word-break:keep-all;overflow-wrap:anywhere}
 .ear .kata{text-align:center}.ear .kata[lang=en]{font-size:clamp(22px,6.4vw,30px)}
-.seg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+.seg{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:6px}
 .seg button{background:#e3b200;color:#141414;font-weight:700;padding:8px 4px}.seg button[aria-pressed=true]{background:#fff}
 .seg.s2 button{background:var(--soft);color:inherit}.seg.s2 button[aria-pressed=true]{background:var(--y);color:#141414}
 .q{font-size:18px;font-weight:700;margin:18px 0 10px}
