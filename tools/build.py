@@ -82,6 +82,10 @@ if __name__=='__main__':
       s=S[i-1];json.dump(P,open(f"{A}/{i}-{s['h']}.json",'w'));vo[str(i)]=v
       if v+' 1' not in log[0] or len(log)>1:print(i,s['en'],'\n  ','\n   '.join(log),flush=True)
   keep={f"{s['id']}-{s['h']}.json" for s in S}
+  # 更新前のスマホがまだ使うので、公開済みの直近3つの版の音声は消さない
+  for c in subprocess.run(['git','log','-3','--format=%H','--','app/data.js'],cwd=ROOT,capture_output=True,text=True).stdout.split():
+    t=subprocess.run(['git','show',c+':app/data.js'],cwd=ROOT,capture_output=True,text=True).stdout
+    keep|={f'{i}-{h}.json' for i,h in re.findall(r'^\{"id": (\d+),.*?"h": "(\w+)"',t,re.M)}
   for f in os.listdir(A):
     if f not in keep:os.remove(f'{A}/{f}')
   json.dump(vo,open(idx,'w'))

@@ -27,7 +27,7 @@ const copy=async(t,msg)=>{try{await navigator.clipboard.writeText(t);toast(msg)}
 const au=new Audio(),sy=window.speechSynthesis,mem={};let tk=0,onb=null,ac;
 const url=s=>`a/${s.id}-${s.h}.json`;
 const cacheP=(async()=>{try{return await caches.open('linkish-audio')}catch{return null}})();
-const raw=async u=>{const c=await cacheP;let r=c&&await c.match(u);if(r)return r;r=await fetch(u);if(!r.ok)throw 0;if(c)try{await c.put(u,r.clone())}catch{}return r};
+const raw=async u=>{const c=await cacheP;let r=c&&await c.match(u);if(r)return r;r=await fetch(u);if(r.status==404){const e=Error();e.name='Gone';throw e}if(!r.ok)throw 0;if(c)try{await c.put(u,r.clone())}catch{}return r};
 const load=s=>mem[s.id]??=raw(url(s)).then(r=>r.json()).then(p=>{const o={};for(const k in p)o[k]=URL.createObjectURL(new Blob([Uint8Array.from(atob(p[k]),c=>c.charCodeAt(0))],{type:'audio/mpeg'}));return o}).catch(e=>{delete mem[s.id];throw e});
 const drop=keep=>{for(const i in mem)if(!keep.includes(+i)){mem[i].then(o=>Object.values(o).forEach(URL.revokeObjectURL)).catch(()=>{});delete mem[i]}};
 const lit=b=>{onb?.classList.remove('on');onb=b;b?.classList.add('on')};
@@ -38,7 +38,7 @@ const SIL='data:audio/wav;base64,UklGRiQAAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAg
 const unlock=()=>{if(!unlocked++){au.src=SIL;au.play().catch(()=>{})}};
 const play=async(s,k,b,auto)=>{stop();const id=tk;lit(b);
  try{const o=await load(s);if(id!=tk)return;au.src=o[(k<0?'c':k)+(k>=0&&D.sp=='q'?'n':D.sp)];await au.play()}
- catch(e){if(id!=tk||e?.name=='AbortError')return;lit(null);if(e?.name=='NotAllowedError'){if(!auto)toast('もう一度押してみて。')}else toast('音を読み込めなかった。電波のあるところで一度開いてね。')}};
+ catch(e){if(id!=tk||e?.name=='AbortError')return;lit(null);if(e?.name=='Gone')return renew();if(e?.name=='NotAllowedError'){if(!auto)toast('もう一度押してみて。')}else toast('音を読み込めなかった。電波のあるところで一度開いてね。')}};
 const seq=(s,ks)=>{const go=async i=>{if(i>=ks.length)return;await play(s,ks[i],$(`.snd[data-a=sim][data-k="${ks[i]}"]`));const id=tk;if(onb)seqN=()=>setTimeout(()=>id==tk&&go(i+1),450)};go(0)};
 const sayJa=(t,b)=>{stop();const id=tk,bad=()=>{if(id==tk){lit(null);toast('このスマホでは日本語の読み上げが使えないみたい。')}};if(!sy)return bad();lit(b);
  const u=new SpeechSynthesisUtterance(t);u.lang='ja-JP';u.rate={s:.6,n:1,q:1.2}[D.sp];const v=sy.getVoices().find(v=>v.lang.replace('_','-')=='ja-JP');if(v)u.voice=v;
@@ -169,11 +169,13 @@ document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)r
 sy?.getVoices();
 
 /* 圏外用の保存と更新 */
+// 古い版のまま音声がサーバーから消えていたら、自分で新しい版に切り替える（途中の練習は保存済み）
+const renew=async()=>{toast('新しい版に切り替えるね。少し待って。');try{const r=await navigator.serviceWorker.getRegistration();if(!wait)await r.update();for(let i=0;i<40&&!wait&&!r.waiting;i++)await new Promise(f=>setTimeout(f,250));const w=wait||r.waiting;if(w)return w.postMessage('skip')}catch{}toast('音が見つからなかった。アプリを閉じて、開き直してみて。')};
 let wait=null;const upd=()=>{if(wait&&!$('.upd')&&!document.body.classList.contains('quiz'))app.insertAdjacentHTML('afterbegin','<div class="upd"><div class="in"><span>新しい版があるよ</span><button data-a="upd">更新する</button></div></div>')};
 const say=t=>{off=t;const e=$('#off');if(e)e.textContent=t};
 const keep=async()=>{const c=await cacheP;if(!c||!navigator.serviceWorker?.controller&&!(await navigator.serviceWorker?.getRegistration()))return say('このページは電波のあるところで使ってね。');
- try{const want=new Set(DATA.map(s=>new URL(url(s),location).href));for(const r of await c.keys())if(!want.has(r.url))await c.delete(r);let n=0;
- for(const s of DATA){if(!await c.match(url(s)))await raw(url(s));n++;if(n%5==0||n==DATA.length)say(`音声を保存中 ${n}/${DATA.length}`)}say('音声は全部保存したよ。圏外でも使える。');navigator.storage?.persist?.()}catch{say('音声の保存が途中だよ。電波のあるところで開き直してね。')}};
+ try{const want=new Set(DATA.map(s=>new URL(url(s),location).href));let n=0;
+ for(const s of DATA){if(!await c.match(url(s)))await raw(url(s));n++;if(n%5==0||n==DATA.length)say(`音声を保存中 ${n}/${DATA.length}`)}for(const r of await c.keys())if(!want.has(r.url))await c.delete(r);say('音声は全部保存したよ。圏外でも使える。');navigator.storage?.persist?.()}catch{say('音声の保存が途中だよ。電波のあるところで開き直してね。')}};
 home();
 (async()=>{try{const r=await navigator.serviceWorker.register('sw.js',{updateViaCache:'none'});const w=x=>{if(x&&navigator.serviceWorker.controller){wait=x;upd()}};w(r.waiting);
  r.addEventListener('updatefound',()=>{const n=r.installing;n.addEventListener('statechange',()=>n.state=='installed'&&w(n))});
