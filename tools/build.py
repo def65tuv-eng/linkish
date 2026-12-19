@@ -32,6 +32,34 @@ def more(out):
       c=[x[f] for x in A]; assert len(set(c))==len(c),(s['id'],[x for x in c if c.count(x)>1])
     assert all(len(x)==4 for x in A),s['id']
   return out
+def talks():
+  out=[];
+  for l in open(ROOT+'/tools/talks.txt').read().split('\n'):
+    if not l or l[0]=='#': continue
+    m=re.match(r'(\d+) ([kg]) (.+)\|(.+)$',l)
+    if m: out.append(dict(id=int(m[1]),p=m[2],c=1,nv=m[3],sc=m[4],d=[],why=[]));continue
+    t=out[-1]
+    if l[0]=='?': t['q'],*t['a']=l[1:].split('|');assert len(set(t['a']))==4,l
+    elif l[0]=='!': t['why'].append(l[1:])
+    else:
+      w,en,jp,nv,ja=l.split('|');t['d'].append([en,nv,ja,'L',jp,w])
+  for t in out: t['en']=t['d'][0][0]+(' …' if len(t['d'])>1 else '');assert t['q'] and t['why']
+  return out
+def split(t): return [x.strip() for x in re.findall(r'[^.?!]+[.?!]',t)]
+def talk(t):
+  import numpy as np,soundfile as sf
+  P={};W=[];log=[]
+  for i,d in enumerate(t['d']):
+    v=d[5].lower();ipa=' '.join(native(x,lambda s:k.tokenizer.phonemize(s,'en-us')) for x in split(d[0]))
+    bad=set(ipa)-set(k.tokenizer.vocab);assert not bad,(d[0],ipa,bad)
+    a,sr=k.create(ipa,voice=VO[v][0],speed=VO[v][1],is_phonemes=True);w=tempfile.mktemp('.wav');sf.write(w,a,sr)
+    P[f'{i}n'],P[f'{i}s']=ff(w,1),ff(w,SLOW);h=hear(P[f'{i}n'])
+    if sim(d[0],h)<.99:log.append(f'{t["id"]}-{i} {d[0]} → [{h}]   {ipa}')
+    n=w+'n.wav';subprocess.run(['ffmpeg','-v','error','-y','-i',w,'-af','loudnorm=I=-17:TP=-2','-ar','24000',n],check=True)
+    W+=[sf.read(n)[0],np.zeros(int(24000*.3))];os.remove(w);os.remove(n)
+  w=tempfile.mktemp('.wav');sf.write(w,np.concatenate(W[:-1]),24000)
+  P.update(cn=ff(w,1),cs=ff(w,SLOW),cq=ff(w,FAST));os.remove(w)
+  return t['id'],{a:base64.b64encode(b).decode() for a,b in P.items()},log
 def init():
   global k,rec
   import onnxruntime as ort,sherpa_onnx
@@ -76,11 +104,20 @@ if __name__=='__main__':
   S=load();ipa=open(ROOT+'/tools/ipa.py').read();A=ROOT+'/app/a';idx=ROOT+'/tools/voices.json'
   vo=json.load(open(idx)) if os.path.exists(idx) else {}
   for s in S: s['h']=hashlib.md5(json.dumps([REV,ipa,PREF.get(s['id']),s['en'],[d[0] for d in s['d']]]+[[d[0],_ipa.FIX[d[0]]] for d in s['d'] if d[0] in _ipa.FIX]).encode()).hexdigest()[:8]
+  T=talks()
+  for t in T: t['h']=hashlib.md5(json.dumps([1,ipa,[[d[0],d[5],[_ipa.FIX.get(x) for x in split(d[0])]] for d in t['d']]]).encode()).hexdigest()[:8]
   todo=[s for s in S if not os.path.exists(f"{A}/{s['id']}-{s['h']}.json")]
   with ProcessPoolExecutor(2,initializer=init) as ex:
     for i,v,P,log in ex.map(one,todo):
       s=S[i-1];json.dump(P,open(f"{A}/{i}-{s['h']}.json",'w'));vo[str(i)]=v
       if v+' 1' not in log[0] or len(log)>1:print(i,s['en'],'\n  ','\n   '.join(log),flush=True)
+  tt=[t for t in T if not os.path.exists(f"{A}/{t['id']}-{t['h']}.json")]
+  if tt:
+    with ProcessPoolExecutor(2,initializer=init) as ex:
+      for i,P,log in ex.map(talk,tt):
+        json.dump(P,open(f"{A}/{i}-{next(t for t in tt if t['id']==i)['h']}.json",'w'))
+        if log:print('\n'.join(log),flush=True)
+  S+=T
   keep={f"{s['id']}-{s['h']}.json" for s in S}
   # 更新前のスマホがまだ使うので、公開済みの直近3つの版の音声は消さない
   for c in subprocess.run(['git','log','-3','--format=%H','--','app/data.js'],cwd=ROOT,capture_output=True,text=True).stdout.split():
@@ -89,5 +126,5 @@ if __name__=='__main__':
   for f in os.listdir(A):
     if f not in keep:os.remove(f'{A}/{f}')
   json.dump(vo,open(idx,'w'))
-  for s in S:s['v']=vo[str(s['id'])]
+  for s in S:s['v']=vo.get(str(s['id']),'')
   open(ROOT+'/app/data.js','w').write('// tools/build.py が作るファイル。直すときは tools/sentences.txt を直す\nconst DATA=[\n'+',\n'.join(json.dumps(s,ensure_ascii=False) for s in S)+'\n];\n')

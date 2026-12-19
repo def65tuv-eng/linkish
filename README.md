@@ -5,6 +5,7 @@
 - `app/` … 公開するアプリ本体
 - `tools/sentences.txt` … 問題文、日本読み、ネイティブ読み、意味、解説、外れの選択肢
 - `tools/more.txt` … 人（you / he / she など）の聞き分け用と、追加の似ている文
+- `tools/talks.txt` … 会話と長い文の問題
 - `tools/fix.json` … 発音記号の手直し
 - `tools/build.py` … `sentences.txt` から音声と `app/data.js` を作る
 - `.github/workflows/pages.yml` … `main` に入れると GitHub Pages に公開する（Settings > Pages の Source は GitHub Actions）
