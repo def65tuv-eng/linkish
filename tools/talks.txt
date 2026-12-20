@@ -1,8 +1,12 @@
-# 会話(k)と長い文(g)。 「番号 種類 題名|場面」 → 「F/M|英文|日本読み|ネイティブ読み|意味」 → 「?質問|正解|外れ|外れ|外れ」 → 「!解説」
+# 会話(k)と長い文(g)。 「番号 種類 題名|場面」 → 「F/M|英文|日本読み|ネイティブ読み|意味」 → 「=出題するせりふの番号（0から）」 → 「~似ている文|ネイティブ読み|意味」×3 → 「?質問|正解|外れ|外れ|外れ」 → 「!解説」
 51 k 遅刻の言いわけ|待ち合わせ場所で
 F|Where have you been? I've been waiting for an hour.|ウェア ハブ ユー ビーン。アイブ ビーン ウェイティング フォー アン アワー|ウェラヴュ ビン？ アイヴ ビン ウェイリン フォラナワ|どこにいたの？ 1時間も待ってたんだけど。
 M|I'm so sorry. I got on the wrong train.|アイム ソー ソーリー。アイ ゴット オン ザ ロング トレイン|アイム ソウ ソーリ。 アイ ガロン ザ ローン チュレイン|ほんとごめん。電車を乗り間違えたんだ。
 F|Again? You've got to be kidding me.|アゲイン。ユーブ ゴット トゥ ビー キディング ミー|アゲン？ ユヴ ガラ ビ キリン ミ|また？ 冗談でしょ。
+=1
+~I'm so sorry. I got off the wrong train.|アイム ソウ ソーリ。 アイ ガロフ ザ ローン チュレイン|ほんとごめん。違う電車から降りちゃったんだ。
+~I'm so sorry. I got on the last train.|アイム ソウ ソーリ。 アイ ガロン ザ ラス チュレイン|ほんとごめん。終電に乗ったんだ。
+~I'm so sorry. I got on the wrong plane.|アイム ソウ ソーリ。 アイ ガロン ザ ローン プレイン|ほんとごめん。飛行機を乗り間違えたんだ。
 ?彼はなんで遅れたの？|電車を乗り間違えた|電車が止まっていた|寝坊した|時間を勘違いしていた
 !for an hour は全部つながって「フォラナワ」になる
 !got on の t がラ行っぽくなって「ガロン」になる
@@ -11,6 +15,10 @@ F|Again? You've got to be kidding me.|アゲイン。ユーブ ゴット トゥ 
 M|Did you eat the last piece of pizza?|ディド ユー イート ザ ラスト ピース オブ ピザ|ディジュ イーッ ザ ラス ピーサ ピーツァ|最後のピザ、食べた？
 F|It wasn't me. Ask your brother.|イット ワズント ミー。アスク ユア ブラザー|イッ ワズン ミ。 アスキュア ブラザ|私じゃないよ。弟に聞いて。
 M|I did. He told me to ask you.|アイ ディド。ヒー トールド ミー トゥ アスク ユー|アイ ディッ。 ヒ トウルミ タ アスキュ|聞いたよ。君に聞けって言われた。
+=2
+~I did. She told me to ask you.|アイ ディッ。 シ トウルミ タ アスキュ|聞いたよ。彼女が、君に聞けって。
+~I did. He told me to ask her.|アイ ディッ。 ヒ トウルミ タ アスカ|聞いたよ。彼女に聞けって言われた。
+~I did. He told me not to ask you.|アイ ディッ。 ヒ トウルミ ナッ タ アスキュ|聞いたよ。君には聞くなって言われた。
 ?彼が先に聞いた相手は？|弟|彼女|母親|まだだれにも聞いていない
 !piece of の f が消えて「ピーサ」になる
 !I did. は「もう聞いた」の意味。短い返事ほど大事な情報が入っている
@@ -20,6 +28,10 @@ F|Are you still coming over tonight?|アー ユー スティル カミング オ
 M|I want to, but I have to work late.|アイ ウォント トゥ バット アイ ハブ トゥ ワーク レイト|アイ ワナ、 バライ ハフタ ワーク レイッ|行きたいんだけど、残業なんだ。
 F|That's all right. How about tomorrow?|ザッツ オール ライト。ハウ アバウト トゥモロー|ザッツォー ライッ。 ハウバウッ トゥマロウ|大丈夫だよ。明日はどう？
 M|Tomorrow works. I'll bring dinner.|トゥモロー ワークス。アイル ブリング ディナー|トゥマロウ ワークス。 アイゥ ブリン ディナ|明日ならいいよ。夕食を持って行くね。
+=1
+~I want to, but I had to work late.|アイ ワナ、 バライ ハッ タ ワーク レイッ|行きたいんだけど、残業だったんだ。
+~I wanted to, but I have to work late.|アイ ウォニッ タ、 バライ ハフタ ワーク レイッ|行きたかったんだけど、残業なんだ。
+~I want to, but he has to work late.|アイ ワナ、 バリ ハスタ ワーク レイッ|行きたいんだけど、彼が残業なんだ。
 ?明日、彼は何をする？|夕食を持って行く|残業する|夕食をおごってもらう|彼女に電話をかけ直す
 !but I の t がラ行っぽくなって「バライ」になる
 !have to は「ハフタ」。work の前で急に速くなる
@@ -29,6 +41,10 @@ M|I can't find my keys. Have you seen them?|アイ キャント ファインド 
 F|Did you check your coat?|ディド ユー チェック ユア コート|ディジュ チェッキュア コウッ|コートは見た？
 M|I checked it twice.|アイ チェックト イット トゥワイス|アイ チェクティッ トゥワイス|2回見たよ。
 F|What about the door? You left them in it again.|ワット アバウト ザ ドア。ユー レフト ゼム イン イット アゲイン|ワラバウッ ザ ドア？ ユ レフ ゼミニッ アゲン|ドアは？ また差しっぱなしだよ。
+=3
+~What about the door? You left it open again.|ワラバウッ ザ ドア？ ユ レフティロウプナゲン|ドアは？ また開けっぱなしだよ。
+~What about the drawer? You left them in it again.|ワラバウッ ザ ドゥローア？ ユ レフ ゼミニッ アゲン|引き出しは？ また入れっぱなしだよ。
+~What about the door? She left them in it again.|ワラバウッ ザ ドア？ シ レフ ゼミニッ アゲン|ドアは？ 彼女がまた差しっぱなしだよ。
 ?鍵はどこにあった？|ドアに差したまま|コートの中|テーブルの上|車の中
 !What about は t がラ行っぽくなって「ワラバウッ」になる
 !left them in it は「レフ ゼミニッ」とひとまとまり。them と it を聞き逃しやすい
@@ -38,6 +54,10 @@ F|What are you doing this weekend?|ワット アー ユー ドゥーイング �
 M|Nothing. Why?|ナッシング。ホワイ|ナスィン。 ワイ？|何も。なんで？
 F|I'm moving out, and I need a hand.|アイム ムービング アウト アンド アイ ニード ア ハンド|アイム ムーヴィン ナウッ、 アナイ ニーダ ハーン|引っ越すから、手を貸してほしいの。
 M|Did I say nothing? I meant I'm really busy.|ディド アイ セイ ナッシング。アイ メント アイム リアリー ビジー|ディライ セイ ナスィン？ アイ メンタイム リーリ ビズィ|何もないって言った？ すごく忙しいって意味だったんだ。
+=2
+~I'm moving in, and I need a hand.|アイム ムーヴィ ニン、 アナイ ニーダ ハーン|引っ越してくるから、手を貸してほしいの。
+~I'm moving out, and I need a van.|アイム ムーヴィン ナウッ、 アナイ ニーダ ヴァーン|引っ越すから、トラックが必要なの。
+~He's moving out, and he needs a hand.|ヒーズ ムーヴィン ナウッ、 アンディ ニーザ ハーン|彼が引っ越すから、手を貸してほしいんだって。
 ?彼の本音は？|手伝いたくない|喜んで手伝う|週末は本当に仕事がある|自分も引っ越したい
 !need a hand は「手を貸してほしい」。need a がつながって「ニーダ」になる
 !Did I は d がラ行っぽくなって「ディライ」になる
@@ -47,6 +67,10 @@ M|How did your interview go?|ハウ ディド ユア インタビュー ゴー|�
 F|I think it went pretty well. They want me to come back on Friday.|アイ シンク イット ウェント プリティー ウェル。ゼイ ウォント ミー トゥ カム バック オン フライデー|アイ スィンキッ ウェン プリリ ウェゥ。 ゼイ ウォン ミ タ カム バーコン フライデイ|けっこううまくいったと思う。金曜にまた来てって。
 M|That's great! Did you tell your mom?|ザッツ グレイト。ディド ユー テル ユア マム|ザッツ グレイッ！ ディジュ テリュア マーム|すごい！ お母さんには言った？
 F|Not yet. Don't say anything, okay?|ノット イエット。ドント セイ エニシング オーケー|ナッ イェッ。 ドウン セイ エニスィン、 オウケイ？|まだ。何も言わないでね。
+=3
+~Not yet. Don't sign anything, okay?|ナッ イェッ。 ドウン サイン エニスィン、 オウケイ？|まだ。何にもサインしないでね。
+~Not yet. Don't say everything, okay?|ナッ イェッ。 ドウン セイ エヴリスィン、 オウケイ？|まだ。全部は言わないでね。
+~Not yet. Don't send anything, okay?|ナッ イェッ。 ドウン セン エニスィン、 オウケイ？|まだ。何も送らないでね。
 ?彼女が頼んだことは？|お母さんにまだ言わないで|お母さんに伝えておいて|金曜日に送ってほしい|面接の練習に付き合って
 !pretty の t がラ行っぽくなって「プリリ」になる
 !want me to は t が消えて「ウォン ミ タ」になる
@@ -56,6 +80,10 @@ F|Did you hear that dog last night?|ディド ユー ヒア ザット ドッグ 
 M|Hear it? I couldn't sleep at all.|ヒア イット。アイ クドント スリープ アット オール|ヒアリッ？ アイ クドゥン スリーパローゥ|聞こえたも何も、全然眠れなかったよ。
 F|We should talk to the owner about it.|ウィー シュッド トーク トゥ ザ オーナー アバウト イット|ウィ シュッ トーク タ ズィ オウナ アバウリッ|飼い主に話したほうがいいよ。
 M|I would, but he's kind of scary.|アイ ウッド バット ヒー イズ カインド オブ スケアリー|アイ ウッ、 バリーズ カイナ スケアリ|そうしたいけど、あの人ちょっと怖いんだよ。
+=3
+~I would, but she's kind of scary.|アイ ウッ、 バッ シーズ カイナ スケアリ|そうしたいけど、彼女ちょっと怖いんだよ。
+~I would, but it's kind of scary.|アイ ウッ、 バリッツ カイナ スケアリ|そうしたいけど、それちょっと怖いんだよ。
+~I would, but he's kind of scared.|アイ ウッ、 バリーズ カイナ スケアド|そうしたいけど、あの人ちょっとおびえてるんだよ。
 ?彼が話しに行きたくない理由は？|飼い主がちょっと怖いから|犬が怖いから|もう話したから|気にならなかったから
 !at all は「アローゥ」。sleep とつながって「スリーパローゥ」になる
 !but he's は h が消え、t がラ行っぽくなって「バリーズ」になる。ここで犬ではなく人の話だとわかる
@@ -65,6 +93,10 @@ M|Can I get a cup of coffee and a bagel?|キャン アイ ゲット ア カッ�
 F|Sure. Do you want it to go?|シュア。ドゥー ユー ウォント イット トゥ ゴー|シュア。 ドゥユ ウォニッ タ ゴウ|はい。お持ち帰りですか？
 M|No, I'll have it here.|ノー アイル ハブ イット ヒア|ノウ、 アイゥ ハヴィッ ヒア|いえ、ここで食べます。
 F|All right. It'll be out in a minute.|オール ライト。イットゥル ビー アウト イン ア ミニット|オーライッ。 イルビ アウリナ ミニッ|わかりました。すぐお出しします。
+=1
+~Sure. Do you want to go?|シュア。 ドゥユ ワナ ゴウ|はい。行きたいですか？
+~Sure. Do you want it toasted?|シュア。 ドゥユ ウォニッ トウスティッ|はい。焼きますか？
+~Sure. Does he want it to go?|シュア。 ダズィ ウォニッ タ ゴウ|はい。彼の分は、お持ち帰りですか？
 ?彼はどうする？|店で食べる|持ち帰る|コーヒーだけ頼む|注文をやめる
 !and a は d が消えて「アナ」になる
 !to go は「持ち帰り」。want it は t が弱まって「ウォニッ」になる
@@ -74,6 +106,10 @@ F|Who's that guy talking to Emma?|フーズ ザット ガイ トーキング ト
 M|That's her new boss. Why?|ザッツ ハー ニュー ボス。ホワイ|ザッツァ ヌー ボース。 ワイ？|彼女の新しい上司だよ。なんで？
 F|He looks kind of familiar.|ヒー ルックス カインド オブ ファミリアー|ヒ ルックス カイナ ファミリャ|なんか見たことある気がして。
 M|He should. You went out with him in college.|ヒー シュッド。ユー ウェント アウト ウィズ ヒム イン カレッジ|ヒ シュッ。 ユ ウェンタウッ ウィズィ ミン カーレッジ|そりゃそうだよ。大学のとき付き合ってたじゃん。
+=3
+~He should. She went out with him in college.|ヒ シュッ。 シ ウェンタウッ ウィズィ ミン カーレッジ|そりゃそうだよ。大学のとき彼女と付き合ってたじゃん。
+~He should. You worked out with him in college.|ヒ シュッ。 ユ ワークタウッ ウィズィ ミン カーレッジ|そりゃそうだよ。大学のとき一緒に運動してたじゃん。
+~He should. You went out with them in college.|ヒ シュッ。 ユ ウェンタウッ ウィズ ゼミン カーレッジ|そりゃそうだよ。大学のときあの人たちと遊んでたじゃん。
 ?その男の人は？|彼女が大学時代に付き合っていた人|エマの彼氏|大学の先生|彼の新しい上司
 !That's her は h が消えて「ザッツァ」になる
 !went out with は「付き合っていた」。went out がつながって「ウェンタウッ」になる
@@ -83,60 +119,104 @@ M|What did you get her for her birthday?|ワット ディド ユー ゲット �
 F|I got her a scarf. What about you?|アイ ゴット ハー ア スカーフ。ワット アバウト ユー|アイ ガララ スカーフ。 ワラバウチュ|スカーフにした。あなたは？
 M|Wait. It's her birthday today?|ウェイト。イッツ ハー バースデー トゥデイ|ウェイッ。 イッツァ バースデイ トゥデイ|待って。今日が誕生日？
 F|You've got about ten minutes. Go.|ユーブ ゴット アバウト テン ミニッツ。ゴー|ユヴ ガラバウッ テン ミニッツ。 ゴウ|あと10分くらいあるよ。行って。
+=0
+~What did he get her for her birthday?|ワディディ ゲラ フォラ バースデイ|彼は、彼女の誕生日に何を買ったの？
+~What did you get him for his birthday?|ワディジュ ゲリム フォリズ バースデイ|彼の誕生日に何を買ったの？
+~What did she get you for your birthday?|ワディッ シ ゲッチュ フォリュア バースデイ|彼女は、あなたの誕生日に何を買ってくれたの？
 ?彼について正しいのは？|誕生日を忘れていた|スカーフを買った|10分遅刻した|もうプレゼントを渡した
 !get her / got her は h が消え、t がラ行っぽくなって「ゲラ」「ガラ」になる
 !about you は t と y が混ざって「アバウチュ」になる
 !It's her は「イッツァ」。It's a とほとんど同じ音なので、流れで判断する
 61 g 電話できなかった理由|友だちに
 F|I was going to call you last night, but I fell asleep on the couch.|アイ ワズ ゴーイング トゥ コール ユー ラスト ナイト バット アイ フェル アスリープ オン ザ カウチ|アイ ワズ ガナ コーリュ ラス ナイッ、 バライ フェラスリーポン ザ カウチ|ゆうべ電話しようと思ってたんだけど、ソファで寝ちゃったの。
+=0
+~I was going to call him last night, but I fell asleep on the couch.|アイ ワズ ガナ コーリム ラス ナイッ、 バライ フェラスリーポン ザ カウチ|ゆうべ彼に電話しようと思ってたんだけど、ソファで寝ちゃったの。
+~I was going to call you last night, but he fell asleep on the couch.|アイ ワズ ガナ コーリュ ラス ナイッ、 バリ フェラスリーポン ザ カウチ|ゆうべ電話しようと思ってたんだけど、彼がソファで寝ちゃったの。
+~I was going to call you last night, but I fell asleep on the bus.|アイ ワズ ガナ コーリュ ラス ナイッ、 バライ フェラスリーポン ザ バス|ゆうべ電話しようと思ってたんだけど、バスで寝ちゃったの。
 ?電話しなかった理由は？|ソファで寝てしまったから|電話が壊れたから|仕事で忙しかったから|番号をなくしたから
 !was going to は「〜するつもりだった（でもしなかった）」。聞こえたら、次の but を待つ
 !fell asleep on は全部つながって「フェラスリーポン」になる
 62 g 断り方のアドバイス|友だちに
 M|If you don't want to go, just tell him you've got to work.|イフ ユー ドント ウォント トゥ ゴー ジャスト テル ヒム ユーブ ゴット トゥ ワーク|イフュ ドウン ワナ ゴウ、 ジャス テリム ユヴ ガラ ワーク|行きたくないなら、仕事があるって彼に言えばいいよ。
+=0
+~If you don't want to go, just tell her you've got to work.|イフュ ドウン ワナ ゴウ、 ジャス テラ ユヴ ガラ ワーク|行きたくないなら、仕事があるって彼女に言えばいいよ。
+~If he doesn't want to go, just tell him you've got to work.|イフィ ダズン ワナ ゴウ、 ジャス テリム ユヴ ガラ ワーク|彼が行きたくないなら、あなたに仕事があるって彼に言えばいいよ。
+~If you don't want to go, just tell him you've got to walk.|イフュ ドウン ワナ ゴウ、 ジャス テリム ユヴ ガラ ウォーク|行きたくないなら、歩かなきゃいけないって彼に言えばいいよ。
 ?どうすればいいと言っている？|仕事があると言う|行きたくないと正直に言う|代わりの人に行ってもらう|仕事を休む
 !want to は「ワナ」、got to は「ガラ」。1文に縮む言葉が2つ入っている
 !tell him は h が消えて「テリム」になる
 63 g 心配な彼女|家族の話
 F|I told her not to worry about it, but she's been up all night.|アイ トールド ハー ノット トゥ ウォーリー アバウト イット バット シー イズ ビーン アップ オール ナイト|アイ トウルダ ナッ タ ワーリ アバウリッ、 バッ シーズ ビナッポー ナイッ|気にしないでって言ったのに、彼女、一晩中起きてたの。
+=0
+~I told her not to worry about it, but she's been out all night.|アイ トウルダ ナッ タ ワーリ アバウリッ、 バッ シーズ ビナウロー ナイッ|気にしないでって言ったのに、彼女、一晩中出かけてたの。
+~I told him not to worry about it, but he's been up all night.|アイ トウルディム ナッ タ ワーリ アバウリッ、 バリーズ ビナッポー ナイッ|気にしないでって言ったのに、彼、一晩中起きてたの。
+~I told them not to worry about it, but they've been up all night.|アイ トウゥ ゼム ナッ タ ワーリ アバウリッ、 バッ ゼイヴ ビナッポー ナイッ|気にしないでって言ったのに、あの人たち、一晩中起きてたの。
 ?彼女はどうしていた？|一晩中起きていた|ぐっすり寝ていた|一晩中出かけていた|もう気にしていなかった
 !not to worry の not は弱い。「ナッ」を聞き逃すと意味が逆になる
 !been up all は全部つながって「ビナッポー」になる
 64 g 帰りのおつかい|電話で
 M|Could you pick up some milk on your way home? We're almost out.|クッド ユー ピック アップ サム ミルク オン ユア ウェイ ホーム。ウィー アー オールモスト アウト|クジュ ピッカッ サム ミゥコニュア ウェイ ホウム？ ウィア オーモウスタウッ|帰りに牛乳を買ってきてくれる？ もうすぐなくなるんだ。
+=0
+~Could you pick up some meat on your way home? We're almost out.|クジュ ピッカッ サム ミーロニュア ウェイ ホウム？ ウィア オーモウスタウッ|帰りにお肉を買ってきてくれる？ もうすぐなくなるんだ。
+~Could he pick up some milk on his way home? We're almost out.|クディ ピッカッ サム ミゥコニズ ウェイ ホウム？ ウィア オーモウスタウッ|彼、帰りに牛乳を買ってきてくれるかな？ もうすぐなくなるんだ。
+~Could you pick up some milk on your way home? We're all out.|クジュ ピッカッ サム ミゥコニュア ウェイ ホウム？ ウィア オーラウッ|帰りに牛乳を買ってきてくれる？ もう全然ないんだ。
 ?頼まれたことは？|帰りに牛乳を買う|牛乳を冷蔵庫に入れる|できるだけ早く帰る|牛乳を全部飲む
 !milk on your は k がくっついて「ミゥコニュア」になる
 !almost out は「もうすぐなくなる」。t がくっついて「オーモウスタウッ」になる
 65 g 口をきかない2人|職場のうわさ
 F|I don't know what he said to her, but she's not talking to him at all.|アイ ドント ノウ ワット ヒー セッド トゥ ハー バット シー イズ ノット トーキング トゥ ヒム アット オール|アイ ダノウ ワリ セッ トゥア、 バッ シーズ ナッ トーキン トゥイマローゥ|彼が何を言ったか知らないけど、彼女、彼と全然口をきいてないの。
+=0
+~I don't know what she said to him, but he's not talking to her at all.|アイ ダノウ ワッ シ セッ トゥイム、 バリーズ ナッ トーキン トゥアラローゥ|彼女が何を言ったか知らないけど、彼、彼女と全然口をきいてないの。
+~I don't know what he said to her, but she's not talking to them at all.|アイ ダノウ ワリ セッ トゥア、 バッ シーズ ナッ トーキン トゥ ゼマローゥ|彼が何を言ったか知らないけど、彼女、あの人たちと全然口をきいてないの。
+~I know what he said to her, but she's not talking to him at all.|アイ ノウ ワリ セッ トゥア、 バッ シーズ ナッ トーキン トゥイマローゥ|彼が何を言ったかは知ってるけど、彼女、彼と全然口をきいてないの。
 ?今の状況は？|彼女が彼と口をきいていない|彼が彼女と口をきいていない|2人は仲直りした|彼が何を言ったか、みんな知っている
 !what he は h が消えて「ワリ」になる
 !to him at all は全部つながって「トゥイマローゥ」になる
 !she と he のどちらが先に出るかで、だれが怒っているかがわかる
 66 g 辞めた日のこと|友だちに
 M|You should have seen the look on his face when I told him I quit.|ユー シュッド ハブ シーン ザ ルック オン ヒズ フェイス ウェン アイ トールド ヒム アイ クイット|ユ シュダ スィーン ザ ルッコニズ フェイス、 ウェナイ トウルディマイ クウィッ|辞めるって言ったときの彼の顔、見せたかったよ。
+=0
+~You should have seen the look on her face when I told her I quit.|ユ シュダ スィーン ザ ルッコナ フェイス、 ウェナイ トウルダライ クウィッ|辞めるって言ったときの彼女の顔、見せたかったよ。
+~You should have seen the look on his face when I told him I lied.|ユ シュダ スィーン ザ ルッコニズ フェイス、 ウェナイ トウルディマイ ライド|嘘をついたって言ったときの彼の顔、見せたかったよ。
+~You should have seen the look on his face when he told me he quit.|ユ シュダ スィーン ザ ルッコニズ フェイス、 ウェニ トウルミ イ クウィッ|彼が辞めるって言ったときの顔、見せたかったよ。
 ?話している人は何をした？|辞めると彼に伝えた|彼をクビにした|彼に写真を見せた|彼に謝った
 !should have seen は「見せたかったよ」の決まり文句。「シュダ」に縮む
 !on his は h が消えて、look とつながり「ルッコニズ」になる
 !told him I は全部つながって「トウルディマイ」になる
 67 g 締め切り|クラスメイトに
 F|I thought I had a lot of time, but it turns out it's due tomorrow.|アイ ソート アイ ハド ア ロット オブ タイム バット イット ターンズ アウト イッツ デュー トゥモロー|アイ ソーライ ハーダ ラーラ タイム、 バリッ ターンザウリッツ ドゥー トゥマロウ|時間はたっぷりあると思ってたのに、締め切り、明日だったの。
+=0
+~I thought I had a lot of time, but it turns out it's due today.|アイ ソーライ ハーダ ラーラ タイム、 バリッ ターンザウリッツ ドゥー トゥデイ|時間はたっぷりあると思ってたのに、締め切り、今日だったの。
+~I thought I had a lot of time, but it turns out it was due yesterday.|アイ ソーライ ハーダ ラーラ タイム、 バリッ ターンザウリッ ワズ ドゥー イェスタデイ|時間はたっぷりあると思ってたのに、締め切り、昨日だったの。
+~I thought he had a lot of time, but it turns out it's due tomorrow.|アイ ソーリ ハーダ ラーラ タイム、 バリッ ターンザウリッツ ドゥー トゥマロウ|彼には時間がたっぷりあると思ってたのに、締め切り、明日だったの。
 ?締め切りは？|明日だった|先に延びた|まだずっと先|もう過ぎていた
 !I thought は「〜と思ってた（でも違った）」。聞こえたら、あとで話がひっくり返る
 !a lot of は「ラーラ」、but it は「バリッ」。t が続けてラ行っぽくなる
 68 g 夕食の直前に|昨日の話
 M|We were about to sit down and eat when the lights went out.|ウィー ワー アバウト トゥ シット ダウン アンド イート ウェン ザ ライツ ウェント アウト|ウィ ワ アバウッ タ スィッ ダウナニーッ、 ウェン ザ ライツ ウェンタウッ|座って食べようとしたところで、電気が消えたんだ。
+=0
+~We were about to sit down and eat when the lights came on.|ウィ ワ アバウッ タ スィッ ダウナニーッ、 ウェン ザ ライツ ケイモン|座って食べようとしたところで、電気がついたんだ。
+~We were about to sit down and read when the lights went out.|ウィ ワ アバウッ タ スィッ ダウナン リーッ、 ウェン ザ ライツ ウェンタウッ|座って本を読もうとしたところで、電気が消えたんだ。
+~They were about to sit down and eat when the lights went out.|ゼイ ワ アバウッ タ スィッ ダウナニーッ、 ウェン ザ ライツ ウェンタウッ|あの人たちが座って食べようとしたところで、電気が消えたんだ。
 ?何が起きた？|食べようとしたら電気が消えた|食べ終わってから出かけた|食事中にお客さんが来た|電気を消して寝た
 !were about to は「ちょうど〜するところだった」
 !down and eat は全部つながって「ダウナニーッ」になる
 !went out は主語が lights なので「消えた」。人が主語なら「出かけた」
 69 g 手伝いたいけど|職場で
 F|I'd love to help you out, but I've got to be out of here in five minutes.|アイド ラブ トゥ ヘルプ ユー アウト バット アイブ ゴット トゥ ビー アウト オブ ヒア イン ファイブ ミニッツ|アイッ ラヴ タ ヘゥピュ アウッ、 バライ ガラ ビ アウラ ヒア イン ファイヴ ミニッツ|手伝いたいんだけど、5分後にはここを出なきゃいけないの。
+=0
+~I'd love to help you out, but I've got to be out of here in nine minutes.|アイッ ラヴ タ ヘゥピュ アウッ、 バライ ガラ ビ アウラ ヒア イン ナイン ミニッツ|手伝いたいんだけど、9分後にはここを出なきゃいけないの。
+~I'd love to help him out, but I've got to be out of here in five minutes.|アイッ ラヴ タ ヘゥピマウッ、 バライ ガラ ビ アウラ ヒア イン ファイヴ ミニッツ|彼を手伝いたいんだけど、5分後にはここを出なきゃいけないの。
+~He'd love to help you out, but he's got to be out of here in five minutes.|ヒーッ ラヴ タ ヘゥピュ アウッ、 バリーズ ガラ ビ アウラ ヒア イン ファイヴ ミニッツ|彼は手伝いたがってるけど、5分後にはここを出なきゃいけないの。
 ?5分後にどうする？|ここを出る|手伝い始める|手伝い終わる|ここに戻ってくる
 !I'd love to ..., but は、やわらかい断り方。but が来たら断られている
 !out of here は「アウラ ヒア」に縮む
 70 g 来ない彼女|待ち合わせで
 M|She said she'd be here at eight, but it's already a quarter to nine.|シー セッド シード ビー ヒア アット エイト バット イッツ オールレディ ア クォーター トゥ ナイン|シ セッ シーッ ビ ヒアラ レイッ、 バリッツォーレリ ア クウォーラ ナイン|8時に来るって言ってたのに、もう8時45分だよ。
+=0
+~She said she'd be here at eight, but it's already a quarter past nine.|シ セッ シーッ ビ ヒアラ レイッ、 バリッツォーレリ ア クウォーラ パス ナイン|8時に来るって言ってたのに、もう9時15分だよ。
+~He said he'd be here at eight, but it's already a quarter to nine.|ヒ セッ ディーッ ビ ヒアラ レイッ、 バリッツォーレリ ア クウォーラ ナイン|彼、8時に来るって言ってたのに、もう8時45分だよ。
+~She said she'd be there at eight, but it's already a quarter to nine.|シ セッ シーッ ビ ゼアラ レイッ、 バリッツォーレリ ア クウォーラ ナイン|向こうに8時に着くって言ってたのに、もう8時45分だよ。
 ?今、何時？|8時45分|8時15分|9時15分|9時ちょうど
 !a quarter to nine は「9時まであと15分」。to が past なら「9時15分」
 !already の d がラ行っぽくなって「オーレリ」になる

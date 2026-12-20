@@ -40,21 +40,25 @@ def talks():
     if m: out.append(dict(id=int(m[1]),p=m[2],c=1,nv=m[3],sc=m[4],d=[],why=[]));continue
     t=out[-1]
     if l[0]=='?': t['q'],*t['a']=l[1:].split('|');assert len(set(t['a']))==4,l
+    elif l[0]=='=': t['x']=dict(k=int(l[1:]),v=[])
+    elif l[0]=='~': t['x']['v'].append(l[1:].split('|'))
     elif l[0]=='!': t['why'].append(l[1:])
     else:
       w,en,jp,nv,ja=l.split('|');t['d'].append([en,nv,ja,'L',jp,w])
-  for t in out: t['en']=t['d'][0][0]+(' …' if len(t['d'])>1 else '');assert t['q'] and t['why']
+  for t in out: t['en']=t['d'][0][0]+(' …' if len(t['d'])>1 else '');assert t['q'] and t['why'] and len(t['x']['v'])==3
   return out
 def split(t): return [x.strip() for x in re.findall(r'[^.?!]+[.?!]',t)]
 def talk(t):
   import numpy as np,soundfile as sf
-  P={};W=[];log=[]
-  for i,d in enumerate(t['d']):
+  P={};W=[];log=[];key=t['d'][t['x']['k']]
+  for i,d in list(enumerate(t['d']))+[(f'v{j}',[x[0],'','','','',key[5]]) for j,x in enumerate(t['x']['v'])]:
     v=d[5].lower();ipa=' '.join(native(x,lambda s:k.tokenizer.phonemize(s,'en-us')) for x in split(d[0]))
     bad=set(ipa)-set(k.tokenizer.vocab);assert not bad,(d[0],ipa,bad)
     a,sr=k.create(ipa,voice=VO[v][0],speed=VO[v][1],is_phonemes=True);w=tempfile.mktemp('.wav');sf.write(w,a,sr)
     P[f'{i}n'],P[f'{i}s']=ff(w,1),ff(w,SLOW);h=hear(P[f'{i}n'])
     if sim(d[0],h)<.99:log.append(f'{t["id"]}-{i} {d[0]} → [{h}]   {ipa}')
+    if i==t['x']['k']:P[f'{i}q']=ff(w,FAST)
+    if isinstance(i,str):os.remove(w);continue
     n=w+'n.wav';subprocess.run(['ffmpeg','-v','error','-y','-i',w,'-af','loudnorm=I=-17:TP=-2','-ar','24000',n],check=True)
     W+=[sf.read(n)[0],np.zeros(int(24000*.3))];os.remove(w);os.remove(n)
   w=tempfile.mktemp('.wav');sf.write(w,np.concatenate(W[:-1]),24000)
@@ -105,7 +109,7 @@ if __name__=='__main__':
   vo=json.load(open(idx)) if os.path.exists(idx) else {}
   for s in S: s['h']=hashlib.md5(json.dumps([REV,ipa,PREF.get(s['id']),s['en'],[d[0] for d in s['d']]]+[[d[0],_ipa.FIX[d[0]]] for d in s['d'] if d[0] in _ipa.FIX]).encode()).hexdigest()[:8]
   T=talks()
-  for t in T: t['h']=hashlib.md5(json.dumps([1,ipa,[[d[0],d[5],[_ipa.FIX.get(x) for x in split(d[0])]] for d in t['d']]]).encode()).hexdigest()[:8]
+  for t in T: t['h']=hashlib.md5(json.dumps([1,ipa,[[d[0],d[5],[_ipa.FIX.get(x) for x in split(d[0])]] for d in t['d']]+[t['x']['k']]+[[x[0],[_ipa.FIX.get(y) for y in split(x[0])]] for x in t['x']['v']]]).encode()).hexdigest()[:8]
   todo=[s for s in S if not os.path.exists(f"{A}/{s['id']}-{s['h']}.json")]
   with ProcessPoolExecutor(2,initializer=init) as ex:
     for i,v,P,log in ex.map(one,todo):
