@@ -18,6 +18,29 @@ def load():
     out.append(dict(id=i//4+1,p=p,en=en,jp=jp,nv=nv,ja=ja,why=why.split(';'),d=[x[1].split('|') for x in L[i+1:i+4]]))
   return more(out)
 PRO='i you he she it we they me him her us them my your his its our their an a'.split()
+def steps(items):
+  by={s['id']:s for s in items};s=None
+  for l in open(ROOT+'/tools/steps.txt').read().split('\n'):
+    if l.isdigit(): s=by.get(int(l));S=s and (s['x']['v'] if 'x' in s else s['d'])
+    elif not l or l[0]=='#' or not s: continue
+    elif l[0]=='T':
+      for i,d in enumerate(S): d.append(int(l[2+i]) if i<3 else 1 if len(d)>3 and d[3]=='+' else 3)
+      s['ch']=[]
+    elif l[0]=='c': s['ch'].append(l[2:].split('|'))
+    else:
+      x=l[2:].split('|');assert len(x)==3,l
+      S.append(x+([int(l[0])] if 'x' in s else ['-',int(l[0])]))
+  for s in items:
+    S=s['x']['v'] if 'x' in s else s['d'];t=[d[-1] for d in S];assert t.count(1)>=3 and t.count(2)>=1 and s['ch'],(s['id'],t)
+    k=s['d'][s['x']['k']] if 'x' in s else [s['en'].replace('_',' '),s['nv'],s['ja']]
+    for f in range(3):
+      c=[k[f]]+[d[f] for d in S];assert len(set(c))==len(c),(s['id'],[x for x in c if c.count(x)>1])
+def chunks(s,v,P,log):
+  import soundfile as sf
+  for i,c in enumerate(s['ch']):
+    a,sr=k.create(native(c[0],lambda x:k.tokenizer.phonemize(x,'en-us')),voice=VO[v][0],speed=VO[v][1]*.95,is_phonemes=True);w=tempfile.mktemp('.wav');sf.write(w,a,sr)
+    P[f'h{i}n'],P[f'h{i}s']=ff(w,1),ff(w,SLOW);os.remove(w);h=hear(P[f'h{i}n'])
+    if sim(c[0],h)<.99:log.append(f'   塊{i} {c[0]} → [{h}]')
 def bare(t): return [re.sub(r"^("+'|'.join(PRO)+r")(?='|$)",'#',w) for w in re.sub(r"[^a-z' ]",'',t.lower().replace('_',' ')).split()]
 def more(out):
   for s in out:
@@ -31,6 +54,7 @@ def more(out):
     for f in range(3):
       c=[x[f] for x in A]; assert len(set(c))==len(c),(s['id'],[x for x in c if c.count(x)>1])
     assert all(len(x)==4 for x in A),s['id']
+  steps(out)
   return out
 def talks():
   out=[];
@@ -46,6 +70,7 @@ def talks():
     else:
       w,en,jp,nv,ja=l.split('|');t['d'].append([en,nv,ja,'L',jp,w])
   for t in out: t['en']=t['d'][0][0]+(' …' if len(t['d'])>1 else '');assert t['q'] and t['why'] and len(t['x']['v'])==3
+  steps(out)
   return out
 def split(t): return [x.strip() for x in re.findall(r'[^.?!]+[.?!]',t)]
 def talk(t):
@@ -63,6 +88,7 @@ def talk(t):
     W+=[sf.read(n)[0],np.zeros(int(24000*.3))];os.remove(w);os.remove(n)
   w=tempfile.mktemp('.wav');sf.write(w,np.concatenate(W[:-1]),24000)
   P.update(cn=ff(w,1),cs=ff(w,SLOW),cq=ff(w,FAST));os.remove(w)
+  chunks(t,key[5].lower(),P,log)
   return t['id'],{a:base64.b64encode(b).decode() for a,b in P.items()},log
 def init():
   global k,rec
@@ -103,13 +129,14 @@ def one(s):
     q=make(d[0],v,fast=False);h=hear(q['n'])
     if sim(d[0],h)<.99:log.append(f'   外れ{i} {d[0]} → [{h}]')
     P.update({f'{i}{a}':b for a,b in q.items()})
+  chunks(s,v,P,log)
   return s['id'],v,{a:base64.b64encode(b).decode() for a,b in P.items()},log
 if __name__=='__main__':
   S=load();ipa=open(ROOT+'/tools/ipa.py').read();A=ROOT+'/app/a';idx=ROOT+'/tools/voices.json'
   vo=json.load(open(idx)) if os.path.exists(idx) else {}
-  for s in S: s['h']=hashlib.md5(json.dumps([REV,ipa,PREF.get(s['id']),s['en'],[d[0] for d in s['d']]]+[[d[0],_ipa.FIX[d[0]]] for d in s['d'] if d[0] in _ipa.FIX]).encode()).hexdigest()[:8]
+  for s in S: s['h']=hashlib.md5(json.dumps([REV,s['ch'],ipa,PREF.get(s['id']),s['en'],[d[0] for d in s['d']]]+[[d[0],_ipa.FIX[d[0]]] for d in s['d'] if d[0] in _ipa.FIX]).encode()).hexdigest()[:8]
   T=talks()
-  for t in T: t['h']=hashlib.md5(json.dumps([1,ipa,[[d[0],d[5],[_ipa.FIX.get(x) for x in split(d[0])]] for d in t['d']]+[t['x']['k']]+[[x[0],[_ipa.FIX.get(y) for y in split(x[0])]] for x in t['x']['v']]]).encode()).hexdigest()[:8]
+  for t in T: t['h']=hashlib.md5(json.dumps([1,t['ch'],ipa,[[d[0],d[5],[_ipa.FIX.get(x) for x in split(d[0])]] for d in t['d']]+[t['x']['k']]+[[x[0],[_ipa.FIX.get(y) for y in split(x[0])]] for x in t['x']['v']]]).encode()).hexdigest()[:8]
   todo=[s for s in S if not os.path.exists(f"{A}/{s['id']}-{s['h']}.json")]
   with ProcessPoolExecutor(2,initializer=init) as ex:
     for i,v,P,log in ex.map(one,todo):

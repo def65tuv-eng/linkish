@@ -1,0 +1,368 @@
+# 番号 → T 既存の外れ（sentences.txt か talks.txt の3つ）の種類 → c 塊|音|意味 → 1 動詞・目的語が違う文 → 2 助動詞・否定・時制が違う文
+# 種類：1 動詞・目的語  2 助動詞・否定・時制  3 人。 1 と 2 の行は最後に足す（順番を変えると過去の記録とずれる）
+1
+T 212
+c going to do|ガナ ドゥ|するつもり
+1 What are you going to say?|ワラユ ガナ セイ|何て言うつもり？
+1 What are you going to wear?|ワラユ ガナ ウェア|何を着るつもり？
+2
+T 321
+c get it|ゲリッ|（電話や玄関に）出る
+1 I'll eat it.|アイゥ イーリッ|私が食べるよ。
+1 I'll fix it.|アイゥ フィクスィッ|私が直すよ。
+3
+T 112
+c big deal|ビッ ディーゥ|たいしたこと
+4
+T 111
+c put it on|プリロン|それを〜の上に置く
+2 I put it on the table.|アイ プリロン ザ テイボゥ|テーブルに置いたよ。
+5
+T 111
+c thought about it|ソーラバウリッ|そのことを考えた
+2 I'll think about it a lot.|アイゥ スィンカバウリラ ラッ|そのこと、よく考えるよ。
+6
+T 111
+c beautiful day|ビューリフォゥ デイ|いい天気
+2 It was a beautiful day.|イッ ワザ ビューリフォゥ デイ|いい天気だったね。
+7
+T 112
+c get a glass|ゲラ グラース|1杯もらう
+1 Can I get a glass of milk?|ケナイ ゲラ グラサ ミゥク|牛乳を1杯もらえる？
+8
+T 113
+c better at it|ベラ ラリッ|それがもっとうまい
+1 He's better at golf than me.|ヒーズ ベラ ラッ ゴーフ ザン ミ|彼は私よりゴルフがうまいよ。
+2 He was better at it than me.|ヒ ワズ ベラ ラリッ ザン ミ|彼は私よりうまかったよ。
+9
+T 111
+c wait a minute|ウェイラ ミニッ|ちょっと待つ
+2 I waited a minute.|アイ ウェイリラ ミニッ|ちょっと待ったよ。
+10
+T 111
+c eat out|イーラウッ|外で食べる
+2 We ate out tonight.|ウィ エイラウッ トゥナイッ|今夜は外で食べたよ。
+11
+T 113
+c want to get|ワナ ゲッ|買いたい、飲みたい
+c a cup of coffee|ア カッパ コーフィ|コーヒー1杯
+1 Did you want to get a cup of soup?|ディジャ ワナ ゲラ カッパ スープ|スープでも飲みに行く？
+2 Didn't you want to get a cup of coffee?|ディドゥンチャ ワナ ゲラ カッパ コーフィ|コーヒー、飲みたかったんじゃないの？
+12
+T 111
+c come in|カミン|入る
+2 Can I come in?|ケナイ カミン|入ってもいい？
+13
+T 311
+c in love with|イン ラヴ ウィズ|〜に恋している
+1 I'm in class with her.|アイミン クラース ウィザ|彼女と同じ授業に出てるんだ。
+2 I was in love with her.|アイ ワズィン ラヴ ウィザ|彼女に恋してたんだ。
+14
+T 131
+c pick it up|ピキラップ|それを拾う
+1 Look it up.|ルッキラップ|それ、調べて。
+2 I picked it up.|アイ ピクティラップ|それ、拾ったよ。
+15
+T 111
+c turn it off|ターニロフ|それを消す
+2 I turned it off.|アイ ターンディロフ|それ、消したよ。
+16
+T 121
+c all over|オー ロウヴァ|全部終わって
+1 It's all yours.|イッツォー ユアズ|全部あなたのだよ。
+17
+T 111
+c hang on|ハンゴン|待つ
+2 I'll hang on a second.|アイゥ ハンゴナ セカン|ちょっと待つよ。
+18
+T 132
+c old apartment|オウルダパーッメン|古いアパート
+1 This is an old elevator.|ディスィザ ノウルデラヴェイラ|これ、古いエレベーターなんだ。
+1 This is an odd apartment.|ディスィザ ナーダパーッメン|ここ、変なアパートなんだ。
+19
+T 111
+c at all|アローゥ|少しも（〜ない）
+2 It's not all.|イッツ ナローゥ|それで全部じゃないよ。
+20
+T 132
+c give it a try|ギヴィラ チュライ|試しにやってみる
+1 Give it a shake.|ギヴィラ シェイク|振ってみなよ。
+1 Give it a minute.|ギヴィラ ミニッ|ちょっと待ってみなよ。
+21
+T 331
+c coming|カミン|来る
+1 Is he cooking?|イズィ クッキン|彼、料理してる？
+2 Was he coming?|ワズィ カミン|彼、来るはずだった？
+22
+T 321
+c tell her|テラ|彼女に伝える
+1 Tell her I'm sick.|テラ ライム スィック|彼女に具合が悪いって伝えて。
+1 Tell her I'm sleeping.|テラ ライム スリーピン|彼女に寝てるって伝えて。
+23
+T 331
+c what's his|ワッツィズ|彼の〜は何？
+1 What's his number?|ワッツィズ ナンバ|彼の番号、何だっけ？
+1 What's his job?|ワッツィズ ジャーブ|彼の仕事、何だっけ？
+2 That's his name.|ザッツィズ ネイム|それが彼の名前だよ。
+24
+T 211
+c get it|ゲリッ|わかる
+1 I just don't use it.|アイ ジャス ドウン ユーズィッ|ただ、使ってないんだよね。
+25
+T 122
+c must be|マス ビ|〜に決まっている
+c joking|ジョウキン|冗談を言っている
+1 He must be working.|ヒ マス ビ ワーキン|彼、仕事中に決まってるよ。
+1 He must be sleeping.|ヒ マス ビ スリーピン|彼、寝てるに決まってるよ。
+26
+T 111
+c go next week|ゴウ ネクス ウィーク|来週行く
+2 We went last week.|ウィ ウェン ラス ウィーク|先週行ったよ。
+27
+T 212
+c can't believe|キャーン ビリーヴ|信じられない
+1 I can't feel it.|アイ キャーン フィーリッ|感覚がない。
+1 I can't finish it.|アイ キャーン フィニシッ|それは終わらせられない。
+28
+T 321
+c met before|メッ ビフォー|前に会った
+1 Have we talked before?|ハヴィ トークッ ビフォー|前に話したことある？
+1 Have we tried before?|ハヴィ チュライッ ビフォー|前に試したことある？
+29
+T 132
+c best friend|ベス フレン|親友
+1 She's my best student.|シーズ マイ ベス ステューデン|彼女は一番できる生徒なの。
+1 She's my old friend.|シーズ マイ オウルッ フレン|彼女は昔からの友達なの。
+30
+T 332
+c ask him|アスキム|彼に聞く
+1 Tell him about it.|テリマバウリッ|彼にそのことを話して。
+1 Call him about it.|コーリマバウリッ|彼にそのことで電話して。
+1 Warn him about it.|ウォーニマバウリッ|彼にそのことを注意して。
+31
+T 131
+c call you back|コーリュ バック|かけ直す
+1 I'm going to drive you back.|アイム ガナ ドゥライヴュ バック|車で送って帰るね。
+2 I was going to call you back.|アイ ワズ ガナ コーリュ バック|かけ直すつもりだったの。
+32
+T 223
+c told him|トウルディム|彼に言った
+1 I should have asked him about it.|アイ シュダ アスティマバウリッ|彼にそのことを聞いておけばよかった。
+1 I should have warned him about it.|アイ シュダ ウォーンディマバウリッ|彼にそのことを注意しておけばよかった。
+1 I should have called him about it.|アイ シュダ コーゥディマバウリッ|彼にそのことで電話しておけばよかった。
+33
+T 211
+c got to go|ガラ ゴウ|行かなきゃ
+1 I've got to work.|アイ ガラ ワーク|仕事しなきゃ。
+34
+T 222
+c have to do|ハフタ ドゥ|しなきゃいけない
+1 You don't have to say that.|ユ ドウン ハフタ セイ ザッ|そんなこと言わなくていいよ。
+1 You don't have to buy that.|ユ ドウン ハフタ バイ ザッ|そんなの買わなくていいよ。
+1 You don't have to wear that.|ユ ドウン ハフタ ウェア ザッ|そんなの着なくていいよ。
+35
+T 113
+c let me see|レミ スィー|見せて
+1 Let me use it.|レミ ユーズィッ|使わせて。
+2 You let me see it.|ユ レミ スィーイッ|見せてくれたよね。
+36
+T 211
+c kind of like|カイナ ライク|わりと好き
+1 I kind of need it.|アイ カイナ ニーリッ|ちょっと必要かも。
+37
+T 111
+c out of milk|アウラ ミゥク|牛乳を切らして
+2 We're not out of milk.|ウィア ナーラウラ ミゥク|牛乳、まだあるよ。
+38
+T 121
+c what to say|ワッタ セイ|何て言えばいいか
+1 I don't know what to do.|アイ ダノウ ワッタ ドゥ|どうすればいいかわからない。
+39
+T 223
+c called me|コーゥド ミ|電話をくれた
+1 You could have told me.|ユ クダ トウゥド ミ|言ってくれてもよかったのに。
+1 You could have helped me.|ユ クダ ヘゥプッ ミ|手伝ってくれてもよかったのに。
+1 You could have asked me.|ユ クダ アスッ ミ|聞いてくれてもよかったのに。
+40
+T 131
+c give me a break|ギミア ブレイク|勘弁して
+1 Give me a hug.|ギミア ハグ|ハグして。
+2 You gave me a break.|ユ ゲイヴミア ブレイク|大目に見てくれたね。
+41
+T 111
+c meet you|ミーチュ|あなたに会う
+2 It was nice to meet you.|イッ ワズ ナイス タ ミーチュ|お会いできてよかったです。
+42
+T 123
+c help me|ヘゥプ ミ|手伝う
+1 Would you call me?|ウジュ コーゥ ミ|電話してくれる？
+1 Would you join me?|ウジュ ジョイン ミ|一緒に来てくれる？
+43
+T 322
+c like it|ライキッ|気に入る
+1 Don't you need it?|ドウンチュ ニーリッ|必要じゃない？
+1 Don't you get it?|ドウンチュ ゲリッ|わからない？
+1 Don't you miss it?|ドウンチュ ミスィッ|恋しくない？
+44
+T 321
+c did you say|ディジュ セイ|言ったの？
+1 What did you see?|ワディジュ スィー|何を見たの？
+1 What did you buy?|ワディジュ バイ|何を買ったの？
+45
+T 131
+c miss you|ミシュ|あなたに会いたい
+1 I love you so much.|アイ ラヴュ ソウ マッチ|あなたが大好き。
+2 I missed you so much.|アイ ミスチュ ソウ マッチ|あなたにすごく会いたかった。
+46
+T 223
+c did you know|ディジュ ノウ|わかったの？
+1 How did you sleep?|ハウ ディジュ スリープ|よく眠れた？
+1 How did you pay?|ハウ ディジュ ペイ|どうやって払ったの？
+1 How did you do?|ハウ ディジュ ドゥ|結果、どうだった？
+47
+T 321
+c told you|トウルジュ|あなたに言った
+1 I told you no.|アイ トウルジュ ノウ|だめって言ったでしょ。
+1 I showed you how.|アイ ショウジュ ハウ|やり方を見せたでしょ。
+48
+T 231
+c can't you|キャンチュ|〜できないの？
+c stay|ステイ|残る、いる
+1 Can't you sleep?|キャンチュ スリープ|眠れないの？
+1 Can't you see?|キャンチュ スィー|見えないの？
+49
+T 321
+c put it|プリッ|それを置く
+1 Where did you find it?|ウェア ディジュ ファインディッ|どこで見つけたの？
+1 Where did you buy it?|ウェア ディジュ バイイッ|どこで買ったの？
+50
+T 311
+c I bet|アイ ベッ|きっと〜だ
+c tired|タイアド|疲れて
+1 I bet you're hungry.|アイ ベチュア ハングリ|きっとおなかすいてるよね。
+2 I bet you were tired.|アイ ベチュ ワ タイアド|きっと疲れてたよね。
+51
+T 111
+c got on|ガロン|乗った
+c wrong train|ローン チュレイン|違う電車
+2 I'm so sorry. I'm on the wrong train.|アイム ソウ ソーリ。 アイモン ザ ローン チュレイン|ほんとごめん。今、違う電車に乗ってるんだ。
+52
+T 332
+c told me to ask|トウルミ タ アスク|聞くように言った
+1 I did. He told me to help you.|アイ ディッ。 ヒ トウルミ タ ヘゥピュ|聞いたよ。君を手伝えって言われた。
+1 I did. He told me to call you.|アイ ディッ。 ヒ トウルミ タ コーリュ|聞いたよ。君に電話しろって言われた。
+1 I did. He told me to pay you.|アイ ディッ。 ヒ トウルミ タ ペイユ|聞いたよ。君に払えって言われた。
+53
+T 223
+c have to work|ハフタ ワーク|仕事しなきゃいけない
+1 I want to, but I have to get up early.|アイ ワナ、 バライ ハフタ ゲラップ アーリ|行きたいんだけど、朝早いんだ。
+1 I want to, but I have to clean up.|アイ ワナ、 バライ ハフタ クリーナップ|行きたいんだけど、片づけがあるんだ。
+1 I want to, but I have to study.|アイ ワナ、 バライ ハフタ スタディ|行きたいんだけど、勉強があるんだ。
+54
+T 113
+c left them in|レフ ゼミン|差したままにした
+1 What about the car? You left them in it again.|ワラバウッ ザ カー？ ユ レフ ゼミニッ アゲン|車は？ また入れっぱなしだよ。
+2 What about the door? Did you leave them in it again?|ワラバウッ ザ ドア？ ディジュ リーヴ ゼミニッ アゲン|ドアは？ また差しっぱなしにした？
+55
+T 113
+c moving out|ムーヴィン ナウッ|引っ越す
+c need a hand|ニーダ ハーン|手伝いがほしい
+1 I'm moving out, and I need a ride.|アイム ムーヴィン ナウッ、 アナイ ニーダ ライド|引っ越すから、車に乗せてほしいの。
+2 I was moving out, and I needed a hand.|アイ ワズ ムーヴィン ナウッ、 アナイ ニーディラ ハーン|引っ越すところで、手を貸してほしかったの。
+56
+T 111
+c say anything|セイ エニスィン|何か言う
+2 Not yet. I didn't say anything, okay?|ナッ イェッ。 アイ ディドゥン セイ エニスィン、 オウケイ？|まだ。私、何も言ってないからね。
+57
+T 331
+c kind of scary|カイナ スケアリ|ちょっと怖い
+1 I would, but he's kind of busy.|アイ ウッ、 バリーズ カイナ ビズィ|そうしたいけど、あの人ちょっと忙しいんだよ。
+1 I would, but he's kind of sick.|アイ ウッ、 バリーズ カイナ スィック|そうしたいけど、あの人ちょっと具合が悪いんだよ。
+2 I did, but he's kind of scary.|アイ ディッ、 バリーズ カイナ スケアリ|もう話したけど、あの人ちょっと怖いんだよ。
+58
+T 113
+c want it to go|ウォニッ タ ゴウ|持ち帰りにしたい
+1 Sure. Do you want it hot?|シュア。 ドゥユ ウォニッ ハーッ|はい。温かいのにしますか？
+2 Sure. Don't you want it to go?|シュア。 ドウンチュ ウォニッ タ ゴウ|はい。お持ち帰りじゃないんですか？
+59
+T 313
+c went out with|ウェンタウッ ウィズ|〜と付き合っていた
+1 He should. You lived with him in college.|ヒ シュッ。 ユ リヴド ウィズィ ミン カーレッジ|そりゃそうだよ。大学のとき一緒に住んでたじゃん。
+1 He should. You had lunch with him in college.|ヒ シュッ。 ユ ハッ ランチ ウィズィ ミン カーレッジ|そりゃそうだよ。大学のとき一緒にお昼食べてたじゃん。
+2 He shouldn't. You went out with him in college.|ヒ シュドゥン。 ユ ウェンタウッ ウィズィ ミン カーレッジ|そんなはずないよ。大学のとき付き合ってたじゃん。
+60
+T 333
+c get her|ゲラ|彼女に買う
+c birthday|バースデイ|誕生日
+1 What did you get her for her wedding?|ワディジュ ゲラ フォラ ウェディン|彼女の結婚式に何を買ったの？
+1 What did you make her for her birthday?|ワディジュ メイカ フォラ バースデイ|彼女の誕生日に何を作ったの？
+1 What did you get her for her party?|ワディジュ ゲラ フォラ パーリ|彼女のパーティーに何を買ったの？
+2 What will you get her for her birthday?|ワッ ウィリュ ゲラ フォラ バースデイ|彼女の誕生日に何を買うつもり？
+61
+T 331
+c going to call|ガナ コーゥ|電話するつもり
+c fell asleep|フェラスリープ|寝てしまった
+1 I was going to text you last night, but I fell asleep on the couch.|アイ ワズ ガナ テクスチュ ラス ナイッ、 バライ フェラスリーポン ザ カウチ|ゆうべメッセージを送ろうと思ってたんだけど、ソファで寝ちゃったの。
+1 I was going to call you last night, but I left my phone on the couch.|アイ ワズ ガナ コーリュ ラス ナイッ、 バライ レフ マイ フォウノン ザ カウチ|ゆうべ電話しようと思ってたんだけど、ソファに電話を置き忘れたの。
+2 I tried to call you last night, but I fell asleep on the couch.|アイ チュライッ タ コーリュ ラス ナイッ、 バライ フェラスリーポン ザ カウチ|ゆうべ電話してみたんだけど、そのあとソファで寝ちゃったの。
+62
+T 331
+c want to go|ワナ ゴウ|行きたい
+c tell him|テリム|彼に言う
+c got to work|ガラ ワーク|仕事しなきゃ
+1 If you don't want to eat, just tell him you've got to work.|イフュ ドウン ワナ イーッ、 ジャス テリム ユヴ ガラ ワーク|食べたくないなら、仕事があるって彼に言えばいいよ。
+1 If you don't want to go, just tell him you've got to study.|イフュ ドウン ワナ ゴウ、 ジャス テリム ユヴ ガラ スタディ|行きたくないなら、勉強があるって彼に言えばいいよ。
+2 If you want to go, just tell him you've got to work.|イフュ ワナ ゴウ、 ジャス テリム ユヴ ガラ ワーク|行きたいなら、仕事があるって彼に言えばいいよ。
+63
+T 133
+c worry about it|ワーリ アバウリッ|それを心配する
+c been up|ビナップ|ずっと起きていた
+1 I told her not to talk about it, but she's been up all night.|アイ トウルダ ナッ タ トーカバウリッ、 バッ シーズ ビナッポー ナイッ|そのことは話さないでって言ったのに、彼女、一晩中起きてたの。
+1 I told her not to think about it, but she's been up all night.|アイ トウルダ ナッ タ スィンカバウリッ、 バッ シーズ ビナッポー ナイッ|そのことは考えないでって言ったのに、彼女、一晩中起きてたの。
+2 I told her to worry about it, but she's been up all night.|アイ トウルダ タ ワーリ アバウリッ、 バッ シーズ ビナッポー ナイッ|ちゃんと心配してって言ったけど、彼女、一晩中起きてたの。
+64
+T 131
+c pick up|ピッカップ|買ってくる
+c on your way|オニュア ウェイ|途中で
+1 Could you pick up some bread on your way home? We're almost out.|クジュ ピッカッ サム ブレドニュア ウェイ ホウム？ ウィア オーモウスタウッ|帰りにパンを買ってきてくれる？ もうすぐなくなるんだ。
+2 Did you pick up some milk on your way home? We're almost out.|ディジュ ピッカッ サム ミゥコニュア ウェイ ホウム？ ウィア オーモウスタウッ|帰りに牛乳を買ってきてくれた？ もうすぐなくなるんだ。
+65
+T 332
+c what he said|ワリ セッ|彼が言ったこと
+c talking to him|トーキン トゥイム|彼と話している
+1 I don't know what he said to her, but she's not listening to him at all.|アイ ダノウ ワリ セッ トゥア、 バッ シーズ ナッ リスニン トゥイマローゥ|彼が何を言ったか知らないけど、彼女、彼の話を全然聞いてないの。
+1 I don't know what he said to her, but she's not writing to him at all.|アイ ダノウ ワリ セッ トゥア、 バッ シーズ ナッ ライリン トゥイマローゥ|彼が何を言ったか知らないけど、彼女、彼に全然手紙を書いてないの。
+1 I don't know what he did to her, but she's not talking to him at all.|アイ ダノウ ワリ ディッ トゥア、 バッ シーズ ナッ トーキン トゥイマローゥ|彼が彼女に何をしたか知らないけど、彼女、彼と全然口をきいてないの。
+66
+T 313
+c should have seen|シュダ スィーン|見せたかった
+c told him|トウルディム|彼に言った
+c quit|クウィッ|辞める
+1 You should have seen the look on his face when I told him I won.|ユ シュダ スィーン ザ ルッコニズ フェイス、 ウェナイ トウルディマイ ワン|勝ったって言ったときの彼の顔、見せたかったよ。
+1 You should have seen the look on his face when I told him I passed.|ユ シュダ スィーン ザ ルッコニズ フェイス、 ウェナイ トウルディマイ パースト|合格したって言ったときの彼の顔、見せたかったよ。
+2 You should see the look on his face when I tell him I quit.|ユ シュッ スィー ザ ルッコニズ フェイス、 ウェナイ テリマイ クウィッ|辞めるって言うときの彼の顔、見ものだよ。
+67
+T 123
+c turns out|ターンザウッ|実は〜だとわかる
+c due tomorrow|ドゥー トゥマロウ|明日が締め切り
+1 I thought I had a lot of help, but it turns out it's due tomorrow.|アイ ソーライ ハーダ ラーラ ヘゥプ、 バリッ ターンザウリッツ ドゥー トゥマロウ|手伝ってくれる人がたくさんいると思ってたのに、締め切り、明日だったの。
+1 I thought I had a lot of time, but it turns out it's over tomorrow.|アイ ソーライ ハーダ ラーラ タイム、 バリッ ターンザウリッツ オウヴァ トゥマロウ|時間はたっぷりあると思ってたのに、明日で終わりだったの。
+68
+T 113
+c about to|アバウッ タ|ちょうど〜するところ
+c went out|ウェンタウッ|消えた
+1 We were about to sit down and talk when the lights went out.|ウィ ワ アバウッ タ スィッ ダウナン トーク、 ウェン ザ ライツ ウェンタウッ|座って話そうとしたところで、電気が消えたんだ。
+2 We wanted to sit down and eat when the lights went out.|ウィ ウォニッ タ スィッ ダウナニーッ、 ウェン ザ ライツ ウェンタウッ|座って食べたかったのに、電気が消えたんだ。
+69
+T 133
+c help you out|ヘゥピュ アウッ|手伝う
+c out of here|アウラ ヒア|ここを出る
+1 I'd love to take you out, but I've got to be out of here in five minutes.|アイッ ラヴ タ テイキュ アウッ、 バライ ガラ ビ アウラ ヒア イン ファイヴ ミニッツ|食事に連れて行きたいんだけど、5分後にはここを出なきゃいけないの。
+1 I'd love to help you out, but I've got to be on the phone in five minutes.|アイッ ラヴ タ ヘゥピュ アウッ、 バライ ガラ ビ オン ザ フォウニン ファイヴ ミニッツ|手伝いたいんだけど、5分後には電話に出なきゃいけないの。
+2 I'll try to help you out, but I've got to be out of here in five minutes.|アイゥ チュライ タ ヘゥピュ アウッ、 バライ ガラ ビ アウラ ヒア イン ファイヴ ミニッツ|手伝ってみるけど、5分後にはここを出なきゃいけないの。
+70
+T 131
+c be here|ビ ヒア|ここに来る
+c a quarter to|ア クウォーラ|〜時の15分前
+1 She said she'd be here at six, but it's already a quarter to nine.|シ セッ シーッ ビ ヒアラッ スィックス、 バリッツォーレリ ア クウォーラ ナイン|6時に来るって言ってたのに、もう8時45分だよ。
+2 She said she can't be here at eight, but it's already a quarter to nine.|シ セッ シ キャーン ビ ヒアラ レイッ、 バリッツォーレリ ア クウォーラ ナイン|8時には来られないって言ってたけど、もう8時45分だよ。
