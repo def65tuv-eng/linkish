@@ -366,3 +366,203 @@ c be here|ビ ヒア|ここに来る
 c a quarter to|ア クウォーラ|〜時の15分前
 1 She said she'd be here at six, but it's already a quarter to nine.|シ セッ シーッ ビ ヒアラッ スィックス、 バリッツォーレリ ア クウォーラ ナイン|6時に来るって言ってたのに、もう8時45分だよ。
 2 She said she can't be here at eight, but it's already a quarter to nine.|シ セッ シ キャーン ビ ヒアラ レイッ、 バリッツォーレリ ア クウォーラ ナイン|8時には来られないって言ってたけど、もう8時45分だよ。
+# 2026-12-24 助動詞・否定・時制を足す
+1
+2 What were you going to do?|ワッ ワユ ガナ ドゥ|何をするつもりだったの？
+2
+2 I got it.|アイ ガリッ|手に入れたよ。
+2 I can get it.|アイ クン ゲリッ|私が出られるよ。
+3
+2 It wasn't a big deal.|イッ ワズン ナ ビッ ディーゥ|たいしたことなかったよ。
+2 It'll be a big deal.|イルビ ア ビッ ディーゥ|大ごとになるよ。
+4
+2 Don't put it on the table.|ドウン プリロン ザ テイボゥ|テーブルに置かないで。
+2 Can you put it on the table?|ケニュ プリロン ザ テイボゥ|テーブルに置いてくれる？
+5
+2 I didn't think about it a lot.|アイ ディドゥン スィンカバウリラ ラッ|そのこと、あまり考えなかった。
+2 I should think about it a lot.|アイ シュッ スィンカバウリラ ラッ|そのこと、よく考えなきゃ。
+6
+2 What a beautiful day it was!|ワラ ビューリフォゥ デイ イッ ワズ|なんていい天気だったんだろう！
+2 It'll be a beautiful day.|イルビ ア ビューリフォゥ デイ|いい天気になるよ。
+7
+2 Could I get a glass of water?|クダイ ゲラ グラサ ワーラ|お水を1杯いただけますか？
+2 Can't I get a glass of water?|キャーナイ ゲラ グラサ ワーラ|お水、もらえないの？
+8
+2 He'll be better at it than me.|ヒゥ ビ ベラ ラリッ ザン ミ|彼は私よりうまくなるよ。
+2 He's not better at it than me.|ヒーズ ナッ ベラ ラリッ ザン ミ|彼は私よりうまくないよ。
+9
+2 Could you wait a minute?|クジュ ウェイラ ミニッ|ちょっと待ってもらえる？
+2 I'll wait a minute.|アイゥ ウェイラ ミニッ|ちょっと待つよ。
+10
+2 Let's not eat out tonight.|レッツ ナッ イーラウッ トゥナイッ|今夜は外で食べるのやめよう。
+2 We'll eat out tonight.|ウィゥ イーラウッ トゥナイッ|今夜は外で食べるよ。
+11
+2 Do you want to get a cup of coffee?|ドゥユ ワナ ゲラ カッパ コーフィ|コーヒー、飲みに行かない？
+2 Did you get a cup of coffee?|ディジュ ゲラ カッパ コーフィ|コーヒー、買った？
+12
+2 Don't come in.|ドウン カミン|入らないで。
+2 Can't I come in?|キャーナイ カミン|入っちゃだめ？
+13
+2 I'm not in love with her.|アイム ナリン ラヴ ウィザ|彼女に恋してないよ。
+2 I've been in love with her.|アイヴ ビニン ラヴ ウィザ|ずっと彼女に恋してるんだ。
+14
+2 Don't pick it up.|ドウン ピキラップ|それ、拾わないで。
+2 Can you pick it up?|ケニュ ピキラップ|それ、拾ってくれる？
+15
+2 Don't turn it off.|ドウン ターニロフ|それ、消さないで。
+2 Can I turn it off?|ケナイ ターニロフ|それ、消してもいい？
+16
+2 It was all over.|イッ ワゾー ロウヴァ|もう全部終わってた。
+2 It'll be all over.|イルビ オー ロウヴァ|もうすぐ全部終わるよ。
+17
+2 Could you hang on a second?|クジュ ハンゴナ セカン|ちょっと待ってもらえる？
+2 Don't hang on.|ドウン ハンゴン|待たなくていいよ。
+18
+2 This was an old apartment.|ディス ワザ ノウルダパーッメン|ここ、古いアパートだったんだ。
+2 Is this an old apartment?|イズ ディサ ノウルダパーッメン|ここ、古いアパートなの？
+19
+2 It wasn't at all.|イッ ワズン ナローゥ|全然そうじゃなかった。
+2 Isn't it at all?|イズニラローゥ|全然そうじゃないの？
+20
+2 Don't give it a try.|ドウン ギヴィラ チュライ|やめときなよ。
+2 I'll give it a try.|アイゥ ギヴィラ チュライ|やってみるよ。
+21
+2 Isn't he coming?|イズニ カミン|彼、来ないの？
+2 Will he come?|ウィリ カム|彼、来るかな？
+22
+2 Don't tell her I'm sorry.|ドウン テラ ライム ソーリ|彼女にごめんって言わないで。
+2 I'll tell her I'm sorry.|アイゥ テラ ライム ソーリ|彼女にごめんって伝えるよ。
+23
+2 What was his name?|ワッ ワズィズ ネイム|彼の名前、何だったっけ？
+2 What'll his name be?|ワルィズ ネイム ビ|彼の名前、どうなるの？
+24
+2 I just won't get it.|アイ ジャス ウォウン ゲリッ|どうせわからないと思う。
+2 I just can't get it.|アイ ジャス キャーン ゲリッ|どうしてもわからない。
+25
+2 He can't be joking.|ヒ キャーン ビ ジョウキン|冗談のはずがないよ。
+26
+2 Let's not go next week.|レッツ ナッ ゴウ ネクス ウィーク|来週はやめておこう。
+2 We'll go next week.|ウィゥ ゴウ ネクス ウィーク|来週行くよ。
+27
+2 I couldn't believe it.|アイ クドゥン ビリーヴィッ|信じられなかった。
+28
+2 Haven't we met before?|ハヴンウィ メッ ビフォー|前に会ってない？
+2 Did we meet before?|ディウィ ミーッ ビフォー|前に会ったっけ？
+29
+2 She's not my best friend.|シーズ ナッ マイ ベス フレン|彼女は親友じゃないよ。
+2 She'll be my best friend.|シゥ ビ マイ ベス フレン|彼女とは親友になれそう。
+30
+2 Don't ask him about it.|ドウン アスキマバウリッ|彼にそのことは聞かないで。
+2 I'll ask him about it.|アイゥ アスキマバウリッ|彼にそのこと聞いてみるよ。
+31
+2 I'm not going to call you back.|アイム ナッ ガナ コーリュ バック|かけ直さないからね。
+2 I'll call you back.|アイゥ コーリュ バック|あとでかけ直すね。
+32
+2 I shouldn't have told him about it.|アイ シュドゥナ トウルディ マバウリッ|彼にそのことを言わなきゃよかった。
+33
+2 I had to go.|アイ ハッ タ ゴウ|行かなきゃいけなかったの。
+2 I don't have to go.|アイ ドウン ハフタ ゴウ|行かなくていいの。
+35
+2 Can you let me see it?|ケニュ レミ スィーイッ|見せてくれる？
+2 Don't let me see it.|ドウン レミ スィーイッ|見せないで。
+36
+2 I kind of liked it.|アイ カイナ ライクティッ|わりと好きだったかも。
+2 I'd kind of like it.|アイッ カイナ ライキッ|あったらちょっと嬉しいかも。
+37
+2 We were out of milk.|ウィ ワ アウラ ミゥク|牛乳、切らしてたよ。
+2 We'll be out of milk.|ウィゥ ビ アウラ ミゥク|牛乳、なくなりそう。
+38
+2 I didn't know what to say.|アイ ディドゥン ノウ ワッタ セイ|何て言えばいいかわからなかった。
+2 I'll know what to say.|アイゥ ノウ ワッタ セイ|何て言うかはわかるよ。
+39
+2 You should have called me.|ユ シュダ コーゥド ミ|電話してくれればよかったのに。
+40
+2 Can you give me a break?|ケニュ ギミア ブレイク|ちょっと休ませてくれる？
+2 Won't you give me a break?|ウォウンチュ ギミア ブレイク|勘弁してくれない？
+41
+2 It'll be nice to meet you.|イルビ ナイス タ ミーチュ|会えるのが楽しみ。
+2 It wasn't nice to meet you.|イッ ワズン ナイス タ ミーチュ|会えてうれしくはなかったな。
+42
+2 Wouldn't you help me?|ウドゥンチュ ヘゥプ ミ|手伝ってくれないの？
+2 Could you help me?|クジュ ヘゥプ ミ|手伝ってもらえる？
+43
+2 Won't you like it?|ウォウンチュ ライキッ|気に入らないかな？
+44
+2 What do you say?|ワドゥユ セイ|どう？（いいかな？）
+2 What will you say?|ワッ ウィリュ セイ|何て言うつもり？
+45
+2 I'll miss you so much.|アイゥ ミシュ ソウ マッチ|すごく寂しくなるよ。
+2 I don't miss you so much.|アイ ドウン ミシュ ソウ マッチ|そんなに会いたくはないよ。
+46
+2 How could you know?|ハウ クジュ ノウ|どうしてわかるの？
+47
+2 I didn't tell you so.|アイ ディドゥン テリュ ソウ|そんなこと言ってないよ。
+2 I'd tell you so.|アイッ テリュ ソウ|私ならそう言うよ。
+48
+2 Couldn't you stay?|クドゥンチュ ステイ|いられなかったの？
+2 Won't you stay?|ウォウンチュ ステイ|いてくれない？
+49
+2 Where will you put it?|ウェア ウィリュ プリッ|どこに置くつもり？
+2 Where should I put it?|ウェア シュダイ プリッ|どこに置けばいい？
+50
+2 I bet you'll be tired.|アイ ベチュゥ ビ タイアド|きっと疲れちゃうよ。
+2 I bet you're not tired.|アイ ベチュア ナッ タイアド|きっと疲れてないでしょ。
+51
+2 I'm so sorry. I didn't get on the train.|アイム ソウ ソーリ。 アイ ディドゥン ゲロン ザ チュレイン|ほんとごめん。電車に乗らなかったんだ。
+2 I'm so sorry. I almost got on the wrong train.|アイム ソウ ソーリ。 アイ オーモウス ガロン ザ ローン チュレイン|ほんとごめん。電車を乗り間違えそうになったんだ。
+52
+2 I didn't. He told me to ask you.|アイ ディドゥン。 ヒ トウルミ タ アスキュ|聞いてない。君に聞けって言われたから。
+2 I will. He told me to ask you.|アイ ウィゥ。 ヒ トウルミ タ アスキュ|聞いてみる。でも君に聞けって言われたよ。
+53
+2 I want to, but I don't have to work late.|アイ ワナ、 バライ ドウン ハフタ ワーク レイッ|行きたいし、残業もしなくていいんだ。
+54
+2 What about the door? You didn't leave them in it.|ワラバウッ ザ ドア？ ユ ディドゥン リーヴ ゼミニッ|ドアは？ 差しっぱなしにはしてないよね。
+2 What about the door? You must have left them in it.|ワラバウッ ザ ドア？ ユ マスタ レフ ゼミニッ|ドアは？ 差しっぱなしにしたに違いないよ。
+55
+2 I'm not moving out, and I don't need a hand.|アイム ナッ ムーヴィン ナウッ、 アナイ ドウン ニーダ ハーン|引っ越さないし、手伝いもいらないよ。
+2 I'll be moving out, and I'll need a hand.|アイゥ ビ ムーヴィン ナウッ、 アナイゥ ニーダ ハーン|今度引っ越すから、手を貸してほしいの。
+56
+2 Not yet. You can say anything, okay?|ナッ イェッ。 ユ クン セイ エニスィン、 オウケイ？|まだ。何を言ってもいいからね。
+2 Not yet. I won't say anything, okay?|ナッ イェッ。 アイ ウォウン セイ エニスィン、 オウケイ？|まだ。私も何も言わないからね。
+57
+2 I will, but he's kind of scary.|アイ ウィゥ、 バリーズ カイナ スケアリ|話すよ、でもあの人ちょっと怖いんだよ。
+2 I can't, he's kind of scary.|アイ キャーン、 ヒーズ カイナ スケアリ|無理だよ。あの人ちょっと怖いんだ。
+58
+2 Sure. Did you want it to go?|シュア。 ディジュ ウォニッ タ ゴウ|はい。お持ち帰りでしたっけ？
+2 Sure. Would you like it to go?|シュア。 ウジュ ライキッ タ ゴウ|はい。お持ち帰りになさいますか？
+59
+2 He should. You're going out with him now.|ヒ シュッ。 ユア ゴウイナウッ ウィズィム ナウ|そりゃそうだよ。今、付き合ってるじゃん。
+2 He might. You went out with him in college?|ヒ マイッ。 ユ ウェンタウッ ウィズィ ミン カーレッジ？|かもね。大学のとき付き合ってたの？
+60
+2 What do you get her for her birthday?|ワドゥユ ゲラ フォラ バースデイ|彼女の誕生日にはいつも何を買うの？
+2 What should I get her for her birthday?|ワッ シュダイ ゲラ フォラ バースデイ|彼女の誕生日に何を買えばいいかな？
+61
+2 I didn't call you last night, because I fell asleep on the couch.|アイ ディドゥン コーリュ ラス ナイッ、 ビコーザイ フェラスリーポン ザ カウチ|ゆうべ電話しなかったのは、ソファで寝ちゃったからなの。
+2 I'll call you tonight, but I might fall asleep on the couch.|アイゥ コーリュ トゥナイッ、 バライ マイッ フォーラスリーポン ザ カウチ|今夜電話するけど、ソファで寝ちゃうかも。
+62
+2 If you don't want to go, don't tell him you've got to work.|イフュ ドウン ワナ ゴウ、 ドウン テリム ユヴ ガラ ワーク|行きたくなくても、仕事があるとは言わないで。
+2 If you don't want to go, just tell him you had to work.|イフュ ドウン ワナ ゴウ、 ジャス テリム ユ ハッ タ ワーク|行きたくないなら、仕事だったって彼に言えばいいよ。
+63
+2 I'll tell her not to worry about it, but she'll be up all night.|アイゥ テラ ナッ タ ワーリ アバウリッ、 バッ シゥ ビ アッポー ナイッ|気にしないでって言うけど、彼女、一晩中起きてると思う。
+2 I told her not to worry about it, and she hasn't been up all night.|アイ トウルダ ナッ タ ワーリ アバウリッ、 アン シ ハズン ビナッポー ナイッ|気にしないでって言ったら、彼女、夜ふかししなかったよ。
+64
+2 Could you pick up some milk on your way home? We're not out.|クジュ ピッカッ サム ミゥコニュア ウェイ ホウム？ ウィア ナラウッ|帰りに牛乳を買ってきてくれる？ まだあるけど。
+2 Should I pick up some milk on my way home? We're almost out.|シュダイ ピッカッ サム ミゥコン マイ ウェイ ホウム？ ウィア オーモウスタウッ|帰りに牛乳を買ってこようか？ もうすぐなくなるんだ。
+65
+2 I don't know what he said to her, but she's talking to him again.|アイ ダノウ ワリ セッ トゥア、 バッ シーズ トーキン トゥイマゲン|彼が何を言ったか知らないけど、彼女、また彼と話してるの。
+2 I don't know what he'll say to her, but she won't talk to him at all.|アイ ダノウ ワリゥ セイ トゥア、 バッ シ ウォウン トーク トゥイマローゥ|彼が何て言うか知らないけど、彼女、彼とは絶対口をきかないよ。
+66
+2 You should have seen the look on his face when I told him I wouldn't quit.|ユ シュダ スィーン ザ ルッコニズ フェイス、 ウェナイ トウルディマイ ウドゥン クウィッ|辞めないって言ったときの彼の顔、見せたかったよ。
+2 You wouldn't believe the look on his face when I told him I quit.|ユ ウドゥン ビリーヴ ザ ルッコニズ フェイス、 ウェナイ トウルディマイ クウィッ|辞めるって言ったときの彼の顔、信じられないくらいだったよ。
+67
+2 I thought I didn't have a lot of time, but it turns out it's due next week.|アイ ソーライ ディドゥン ハヴァ ラーラ タイム、 バリッ ターンザウリッツ ドゥー ネクス ウィーク|時間がないと思ってたのに、締め切りは来週だったの。
+2 I think I have a lot of time, but it might be due tomorrow.|アイ スィンカイ ハヴァ ラーラ タイム、 バリッ マイッ ビ ドゥー トゥマロウ|時間はたっぷりあると思うけど、締め切り、明日かもしれない。
+68
+2 We had just sat down and eaten when the lights went out.|ウィ ハッ ジャス サッ ダウナニートゥン、 ウェン ザ ライツ ウェンタウッ|座って食べ終わったところで、電気が消えたんだ。
+2 We'll sit down and eat when the lights go out.|ウィゥ スィッ ダウナニーッ、 ウェン ザ ライツ ゴウ アウッ|電気が消えたら、座って食べよう。
+69
+2 I'd love to help you out, and I don't have to be out of here for an hour.|アイッ ラヴ タ ヘゥピュ アウッ、 アナイ ドウン ハフタ ビ アウラ ヒア フォラナワ|喜んで手伝うよ。1時間はここにいられるし。
+2 I'd have loved to help you out, but I had to be out of here in five minutes.|アイッダ ラヴッ タ ヘゥピュ アウッ、 バライ ハッ タ ビ アウラ ヒア イン ファイヴ ミニッツ|手伝いたかったんだけど、5分後にはここを出なきゃいけなかったの。
+70
+2 She said she might be here at eight, but it's already a quarter to nine.|シ セッ シ マイッ ビ ヒアラ レイッ、 バリッツォーレリ ア クウォーラ ナイン|8時に来るかもって言ってたけど、もう8時45分だよ。
+2 She says she'll be here at eight, but it's only a quarter to seven.|シ セズ シゥ ビ ヒアラ レイッ、 バリッツォウンリ ア クウォーラ セヴン|8時に来るって。でもまだ6時45分だよ。

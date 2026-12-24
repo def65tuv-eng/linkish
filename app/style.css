@@ -78,3 +78,7 @@ details{margin-top:16px;border-top:1px solid var(--line)}summary{min-height:48px
 .lead{font-weight:700;text-align:center}.chunk{display:grid;width:100%;background:#fff;color:#141414;text-align:left;padding:14px 18px;line-height:1.4;border-radius:16px}.chunk b{font-size:clamp(24px,7vw,32px);font-weight:800;line-height:1.25;word-break:keep-all;overflow-wrap:anywhere}.chunk span{font-size:17px}.chunk em{font-style:normal;font-size:18px;font-weight:700}.chunk.on{background:#141414;color:#fff}.chunk.on b{color:var(--y)}
 .inl{margin-top:16px;padding:14px 16px}.inl b{font-size:19px}.inl small.e{font-size:17px;line-height:1.7}.inl small:last-child{font-size:15px}.two{margin-top:12px}.two .big{width:auto}
 .snd .tie svg{width:1.06em;height:.42em;fill:none}.snd.on .tie svg{stroke:#141414}
+.hint{font-size:14px;color:var(--sub);margin:-4px 0 10px}.orow{display:grid;grid-template-columns:minmax(0,1fr) 52px;gap:6px}.orow.done{grid-template-columns:minmax(0,1fr)}
+.xo{background:var(--soft);font-size:20px;font-weight:700;padding:0;color:var(--sub)}.xo:has(+*),.orow .xo{min-height:58px}.opt.out+.xo{font-size:13px;color:inherit}
+.opt.out{opacity:.35}.opt.out span{text-decoration:line-through}
+mark.df{background:var(--y);color:#141414;border-radius:4px;padding:0 3px;box-decoration-break:clone;-webkit-box-decoration-break:clone}.opt.ok mark.df,.opt.ng mark.df{outline:2px solid #141414}

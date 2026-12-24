@@ -71,7 +71,7 @@ const pick=p=>{const f=a=>a.filter(s=>kin(s,p)),a=f(due()).slice(0,PER);a.push(.
 const start=(l,p)=>{const ids=mix(l).map(s=>s.id);const m=D.lv||'';if(m=='n')return inStart(p);D.ses={ids,m,p,st:foc(),i:0,step:m?2:0,ans:[],cur:[],t:Date.now()};turn(1)};
 const pool=s=>{if(isQ(s,D.ses.m,D.ses.step))return[0,1,2];const ks=(s.c?s.x.v:s.d).map((_,i)=>i).filter(i=>s.c||s.d[i][3]!='~'),g=t=>mix(ks.filter(i=>typ(s,i)==t)),st=D.ses.st||1;
  return(st==1?g(1):st==2?[...g(2).slice(0,2),...g(1)]:[...g(3),...g(2),...g(1)]).slice(0,3)};
-const turn=auto=>{const S=D.ses;const s=by(S.ids[S.i]);S.ord=mix([-1,...pool(s)]);S.got=null;S.sel=null;S.uns=0;S.pl={};if(S.m=='d'&&D.sp=='s')D.sp='n';save();drop(S.ids.slice(S.i,S.i+2));const n=by(S.ids[S.i+1]);quiz();if(auto)hit(s);if(n)load(n).catch(()=>{})};
+const turn=auto=>{const S=D.ses;const s=by(S.ids[S.i]);S.ord=mix([-1,...pool(s)]);S.got=null;S.sel=null;S.out=[];S.uns=0;S.pl={};if(S.m=='d'&&D.sp=='s')D.sp='n';save();drop(S.ids.slice(S.i,S.i+2));const n=by(S.ids[S.i+1]);quiz();if(auto)hit(s);if(n)load(n).catch(()=>{})};
 const left=()=>MAX-Object.values(D.ses.pl).reduce((a,b)=>a+b,0);
 const tgt=s=>s.p=='k'&&!isQ(s,D.ses.m,D.ses.step)?s.x.k:-1;
 const hit=s=>{const S=D.ses,lim=S.m=='d'&&S.got==null;if(lim&&left()<=0)return toast('聞けるのは3回まで。意味を選んでみて。');D.ses.pl[D.sp]=(D.ses.pl[D.sp]||0)+1;play(s,tgt(s),$('.play'),1);if(lim){const e=$('.play span');if(e)e.textContent=again()}};
@@ -79,12 +79,20 @@ const again=()=>D.ses.m=='d'&&D.ses.got==null?left()>0?`もう一度聞く（あ
 
 const show=(h,v)=>{app.innerHTML=h;document.body.classList.toggle('quiz',v=='quiz');$$('#nav button').forEach(b=>b.dataset.go==v?b.setAttribute('aria-current','page'):b.removeAttribute('aria-current'));scrollTo(0,0);upd()};
 const top=S=>`<div class="in top"><button data-a="quit">やめる</button><div class="prog" role="img" aria-label="${S.i+1}問目 / ${S.ids.length}問">${S.ids.map((_,i)=>`<i class="${i<S.i?'d':i==S.i?'c':''}"></i>`).join('')}</div><span class="sub">${S.i+1} / ${S.ids.length}</span></div>`;
-const quiz=()=>{const S=D.ses,s=by(S.ids[S.i]),n=S.step,f=['nv','en','ja'][n],done=S.got!=null,q=isQ(s,S.m,n),L=s.c&&!q,o=k=>opt(s,k,q),me=o(-1);
+// 2つの文の違うところ。f が ja なら1文字ずつ、ほかは単語ずつ比べる。[[語, 違うか], …] を2つ返す
+const dif=(a,b,f)=>{const sp=f=='ja'?'':' ',A=a.split(sp),B=b.split(sp),n=A.length,m=B.length,T=[...Array(n+1)].map(()=>new Uint16Array(m+1));
+ for(let i=n;i--;)for(let j=m;j--;)T[i][j]=A[i]==B[j]?T[i+1][j+1]+1:Math.max(T[i+1][j],T[i][j+1]);
+ const x=A.map(w=>[w,1]),y=B.map(w=>[w,1]);for(let i=0,j=0;i<n&&j<m;)if(A[i]==B[j]){x[i++][1]=0;y[j++][1]=0}else if(T[i+1][j]>=T[i][j+1])i++;else j++;return[x,y,sp]};
+const runs=(t,sp,on,off)=>{let o='',inn=0;t.forEach(([w,d],i)=>{if(d&&!inn){o+=(i?sp:'')+on;inn=1}else if(!d&&inn){o+=off+(i?sp:'');inn=0}else if(i)o+=sp;o+=w});return o+(inn?off:'')};
+const dH=(t,sp)=>runs(t.map(([w,d])=>[esc(w),d]),sp,'<mark class="df">','</mark>'),dT=(t,sp)=>runs(t,sp,'【','】');
+const quiz=()=>{const S=D.ses,s=by(S.ids[S.i]),n=S.step,f=['nv','en','ja'][n],done=S.got!=null,q=isQ(s,S.m,n),L=s.c&&!q,o=k=>opt(s,k,q),me=o(-1),out=S.out||[],live=S.ord.filter(k=>!out.includes(k)),pr=done?S.got>=0?[S.got,-1]:null:live.length==2?live:null,hm={};
+ if(pr){const[x,y,sp]=dif(o(pr[0])[f],o(pr[1])[f],f);hm[pr[0]]=dH(x,sp);hm[pr[1]]=dH(y,sp)}
  const head=q||s.c&&n==0?`<p class="scene">${esc(s.sc)}<b>${esc(s.nv)}</b></p>`:n==0||S.m&&!done?'':S.m||n==1?`<p class="kata ${L?'lg':''}">${esc(me.nv)}</p>`:`<p class="kata ${L?'lg':''}" lang="en">${esc(me.en)}</p>`;
  show(top(S)+`<div class="ear"><div class="in">${head}<button class="play" data-a="hear">${PL}<span>${again()}</span></button>${seg('',S.m=='d'?'nq':'snq')}${L&&s.p=='k'?'<button class="whole" data-a="whole">会話を通して聞く</button>':''}</div></div>
- <div class="in"><p class="q">${[L&&s.p=='k'?'このせりふ、なんて聞こえた？':'なんて聞こえた？','英語にすると？',q?esc(s.q):S.m?'なんて言ってた？':'どういう意味？'][n]}</p><div class="opts">${S.ord.map(k=>`<button class="opt ${L?'lg':''} ${f=='ja'?'ja':''} ${done?k<0?'ok':k==S.got?'ng':'':k===S.sel?'sel':''}" data-o="${k}" ${f=='en'?'lang="en"':''} ${done?'disabled':`aria-pressed="${k===S.sel}"`}>${esc(o(k)[f])}${done&&k<0?'<em>正解</em>':done&&k==S.got?'<em>選んだ答え</em>':''}</button>`).join('')}</div>
+ <div class="in"><p class="q">${[L&&s.p=='k'?'このせりふ、なんて聞こえた？':'なんて聞こえた？','英語にすると？',q?esc(s.q):S.m?'なんて言ってた？':'どういう意味？'][n]}</p>${done?'':`<p class="hint">${pr?'違うところに色をつけたよ。そこだけ狙って聞いてみて':'違うと思うものは × で消せる。2つに絞ると、違うところに色がつく'}</p>`}<div class="opts">${S.ord.map(k=>{const x=out.includes(k)&&!done;return `<div class="orow ${done?'done':''}"><button class="opt ${L?'lg':''} ${f=='ja'?'ja':''} ${done?k<0?'ok':k==S.got?'ng':'':k===S.sel?'sel':''} ${x?'out':''}" data-o="${k}" ${f=='en'?'lang="en"':''} ${done||x?'disabled':`aria-pressed="${k===S.sel}"`}><span>${hm[k]??esc(o(k)[f])}</span>${done&&k<0?'<em>正解</em>':done&&k==S.got?'<em>選んだ答え</em>':''}</button>${done?'':`<button class="xo" data-x="${k}" aria-label="${x?'この選択肢を戻す':'この選択肢を消す'}">${x?'戻す':'×'}</button>`}</div>`}).join('')}</div>
  ${done?`<div class="fb">${S.got>=0&&!q?`<p class="sub">あなたの答えは「${esc(o(S.got).en)}」 ${esc(o(S.got).ja)}</p><div class="row"><button data-a="cmpng">選んだほうの音</button><button data-a="cmpok">正解の音</button></div>`:''}<button class="big main" data-a="next">${n<2?'次へ':'解説を見る'}</button></div>`
  :`<button class="big main" data-a="fix" ${S.sel==null?'disabled':''}>これで答える</button><button class="uns" data-a="uns" aria-pressed="${!!S.uns}">自信なし（当たっても復習に回す）</button>`}</div>`,'quiz')};
+const strike=k=>{const S=D.ses,o=S.out||(S.out=[]),i=o.indexOf(k);if(i>=0)o.splice(i,1);else{if(S.ord.length-o.length<=2)return toast('2つに絞ったら、色のところを聞いて決めてね。');o.push(k);if(S.sel===k)S.sel=null}save();const y=scrollY;quiz();scrollTo(0,y)};
 const choose=k=>{D.ses.sel=k;save();$$('.opt').forEach(b=>{const on=+b.dataset.o===k;b.classList.toggle('sel',on);b.setAttribute('aria-pressed',on)});$('[data-a=fix]').disabled=false};
 const answer=k=>{const S=D.ses;if(S.got!=null)return;S.got=k;S.cur.push({k,u:S.uns,pl:S.pl});if(S.step==2)finish(S);save();const y=scrollY;quiz();scrollTo(0,y);$('[data-a=next]').scrollIntoView({block:'nearest'});$('[data-a=next]').focus({preventScroll:true})};
 const finish=S=>{const id=S.ids[S.i],r={id,t:Date.now(),a:S.cur,st:S.st||1};if(S.cur.length==1)r.m=by(id).c?'l':S.m||'i';D.log.push(r);S.ans.push(r);const good=S.cur.every(x=>x.k<0&&!x.u),o=D.sr[id]||{b:0,due:0},early=o.due>day();
@@ -117,9 +125,10 @@ ${chs(s)}<h2>通して聞く</h2>${seg('s2')}<button class="snd" data-a="nat" da
 <h2>似ている文</h2>${s.p=='k'?`<p class="sub">もとのせりふは「${esc(s.d[s.x.k][0])}」</p>`:''}${vs(s,v=>v[3]<3)}<details><summary>人だけが違う文（慣れてから）</summary>${vs(s,v=>v[3]==3)||'<p class="sub">この問題にはないよ。</p>'}</details>${me(s,r)}</div>`;
 const explain=()=>{const S=D.ses,s=by(S.ids[S.i]);S.step=3;save();show(top(S)+`<div class="in">${(s.c?tcard:card)(s,S.ans.at(-1))}<button class="big main" style="margin-top:12px" data-a="nexts">${S.i+1<S.ids.length?'次の文へ':'結果を見る'}</button></div>`,'quiz')};
 const line=(s,k)=>{const o=opt(s,k);return `・${o.en}／${o.nv}／${o.ja}`};
+const wrongT=(s,r,i,x)=>{const q=isQ(s,r.m,i),f=fld(r,i),[a,b,sp]=dif(opt(s,x.k,q)[f],opt(s,-1,q)[f],f);return ` ${dT(a,sp)}（正解：${dT(b,sp)}）`};
 const ansT=r=>r?`
 私の答え（${md(r.t)}）
-${r.a.map((x,i)=>{const p=Object.entries(x.pl||{}).map(([k,n])=>SP[k]+n+'回').join('・');return `${lab(r,i)}：${mark(x)}${x.k<0?'':' '+opt(by(r.id),x.k,isQ(by(r.id),r.m,i))[fld(r,i)]}${p?`（再生 ${p}）`:''}`}).join('\n')}
+${r.a.map((x,i)=>{const p=Object.entries(x.pl||{}).map(([k,n])=>SP[k]+n+'回').join('・');return `${lab(r,i)}：${mark(x)}${x.k<0?'':wrongT(by(r.id),r,i,x)}${p?`（再生 ${p}）`:''}`}).join('\n')}
 `:'';
 const ckT=s=>`ここだけ聞ければOK
 ${s.ch.map(c=>`・${c[0]}／${c[1]}／${c[2]}`).join('\n')}
@@ -161,7 +170,7 @@ ${whos(s).slice(1).map(k=>line(s,k)).join('\n')}
 ${sims(s).map(k=>line(s,k)).join('\n')}
 ${r?`
 私の答え（${md(r.t)}）
-${r.a.map((x,i)=>{const p=Object.entries(x.pl||{}).map(([k,n])=>SP[k]+n+'回').join('・');return `${lab(r,i)}：${mark(x)}${x.k<0?'':' '+opt(s,x.k,isQ(s,r.m,i))[fld(r,i)]}${p?`（再生 ${p}）`:''}`}).join('\n')}
+${r.a.map((x,i)=>{const p=Object.entries(x.pl||{}).map(([k,n])=>SP[k]+n+'回').join('・');return `${lab(r,i)}：${mark(x)}${x.k<0?'':wrongT(s,r,i,x)}${p?`（再生 ${p}）`:''}`}).join('\n')}
 `:''}
 質問：`};
 
@@ -240,6 +249,7 @@ const act={start:b=>{const p=b.dataset.p??D.kd??'';start(pick(p),p)},
 document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;unlock();const d=b.dataset;
  if(d.go){stop();({home,list,log})[d.go]()}
  else if(d.o)choose(+d.o);
+ else if(d.x)strike(+d.x);
  else if(d.lv!=null||d.kd!=null||d.st!=null){const g=d.lv!=null?'lv':d.kd!=null?'kd':'st';D[g]=d[g];save();home(1);$(`[data-${g}="${d[g]}"]`).focus({preventScroll:true})}
  else if(d.sp){D.sp=d.sp;save();$$('[data-sp]').forEach(x=>x.setAttribute('aria-pressed',x.dataset.sp==D.sp));if($('.play'))hit(curS());else{const n=$('[data-a=nat]');if(n)act.nat(n)}}
  else if(d.per){per=+d.per;log()}
