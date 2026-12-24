@@ -566,3 +566,163 @@ c a quarter to|ア クウォーラ|〜時の15分前
 70
 2 She said she might be here at eight, but it's already a quarter to nine.|シ セッ シ マイッ ビ ヒアラ レイッ、 バリッツォーレリ ア クウォーラ ナイン|8時に来るかもって言ってたけど、もう8時45分だよ。
 2 She says she'll be here at eight, but it's only a quarter to seven.|シ セズ シゥ ビ ヒアラ レイッ、 バリッツォウンリ ア クウォーラ セヴン|8時に来るって。でもまだ6時45分だよ。
+# 2026-12-24 会話と長い文を追加
+71
+T 123
+c have to|ハフタ|〜しなきゃいけない
+c fill it up|フィリラップ|満タンにする
+1 Sure, but you have to give it back.|シュア、 バッチュ ハフタ ギヴィッ バック|いいよ。でも返してね。
+1 Sure, but you have to pick me up.|シュア、 バッチュ ハフタ ピッ ミ アップ|いいよ。でも迎えに来てね。
+2 Sure, but you had to fill it up.|シュア、 バッチュ ハッ タ フィリラップ|いいよ。でもガソリン入れなきゃいけなかったんだよ。
+2 Sure, but you should fill it up.|シュア、 バッチュ シュッ フィリラップ|いいよ。ガソリンは入れたほうがいいよ。
+72
+T 121
+c fell asleep|フェラスリープ|寝てしまった
+c halfway through|ハフウェイ スルー|途中で
+1 Honestly? I cried halfway through.|アーネスリ？ アイ クライッ ハフウェイ スルー|正直に言う？ 途中で泣いちゃった。
+2 Honestly? I almost fell asleep halfway through.|アーネスリ？ アイ オーモウス フェラスリープ ハフウェイ スルー|正直に言う？ 途中で寝そうになった。
+2 Honestly? I'll fall asleep halfway through.|アーネスリ？ アイゥ フォーラスリープ ハフウェイ スルー|正直に言う？ 途中で寝ちゃうと思う。
+3 Honestly? She fell asleep halfway through.|アーネスリ？ シ フェラスリープ ハフウェイ スルー|正直に言う？ 彼女、途中で寝ちゃった。
+73
+T 123
+c having a party|ハヴィンガ パーリ|パーティーをする
+c make it|メイキッ|来られる、間に合う
+1 We're having a party on Saturday. Can you bring it?|ウィア ハヴィンガ パーリ オン サラデイ。 ケニュ ブリンギッ？|土曜にパーティーするんだけど、それ持ってきてくれる？
+1 We're having a party on Saturday. Can you cook?|ウィア ハヴィンガ パーリ オン サラデイ。 ケニュ クック？|土曜にパーティーするんだけど、料理できる？
+2 We're having a party on Saturday. Can't you make it?|ウィア ハヴィンガ パーリ オン サラデイ。 キャンチュ メイキッ？|土曜にパーティーするんだけど、来られないの？
+2 We'll have a party on Saturday. Will you make it?|ウィゥ ハヴァ パーリ オン サラデイ。 ウィリュ メイキッ？|土曜にパーティーするけど、来る？
+74
+T 121
+c turn left|ターン レフ|左に曲がる
+c at the next light|アッ ザ ネクス ライッ|次の信号で
+1 No, just go straight at the next light.|ノウ、 ジャス ゴウ スチュレイラッ ザ ネクス ライッ|ううん、次の信号をまっすぐ行って。
+2 No, you should have turned left at the last light.|ノウ、 ユ シュダ ターンドレフタッ ザ ラス ライッ|ううん、さっきの信号を左に曲がるべきだったんだよ。
+2 No, we'll turn left at the next light.|ノウ、 ウィゥ ターン レフタッ ザ ネクス ライッ|ううん、次の信号で左に曲がるよ。
+75
+T 123
+c out sick|アウッ スィック|病気で休み
+c take a message|テイカ メスィッジ|伝言を預かる
+1 He's out sick. Can I take your number?|ヒーズ アウッ スィック。 ケナイ テイキュア ナンバ？|病気で休みです。番号を伺えますか？
+1 He's out to lunch. Can I take a message?|ヒーズ アウッ タ ランチ。 ケナイ テイカ メスィッジ？|お昼に出ています。伝言を預かりましょうか？
+2 He's out sick. Should I take a message?|ヒーズ アウッ スィック。 シュダイ テイカ メスィッジ？|病気で休みです。伝言を預かっておきましょうか？
+2 He'll be out sick. Can I take a message?|ヒゥ ビ アウッ スィック。 ケナイ テイカ メスィッジ？|病気で休む予定です。伝言を預かりましょうか？
+76
+T 121
+c got it cut|ガリッ カッ|切ってもらった
+c do you like it|ドゥユ ライキッ|気に入った？
+1 I got it curled yesterday. Do you like it?|アイ ガリッ カーゥド イェスタデイ。 ドゥユ ライキッ？|昨日巻いてもらったの。どう？
+3 She got it cut yesterday. Do you like it?|シ ガリッ カッ イェスタデイ。 ドゥユ ライキッ？|彼女、昨日切ったの。どう？
+2 I didn't get it cut yesterday. Do you like it?|アイ ディドゥン ゲリッ カッ イェスタデイ。 ドゥユ ライキッ？|昨日は切らなかったの。どう？
+2 I should get it cut. Do you like it?|アイ シュッ ゲリッ カッ。 ドゥユ ライキッ？|切ったほうがいいかな。どう？
+77
+T 121
+c copy yours|カーピ ユアズ|あなたのを写す
+c didn't have time|ディドゥン ハヴ タイム|時間がなかった
+1 Can I borrow yours? I didn't have time.|ケナイ バーロウ ユアズ？ アイ ディドゥン ハヴ タイム|借りてもいい？ 時間がなかったの。
+3 Can I copy his? I didn't have time.|ケナイ カーピ ヒズ？ アイ ディドゥン ハヴ タイム|彼のを写してもいい？ 時間がなかったの。
+2 Can I copy yours? I'll have time later.|ケナイ カーピ ユアズ？ アイゥ ハヴ タイム レイラ|写させてくれる？ あとで時間ができるから。
+2 Can't I copy yours? I didn't have time.|キャーナイ カーピ ユアズ？ アイ ディドゥン ハヴ タイム|写させてくれないの？ 時間がなかったの。
+78
+T 123
+c lost mine|ロース マイン|私のをなくした
+c you can take|ユ クン テイク|持っていっていい
+1 I left mine. You can take this one, though.|アイ レフ マイン。 ユ クン テイク ディス ワン、 ゾウ|私のは置いてきちゃった。でもこれ持っていっていいよ。
+1 I lost mine. You can share this one, though.|アイ ロース マイン。 ユ クン シェア ディス ワン、 ゾウ|私のはなくしちゃった。でもこれ一緒に使おうよ。
+2 I lost mine. You should take this one, though.|アイ ロース マイン。 ユ シュッ テイク ディス ワン、 ゾウ|私のはなくしちゃった。でもこれ持っていったほうがいいよ。
+2 I didn't lose mine. You can take this one, though.|アイ ディドゥン ルーズ マイン。 ユ クン テイク ディス ワン、 ゾウ|なくしてないよ。これ持っていっていいよ。
+79
+T 121
+c forgot about|ファガーラバウッ|〜のことを忘れた
+c order a pizza|オーダラ ピーツァ|ピザを頼む
+1 Oh no, I forgot about the chicken!|オウ ノウ、 アイ ファガーラバウッ ザ チキン！|しまった、チキンのこと忘れてた！
+2 Oh no, I always forget about the cookies!|オウ ノウ、 アイ オーウェイズ ファゲラバウッ ザ クキーズ！|しまった、いつもクッキーのこと忘れちゃう！
+2 Oh no, did I forget about the cookies?|オウ ノウ、 ディライ ファゲラバウッ ザ クキーズ？|まさか、クッキーのこと忘れてた？
+3 Oh no, she forgot about the cookies!|オウ ノウ、 シ ファガーラバウッ ザ クキーズ！|しまった、彼女がクッキーのこと忘れてた！
+80
+T 123
+c saving it|セイヴィニッ|（席を）取っておく
+c for my friend|フォ マイ フレン|友達のために
+1 Sorry, I'm using it for my bag.|ソーリ、 アイム ユーズィニッ フォ マイ バーグ|すみません、荷物を置いてるんです。
+1 Sorry, I'm getting off at the next stop.|ソーリ、 アイム ゲリンゴフ アッ ザ ネクス スタップ|すみません、次の駅で降ります。
+2 Sorry, I'll save it for my friend.|ソーリ、 アイゥ セイヴィッ フォ マイ フレン|すみません、友達の席にします。
+2 Sorry, I'm not saving it for my friend.|ソーリ、 アイム ナッ セイヴィニッ フォ マイ フレン|いえ、友達の席じゃないですよ。
+81
+T 123
+c didn't go off|ディドゥン ゴウ オフ|鳴らなかった
+c had to run|ハッ タ ラン|走るはめになった
+1 My phone didn't go off, so I had to run all the way to the station.|マイ フォウン ディドゥン ゴウ オフ、 ソウ アイ ハッ タ ラノー ザ ウェイ タ ザ ステイシュン|スマホが鳴らなくて、駅までずっと走るはめになったよ。
+1 My alarm didn't go off, so I had to walk all the way to the station.|マイ アラーム ディドゥン ゴウ オフ、 ソウ アイ ハッ タ ウォーコー ザ ウェイ タ ザ ステイシュン|目覚ましが鳴らなくて、駅までずっと歩くはめになったよ。
+2 My alarm didn't go off, so I'll have to run all the way to the station.|マイ アラーム ディドゥン ゴウ オフ、 ソウ アイゥ ハフタ ラノー ザ ウェイ タ ザ ステイシュン|目覚ましが鳴らなかったから、駅までずっと走らなきゃ。
+2 If my alarm doesn't go off, I'll have to run all the way to the station.|イフ マイ アラーム ダズン ゴウ オフ、 アイゥ ハフタ ラノー ザ ウェイ タ ザ ステイシュン|目覚ましが鳴らなかったら、駅までずっと走るはめになるよ。
+82
+T 121
+c made a reservation|メイダ レザヴェイシュン|予約した
+c gave our table|ゲイヴァワ テイボゥ|席を回した
+1 We made a reservation for seven, but they gave our table to a big group.|ウィ メイダ レザヴェイシュン フォ セヴン、 バッ ゼイ ゲイヴァワ テイボゥ タ ア ビッ グループ|7時に予約してたのに、席を団体客に回されちゃった。
+3 They made a reservation for seven, but someone gave their table to us.|ゼイ メイダ レザヴェイシュン フォ セヴン、 バッ サムワン ゲイヴ ゼア テイボゥ タ アス|あの人たちが7時に予約してたのに、その席が私たちに回ってきたの。
+2 We'll make a reservation for seven, so they won't give our table to someone else.|ウィゥ メイカ レザヴェイシュン フォ セヴン、 ソウ ゼイ ウォウン ギヴァワ テイボゥ タ サムワネゥス|7時に予約しておくから、席をほかの人に回されることはないよ。
+2 We made a reservation for seven, and they didn't give our table to anyone else.|ウィ メイダ レザヴェイシュン フォ セヴン、 アン ゼイ ディドゥン ギヴァワ テイボゥ タ エニワネゥス|7時に予約してたから、席はちゃんと取っておいてもらえたよ。
+83
+T 123
+c If I were you|イファイ ワ ユ|ぼくだったら
+c talk to the boss|トーク タ ザ ボース|上司に相談する
+1 If I were you, I'd talk to the boss after you make a decision.|イファイ ワ ユ、 アイッ トーク タ ザ ボース アフタ ユ メイカ ディスィジュン|ぼくだったら、決めたあとで上司に相談するよ。
+1 If I were you, I'd talk to your family before you make a decision.|イファイ ワ ユ、 アイッ トーク タ ユア ファムリ ビフォー ユ メイカ ディスィジュン|ぼくだったら、決める前に家族に相談するよ。
+2 I talked to the boss before I made a decision.|アイ トークッ タ ザ ボース ビフォー アイ メイダ ディスィジュン|ぼくは、決める前に上司に相談したよ。
+2 You have to talk to the boss before you make a decision.|ユ ハフタ トーク タ ザ ボース ビフォー ユ メイカ ディスィジュン|決める前に、上司に相談しなきゃだめだよ。
+84
+T 123
+c in ages|イネイジズ|ずっと長いあいだ
+c been up to|ビナップ トゥ|（最近）していた
+1 I haven't heard from you in ages! What have you been up to?|アイ ハヴン ハーッ フロミュ イネイジズ！ ワラヴュ ビナップ トゥ？|ずっと連絡なかったね！ 最近どうしてた？
+1 I haven't seen you in a week! What have you been up to?|アイ ハヴン スィーニュ イナ ウィーク！ ワラヴュ ビナップ トゥ？|1週間ぶりだね！ 最近どうしてた？
+2 I haven't seen you in ages! What are you going to do now?|アイ ハヴン スィーニュ イネイジズ！ ワラユ ガナ ドゥ ナウ？|久しぶり！ これからどうするの？
+2 I haven't seen you in ages! Have you been busy?|アイ ハヴン スィーニュ イネイジズ！ ハヴュ ビン ビズィ？|久しぶり！ 忙しかった？
+85
+T 121
+c was going to see|ワズ ガナ スィー|見に行くつもりだった
+c already took me|オーレリ トゥック ミ|もう連れていった
+1 I was going to see that play with you, but my sister already took me.|アイ ワズ ガナ スィー ザッ プレイ ウィジュ、 バッ マイ スィスタ オーレリ トゥック ミ|君とあの劇を見に行くつもりだったんだけど、もう姉に連れていかれちゃった。
+3 She was going to see that movie with you, but her sister already took her.|シ ワズ ガナ スィー ザッ ムーヴィ ウィジュ、 バッ ハ スィスタ オーレリ トゥッカ|彼女、君とあの映画を見に行くつもりだったけど、もうお姉さんに連れていかれちゃったって。
+2 I wanted to see that movie with you, so my sister didn't take me.|アイ ウォニッ タ スィー ザッ ムーヴィ ウィジュ、 ソウ マイ スィスタ ディドゥン テイク ミ|君とあの映画を見たかったから、姉とは行かなかったんだ。
+2 I'll see that movie with you, but my sister wants to take me.|アイゥ スィー ザッ ムーヴィ ウィジュ、 バッ マイ スィスタ ワンツ タ テイク ミ|君とあの映画を見に行くよ。でも姉も連れていきたがってるんだ。
+86
+T 123
+c moving to|ムーヴィン タ|引っ越す予定
+c live with us|リヴ ウィザス|一緒に住む
+1 We're moving to a cheaper place because my parents are coming to live with us.|ウィア ムーヴィン タ ア チーパ プレイス、 ビコーズ マイ ペアレンツァ カミン タ リヴ ウィザス|両親が一緒に住むことになったから、安い家に引っ越すの。
+1 We're moving to a bigger place because my parents are coming to help us.|ウィア ムーヴィン タ ア ビガ プレイス、 ビコーズ マイ ペアレンツァ カミン タ ヘゥパス|両親が手伝いに来るから、広い家に引っ越すの。
+2 We might move to a bigger place if my parents come to live with us.|ウィ マイッ ムーヴ タ ア ビガ プレイス、 イフ マイ ペアレンツ カム タ リヴ ウィザス|両親が一緒に住むなら、広い家に引っ越すかも。
+2 We're not moving to a bigger place, but my parents are coming to live with us.|ウィア ナッ ムーヴィン タ ア ビガ プレイス、 バッ マイ ペアレンツァ カミン タ リヴ ウィザス|広い家には引っ越さないけど、両親が一緒に住むの。
+87
+T 121
+c signed up for|サインダップ フォ|入会した
+c only been there twice|オウンリ ビン ゼア トゥワイス|2回しか行っていない
+1 I signed up for the gym in June, but I've only been there twice.|アイ サインダップ フォ ザ ジム イン ジューン、 バライヴ オウンリ ビン ゼア トゥワイス|6月にジムに入会したのに、2回しか行ってないんだ。
+3 She signed up for the gym in January, but she's only been there twice.|シ サインダップ フォ ザ ジム イン ジャニュエリ、 バッ シーズ オウンリ ビン ゼア トゥワイス|彼女、1月にジムに入会したのに、2回しか行ってないんだって。
+2 I signed up for the gym in January, and I've been there every day.|アイ サインダップ フォ ザ ジム イン ジャニュエリ、 アナイヴ ビン ゼア エヴリ デイ|1月にジムに入会して、毎日通ってるんだ。
+2 I should sign up for the gym in January, but I'll only go there twice.|アイ シュッ サイナップ フォ ザ ジム イン ジャニュエリ、 バライゥ オウンリ ゴウ ゼア トゥワイス|1月にジムに入会したほうがいいけど、どうせ2回しか行かないよ。
+88
+T 121
+c stuck in traffic|スタッキン チュラフィック|渋滞にはまって
+c start without me|スターッ ウィザウッ ミ|私抜きで始める
+1 I'm stuck in traffic, so I'll be about twenty minutes late. Go ahead and eat without me.|アイム スタッキン チュラフィック、 ソウ アイゥ ビ アバウッ トゥエニ ミニッツ レイッ。 ゴウ アヘッダン イーッ ウィザウッ ミ|渋滞にはまってて、20分くらい遅れそう。先に食べてて。
+3 He's stuck in traffic, so he'll be about twenty minutes late. Go ahead and start without him.|ヒーズ スタッキン チュラフィック、 ソウ ヒゥ ビ アバウッ トゥエニ ミニッツ レイッ。 ゴウ アヘッダン スターッ ウィザウリム|彼、渋滞にはまってて、20分くらい遅れるって。先に始めてて。
+2 I was stuck in traffic, so I was about twenty minutes late. Did you start without me?|アイ ワズ スタッキン チュラフィック、 ソウ アイ ワザバウッ トゥエニ ミニッツ レイッ。 ディジュ スターッ ウィザウッ ミ？|渋滞にはまって、20分くらい遅れたの。先に始めてた？
+2 I'm stuck in traffic, but I won't be late. Go ahead and start without me.|アイム スタッキン チュラフィック、 バライ ウォウン ビ レイッ。 ゴウ アヘッダン スターッ ウィザウッ ミ|渋滞にはまってるけど、遅れないよ。先に始めてて。
+89
+T 123
+c does the dishes|ダズ ザ ディシズ|皿を洗う
+c he'll do it later|ヒゥ ドゥイッ レイラ|あとでやる
+1 He never does the dishes, and when I ask him to, he just says he's too tired.|ヒ ネヴァ ダズ ザ ディシズ、 アン ウェナイ アスキム トゥ、 ヒ ジャス セズ ヒーズ トゥー タイアド|あいつ、全然皿を洗わないんだ。頼んでも「疲れてる」って言うだけ。
+1 He never cleans the bathroom, and when I ask him to, he just says he'll do it later.|ヒ ネヴァ クリーンズ ザ バースルーム、 アン ウェナイ アスキム トゥ、 ヒ ジャス セズ ヒゥ ドゥイッ レイラ|あいつ、全然風呂掃除しないんだ。頼んでも「あとでやる」って言うだけ。
+2 He never does the dishes, and when I ask him to, he just says he did it already.|ヒ ネヴァ ダズ ザ ディシズ、 アン ウェナイ アスキム トゥ、 ヒ ジャス セズ ヒ ディディッ トーレリ|あいつ、全然皿を洗わないんだ。頼んでも「もうやった」って言うだけ。
+2 He'll do the dishes, but when I ask him to, he just says he can't do it now.|ヒゥ ドゥ ザ ディシズ、 バッ ウェナイ アスキム トゥ、 ヒ ジャス セズ ヒ キャーン ドゥイッ ナウ|あいつ、皿は洗うんだけど、頼むと「今は無理」って言うんだ。
+90
+T 121
+c drive up to|ドゥライヴァップ タ|車で行く
+c have a picnic|ハヴァ ピクニック|ピクニックする
+1 If the weather's nice tomorrow, we could drive up to the park and have a picnic.|イフ ザ ウェザズ ナイス トゥマロウ、 ウィ クッ ドゥライヴァップ タ ザ パーカン ハヴァ ピクニック|明日天気がよかったら、公園まで車で行ってピクニックしようか。
+3 If the weather's nice tomorrow, they could drive up to the lake and have a picnic.|イフ ザ ウェザズ ナイス トゥマロウ、 ゼイ クッ ドゥライヴァップ タ ザ レイカン ハヴァ ピクニック|明日天気がよかったら、あの人たちは湖まで車で行ってピクニックできるね。
+2 If the weather's nice tomorrow, we should drive up to the lake and have a picnic.|イフ ザ ウェザズ ナイス トゥマロウ、 ウィ シュッ ドゥライヴァップ タ ザ レイカン ハヴァ ピクニック|明日天気がよかったら、絶対湖まで車で行ってピクニックしよう。
+2 If the weather's bad tomorrow, we won't drive up to the lake and have a picnic.|イフ ザ ウェザズ バーッ トゥマロウ、 ウィ ウォウン ドゥライヴァップ タ ザ レイカン ハヴァ ピクニック|明日天気が悪かったら、湖へのピクニックはやめよう。

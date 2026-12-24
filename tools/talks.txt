@@ -221,3 +221,223 @@ M|She said she'd be here at eight, but it's already a quarter to nine.|シー �
 !a quarter to nine は「9時まであと15分」。to が past なら「9時15分」
 !already の d がラ行っぽくなって「オーレリ」になる
 !but it's は t がラ行っぽくなって「バリッツ」になる
+71 k 車を借りる|ルームメイトに
+F|Can I borrow your car this weekend?|キャン アイ ボロウ ユア カー ディス ウィークエンド|ケナイ バーロウ ユア カー ディス ウィーケン？|今週末、車を借りてもいい？
+M|Sure, but you have to fill it up.|シュア バット ユー ハブ トゥ フィル イット アップ|シュア、 バッチュ ハフタ フィリラップ|いいよ。でもガソリンは満タンにしてね。
+F|Deal. I'll bring it back on Sunday.|ディール。アイル ブリング イット バック オン サンデー|ディーゥ。 アイゥ ブリンギッ バーコン サンデイ|わかった。日曜に返すね。
+=1
+~Sure, but you have to clean it up.|シュア、 バッチュ ハフタ クリーニラップ|いいよ。でもきれいにしてね。
+~Sure, but you don't have to fill it up.|シュア、 バッチュ ドウン ハフタ フィリラップ|いいよ。ガソリンは入れなくていいよ。
+~Sure, but he has to fill it up.|シュア、 バリ ハスタ フィリラップ|いいよ。でもガソリンは彼に入れてもらってね。
+?車を借りる条件は？|ガソリンを満タンにする|日曜の朝に返す|洗車する|運転に気をつける
+!fill it up は「満タンにする」。全部つながって「フィリラップ」になる
+!but you は t と y が混ざって「バッチュ」になる
+!Deal. は「それで決まり」の短い返事
+72 k 映画の感想|映画館を出て
+M|So, what did you think of the movie?|ソー ワット ディド ユー シンク オブ ザ ムービー|ソウ、 ワディジュ スィンカヴ ザ ムーヴィ？|で、映画どうだった？
+F|Honestly? I fell asleep halfway through.|オネストリー。アイ フェル アスリープ ハーフウェイ スルー|アーネスリ？ アイ フェラスリープ ハフウェイ スルー|正直に言う？ 途中で寝ちゃった。
+M|You're kidding. That was the best part!|ユーアー キディング。ザット ワズ ザ ベスト パート|ユア キリン。 ザッ ワズ ザ ベス パーッ！|うそでしょ。そこが一番いいところだったのに！
+=1
+~Honestly? I walked out halfway through.|アーネスリ？ アイ ウォークタウッ ハフウェイ スルー|正直に言う？ 途中で出ちゃった。
+~Honestly? I didn't fall asleep at all.|アーネスリ？ アイ ディドゥン フォーラスリーパローゥ|正直に言う？ 全然寝なかったよ。
+~Honestly? I fell asleep right at the start.|アーネスリ？ アイ フェラスリープ ライラッ ザ スターッ|正直に言う？ 最初から寝ちゃった。
+?彼女は映画をどう見た？|途中で寝てしまった|最後まで夢中で見た|途中で帰った|一番いいところで泣いた
+!what did you think of は「どう思った？」。think of がつながって「スィンカヴ」
+!fell asleep は全部つながって「フェラスリープ」になる
+!You're kidding. は「うそでしょ」。kidding の dd がラ行っぽくなって「キリン」
+73 k パーティーの誘い|電話で
+F|We're having a party on Saturday. Can you make it?|ウィー アー ハビング ア パーティー オン サタデー。キャン ユー メイク イット|ウィア ハヴィンガ パーリ オン サラデイ。 ケニュ メイキッ？|土曜にパーティーするんだけど、来られる？
+M|I'd love to, but I've got to work until six.|アイド ラブ トゥ バット アイブ ゴット トゥ ワーク アンティル シックス|アイッ ラヴ タ、 バライ ガラ ワーカンティゥ スィックス|行きたいけど、6時まで仕事なんだ。
+F|That's fine. Just come by after work.|ザッツ ファイン。ジャスト カム バイ アフター ワーク|ザッツ ファイン。 ジャス カム バイ アフタ ワーク|大丈夫。仕事のあとに寄ってよ。
+=0
+~We're having a party on Sunday. Can you make it?|ウィア ハヴィンガ パーリ オン サンデイ。 ケニュ メイキッ？|日曜にパーティーするんだけど、来られる？
+~We had a party on Saturday. Could you make it?|ウィ ハダ パーリ オン サラデイ。 クジュ メイキッ？|土曜にパーティーしたんだけど、来られた？
+~They're having a party on Saturday. Can you make it?|ゼア ハヴィンガ パーリ オン サラデイ。 ケニュ メイキッ？|あの人たちが土曜にパーティーするんだけど、来られる？
+?彼はいつ来る？|仕事が終わったあと|6時より前|土曜の朝|来られない
+!make it は「来られる、間に合う」。つながって「メイキッ」
+!party と Saturday の t がラ行っぽくなって「パーリ」「サラデイ」
+!I'd love to, but のあとに来られない理由が来る。work until がつながって「ワーカンティゥ」
+74 k 道に迷う|車の中で
+M|I think we're lost. Should we ask someone?|アイ シンク ウィー アー ロスト。シュッド ウィー アスク サムワン|アイ スィンク ウィア ロース。 シュッウィ アースク サムワン？|迷ったみたい。だれかに聞こうか？
+F|No, just turn left at the next light.|ノー ジャスト ターン レフト アット ザ ネクスト ライト|ノウ、 ジャス ターン レフタッ ザ ネクス ライッ|ううん、次の信号を左に曲がって。
+M|You said that ten minutes ago.|ユー セッド ザット テン ミニッツ アゴー|ユ セッ ザッ テン ミニッツァゴウ|10分前もそう言ってたよ。
+=1
+~No, just turn right at the next light.|ノウ、 ジャス ターン ライラッ ザ ネクス ライッ|ううん、次の信号を右に曲がって。
+~No, don't turn left at the next light.|ノウ、 ドウン ターン レフタッ ザ ネクス ライッ|ううん、次の信号は左に曲がらないで。
+~No, just stop at the next light.|ノウ、 ジャス スタッパッ ザ ネクス ライッ|ううん、次の信号で止まって。
+?彼が言いたいことは？|彼女の道案内は当てにならない|もうすぐ着く|10分遅れている|信号を見落とした
+!left at は t がラ行っぽくなって「レフタッ」
+!next light は t が消えて「ネクス ライッ」
+!You said that ten minutes ago. は「前にもそう言った」。だから当てにならない、という皮肉
+75 k 職場の電話|オフィスで
+F|Is Mark in today?|イズ マーク イン トゥデイ|イズ マーキン トゥデイ？|マークは今日いる？
+M|He's out sick. Can I take a message?|ヒー イズ アウト シック。キャン アイ テイク ア メッセージ|ヒーズ アウッ スィック。 ケナイ テイカ メスィッジ？|病気で休みです。伝言を預かりましょうか？
+F|No thanks. I'll call him tomorrow.|ノー サンクス。アイル コール ヒム トゥモロー|ノウ サンクス。 アイゥ コーリム トゥマロウ|大丈夫です。明日電話します。
+=1
+~He's out today. Can I take a message?|ヒーズ アウッ トゥデイ。 ケナイ テイカ メスィッジ？|今日は外出中です。伝言を預かりましょうか？
+~He was out sick. Can I take a message?|ヒ ワザウッ スィック。 ケナイ テイカ メスィッジ？|病気で休んでいました。伝言を預かりましょうか？
+~She's out sick. Can I take a message?|シーザウッ スィック。 ケナイ テイカ メスィッジ？|彼女は病気で休みです。伝言を預かりましょうか？
+?マークは今日どうしている？|病気で休んでいる|お昼に出ている|会議中|もう帰った
+!out sick は「病気で休み」。out だけなら「外出中」
+!take a message は「伝言を預かる」。take a がつながって「テイカ」
+!call him は h が消えて「コーリム」
+76 k 新しい髪型|カフェで
+M|Did you do something different with your hair?|ディド ユー ドゥー サムシング ディファレント ウィズ ユア ヘア|ディジュ ドゥ サムスィン ディフレン ウィジュア ヘア？|髪、何か変えた？
+F|I got it cut yesterday. Do you like it?|アイ ゴット イット カット イエスタデー。ドゥー ユー ライク イット|アイ ガリッ カッ イェスタデイ。 ドゥユ ライキッ？|昨日切ったの。どう？
+M|I love it. You look great.|アイ ラブ イット。ユー ルック グレイト|アイ ラヴィッ。 ユ ルッ グレイッ|すごくいいよ。似合ってる。
+=1
+~I got it dyed yesterday. Do you like it?|アイ ガリッ ダイッ イェスタデイ。 ドゥユ ライキッ？|昨日染めたの。どう？
+~I'm getting it cut tomorrow. Do you like it?|アイム ゲリンギッ カッ トゥマロウ。 ドゥユ ライキッ？|明日切りに行くの。どう？
+~I got a cat yesterday. Do you like it?|アイ ガラ キャッ イェスタデイ。 ドゥユ ライキッ？|昨日猫を飼ったの。どう？
+?彼女は何をした？|昨日髪を切った|昨日髪を染めた|明日髪を切る|昨日猫を飼った
+!got it cut は「（美容院で）切ってもらった」。got it がつながって「ガリッ」
+!cut と cat は母音だけの違い。cut は口を小さく「カッ」、cat は横に開いて「キャッ」
+!with your は th と y がつながって「ウィジュア」になる
+77 k 宿題|教室で
+F|Did you finish the homework?|ディド ユー フィニッシュ ザ ホームワーク|ディジュ フィニシュ ザ ホウムワーク？|宿題、終わった？
+M|Almost. I just need to check the last page.|オールモスト。アイ ジャスト ニード トゥ チェック ザ ラスト ページ|オーモウス。 アイ ジャス ニーッ タ チェック ザ ラス ペイジ|ほぼね。最後のページを確認するだけ。
+F|Can I copy yours? I didn't have time.|キャン アイ コピー ユアーズ。アイ ディドント ハブ タイム|ケナイ カーピ ユアズ？ アイ ディドゥン ハヴ タイム|写させてくれる？ 時間がなかったの。
+=2
+~Can I check yours? I didn't have time.|ケナイ チェッキュアズ？ アイ ディドゥン ハヴ タイム|確認させてくれる？ 時間がなかったの。
+~Can I copy yours? I don't have time.|ケナイ カーピ ユアズ？ アイ ドウン ハヴ タイム|写させてくれる？ 時間がないの。
+~Can I keep yours? I didn't have time.|ケナイ キーピュアズ？ アイ ディドゥン ハヴ タイム|もらってもいい？ 時間がなかったの。
+?彼女が頼んだことは？|宿題を写させてほしい|宿題を手伝ってほしい|最後のページを見てほしい|時間を作ってほしい
+!need to は d と t が重なって1つになり「ニーッ タ」
+!Almost の t は消えて「オーモウス」
+!didn't have time は「時間がなかった」。didn't の t は飲み込まれて「ディドゥン」
+78 k 雨の日|玄関で
+M|It's pouring outside. Do you have an umbrella?|イッツ ポーリング アウトサイド。ドゥー ユー ハブ アン アンブレラ|イッツ ポーリン ナウサイッ。 ドゥユ ハヴァナンブレラ？|外、どしゃ降りだよ。傘ある？
+F|I lost mine. You can take this one, though.|アイ ロスト マイン。ユー キャン テイク ディス ワン ゾウ|アイ ロース マイン。 ユ クン テイク ディス ワン、 ゾウ|私のはなくしちゃった。でもこれ持っていっていいよ。
+M|Then how are you getting home?|ゼン ハウ アー ユー ゲッティング ホーム|ゼン ハワユ ゲリン ホウム？|じゃあ、君はどうやって帰るの？
+=1
+~I lost mine. You can buy one, though.|アイ ロース マイン。 ユ クン バイ ワン、 ゾウ|私のはなくしちゃった。でも買えばいいよ。
+~I lost mine. You can't take this one, though.|アイ ロース マイン。 ユ キャーン テイク ディス ワン、 ゾウ|私のはなくしちゃった。でもこれは持っていかないで。
+~He lost his. You can take this one, though.|ヒ ロース ティズ。 ユ クン テイク ディス ワン、 ゾウ|彼のはなくなったの。でもこれ持っていっていいよ。
+?彼が心配していることは？|彼女が帰るときの傘がない|自分の傘をなくした|雨がやまない|彼女が出かけたがらない
+!pouring は「どしゃ降り」。outside とつながって「ポーリン ナウサイッ」
+!have an umbrella は全部つながって「ハヴァナンブレラ」
+!can は弱く「クン」。can't なら「キャーン」と強くなる
+79 k 焦げたクッキー|キッチンで
+F|What's that smell? Is something burning?|ワッツ ザット スメル。イズ サムシング バーニング|ワッツ ザッ スメゥ？ イズ サムスィン バーニン？|何のにおい？ 何か焦げてる？
+M|Oh no, I forgot about the cookies!|オー ノー アイ フォーゴット アバウト ザ クッキーズ|オウ ノウ、 アイ ファガーラバウッ ザ クキーズ！|しまった、クッキーのこと忘れてた！
+F|Don't worry. We can just order a pizza.|ドント ウォーリー。ウィー キャン ジャスト オーダー ア ピザ|ドウン ワーリ。 ウィ クン ジャス オーダラ ピーツァ|大丈夫。ピザでも頼もうよ。
+=1
+~Oh no, I forgot about the cake!|オウ ノウ、 アイ ファガーラバウッ ザ ケイク！|しまった、ケーキのこと忘れてた！
+~Oh no, I should have checked the cookies!|オウ ノウ、 アイ シュダ チェックッ ザ クキーズ！|しまった、クッキー見ておけばよかった！
+~Oh no, I forgot to make the cookies!|オウ ノウ、 アイ ファガッ タ メイク ザ クキーズ！|しまった、クッキー作るの忘れてた！
+?2人はどうする？|ピザを頼む|クッキーを焼き直す|外に食べに行く|ケーキを買いに行く
+!forgot about は t がラ行っぽくなって「ファガーラバウッ」
+!order a は r と a がつながって「オーダラ」
+!burning の ng は「ン」に近く「バーニン」
+80 k 空いてる席|電車で
+M|Excuse me, is anyone sitting here?|エクスキューズ ミー イズ エニワン シッティング ヒア|スキューズ ミ、 イズ エニワン スィリン ヒア？|すみません、ここ、だれか座ってますか？
+F|Sorry, I'm saving it for my friend.|ソーリー アイム セイビング イット フォー マイ フレンド|ソーリ、 アイム セイヴィニッ フォ マイ フレン|すみません、友達の席を取ってるんです。
+M|No problem. I'll find another one.|ノー プロブレム。アイル ファインド アナザー ワン|ノウ プラーブレム。 アイゥ ファインダナザ ワン|大丈夫です。ほかを探します。
+=1
+~Sorry, I'm saving it for my mom.|ソーリ、 アイム セイヴィニッ フォ マイ マム|すみません、母の席を取ってるんです。
+~Sorry, I was saving it for my friend.|ソーリ、 アイ ワズ セイヴィニッ フォ マイ フレン|すみません、友達の席を取ってたんです。
+~Sorry, she's saving it for her friend.|ソーリ、 シーズ セイヴィニッ フォ ハ フレン|すみません、彼女が友達の席を取ってるんです。
+?その席に座れる？|座れない、友達の席|座れる、だれもいない|座れない、荷物を置いている|座れる、彼女は次で降りる
+!sitting は tt がラ行っぽくなって「スィリン」
+!saving it は v が it にくっついて「セイヴィニッ」
+!find another は全部つながって「ファインダナザ」
+81 g 寝坊した朝|同僚に
+M|My alarm didn't go off, so I had to run all the way to the station.|マイ アラーム ディドント ゴー オフ ソー アイ ハド トゥ ラン オール ザ ウェイ トゥ ザ ステーション|マイ アラーム ディドゥン ゴウ オフ、 ソウ アイ ハッ タ ラノー ザ ウェイ タ ザ ステイシュン|目覚ましが鳴らなくて、駅までずっと走るはめになったよ。
+=0
+~My alarm didn't go off, so I had to take a taxi to the station.|マイ アラーム ディドゥン ゴウ オフ、 ソウ アイ ハッ タ テイカ タクスィ タ ザ ステイシュン|目覚ましが鳴らなくて、駅までタクシーに乗るはめになったよ。
+~My alarm went off, so I didn't have to run to the station.|マイ アラーム ウェントフ、 ソウ アイ ディドゥン ハフタ ラン タ ザ ステイシュン|目覚ましが鳴ったから、駅まで走らなくてすんだよ。
+~Her alarm didn't go off, so she had to run all the way to the station.|ハ ララーム ディドゥン ゴウ オフ、 ソウ シ ハッ タ ラノー ザ ウェイ タ ザ ステイシュン|彼女の目覚ましが鳴らなくて、彼女は駅までずっと走るはめになったよ。
+?どうなった？|駅まで走るはめになった|タクシーで駅まで行った|走らずにすんだ|駅まで歩いた
+!go off は「（目覚ましが）鳴る」。didn't go off なら「鳴らなかった」
+!had to は「ハッ タ」。have to の過去で「〜するはめになった」
+!run all は n がくっついて「ラノー」
+82 g 予約のミス|レストランで
+F|We made a reservation for seven, but they gave our table to someone else.|ウィー メイド ア レザベーション フォー セブン バット ゼイ ゲイブ アワ テーブル トゥ サムワン エルス|ウィ メイダ レザヴェイシュン フォ セヴン、 バッ ゼイ ゲイヴァワ テイボゥ タ サムワネゥス|7時に予約してたのに、私たちの席をほかの人に回されちゃった。
+=0
+~We made a reservation for seven, but they canceled it by mistake.|ウィ メイダ レザヴェイシュン フォ セヴン、 バッ ゼイ キャンスゥディッ バイ ミステイク|7時に予約してたのに、間違えてキャンセルされちゃった。
+~We didn't make a reservation for seven, so they gave our table to someone else.|ウィ ディドゥン メイカ レザヴェイシュン フォ セヴン、 ソウ ゼイ ゲイヴァワ テイボゥ タ サムワネゥス|7時に予約してなかったから、席をほかの人に回されちゃった。
+~We made a reservation for eleven, but they gave our table to someone else.|ウィ メイダ レザヴェイシュン フォ イレヴン、 バッ ゼイ ゲイヴァワ テイボゥ タ サムワネゥス|11時に予約してたのに、私たちの席をほかの人に回されちゃった。
+?何があった？|予約した席をほかの人に回された|予約を間違えてキャンセルされた|予約をし忘れた|11時の予約だった
+!made a は d がくっついて「メイダ」
+!gave our は全部つながって「ゲイヴァワ」
+!but のあとが本当に言いたいこと。someone else は「サムワネゥス」
+83 g 先輩の助言|職場で
+M|If I were you, I'd talk to the boss before you make a decision.|イフ アイ ワー ユー アイド トーク トゥ ザ ボス ビフォー ユー メイク ア ディシジョン|イファイ ワ ユ、 アイッ トーク タ ザ ボース ビフォー ユ メイカ ディスィジュン|ぼくだったら、決める前に上司に相談するよ。
+=0
+~If I were you, I'd wait for the boss before you make a decision.|イファイ ワ ユ、 アイッ ウェイッ フォ ザ ボース ビフォー ユ メイカ ディスィジュン|ぼくだったら、決める前に上司を待つよ。
+~If I were you, I wouldn't talk to the boss before you make a decision.|イファイ ワ ユ、 アイ ウドゥン トーク タ ザ ボース ビフォー ユ メイカ ディスィジュン|ぼくだったら、決める前に上司には相談しないよ。
+~If I were her, I'd talk to the boss before she makes a decision.|イファイ ワ ハ、 アイッ トーク タ ザ ボース ビフォー シ メイクサ ディスィジュン|ぼくが彼女だったら、決める前に上司に相談するよ。
+?アドバイスの内容は？|決める前に上司に相談する|決めたあとで上司に話す|上司には相談しない|家族に相談する
+!If I were you は「ぼくだったら」の決まり文句。If I がつながって「イファイ」
+!I'd は「アイッ」と短い。I'd talk で「〜するだろう」
+!make a は k がくっついて「メイカ」
+84 g 久しぶりの再会|街で
+F|I haven't seen you in ages! What have you been up to?|アイ ハブント シーン ユー イン エイジズ。ワット ハブ ユー ビーン アップ トゥ|アイ ハヴン スィーニュ イネイジズ！ ワラヴュ ビナップ トゥ？|久しぶり！ 最近どうしてた？
+=0
+~I haven't seen you in ages! Where have you been?|アイ ハヴン スィーニュ イネイジズ！ ウェラヴュ ビン？|久しぶり！ どこにいたの？
+~I haven't seen you in ages! What are you up to now?|アイ ハヴン スィーニュ イネイジズ！ ワラユ アップ タ ナウ？|久しぶり！ 今何してるの？
+~I haven't seen him in ages! What has he been up to?|アイ ハヴン スィーニム イネイジズ！ ワッツィ ビナップ トゥ？|彼、久しぶりだね！ 最近どうしてるの？
+?彼女が聞いていることは？|最近どうしていたか|今どこに住んでいるか|これからどこに行くか|仕事は忙しいか
+!in ages は「ずっと長いあいだ」。in がつながって「イネイジズ」
+!What have you は「ワラヴュ」。have が弱まって消えかける
+!What have you been up to? は「最近どうしてた？」の決まり文句
+85 g 映画の約束|電話で
+M|I was going to see that movie with you, but my sister already took me.|アイ ワズ ゴーイング トゥ シー ザット ムービー ウィズ ユー バット マイ シスター オールレディ トゥック ミー|アイ ワズ ガナ スィー ザッ ムーヴィ ウィジュ、 バッ マイ スィスタ オーレリ トゥック ミ|君とあの映画を見に行くつもりだったんだけど、もう姉に連れていかれちゃった。
+=0
+~I was going to see that movie with you, but my sister already told me the ending.|アイ ワズ ガナ スィー ザッ ムーヴィ ウィジュ、 バッ マイ スィスタ オーレリ トウゥド ミ ズィ エンディン|君とあの映画を見に行くつもりだったんだけど、姉にもう結末を言われちゃった。
+~I'm going to see that movie with you, but my sister already took me.|アイム ガナ スィー ザッ ムーヴィ ウィジュ、 バッ マイ スィスタ オーレリ トゥック ミ|君とあの映画を見に行くよ。姉にはもう連れていってもらったけど。
+~I was going to see that movie with you, but my sister took my ticket.|アイ ワズ ガナ スィー ザッ ムーヴィ ウィジュ、 バッ マイ スィスタ トゥック マイ ティキッ|君とあの映画を見に行くつもりだったんだけど、姉にチケットを取られちゃった。
+?彼について正しいのは？|もうその映画を見た|まだその映画を見ていない|チケットをなくした|結末を知ってしまった
+!was going to は「〜するつもりだった（でもしなかった）」。but のあとに理由が来る
+!with you は th と y がつながって「ウィジュ」
+!already の d がラ行っぽくなって「オーレリ」
+86 g 引っ越しの理由|友だちに
+F|We're moving to a bigger place because my parents are coming to live with us.|ウィー アー ムービング トゥ ア ビッガー プレイス ビコーズ マイ ペアレンツ アー カミング トゥ リブ ウィズ アス|ウィア ムーヴィン タ ア ビガ プレイス、 ビコーズ マイ ペアレンツァ カミン タ リヴ ウィザス|両親が一緒に住むことになったから、広い家に引っ越すの。
+=0
+~We're moving to a bigger place because my parents are coming to visit us.|ウィア ムーヴィン タ ア ビガ プレイス、 ビコーズ マイ ペアレンツァ カミン タ ヴィズィラス|両親が遊びに来るから、広い家に引っ越すの。
+~We moved to a bigger place because my parents came to live with us.|ウィ ムーヴッ タ ア ビガ プレイス、 ビコーズ マイ ペアレンツ ケイム タ リヴ ウィザス|両親が一緒に住むことになったから、広い家に引っ越したの。
+~They're moving to a bigger place because their parents are coming to live with them.|ゼア ムーヴィン タ ア ビガ プレイス、 ビコーズ ゼア ペアレンツァ カミン タ リヴ ウィズ ゼム|あの人たち、両親と一緒に住むから、広い家に引っ越すんだって。
+?引っ越す理由は？|両親が一緒に住むから|両親が遊びに来るから|家賃を安くしたいから|両親が手伝ってくれるから
+!moving to は「引っ越す予定」。今の形でも、決まった予定を表す
+!parents are は s がくっついて「ペアレンツァ」
+!with us は th と u がつながって「ウィザス」
+87 g ジムの話|同僚に
+M|I signed up for the gym in January, but I've only been there twice.|アイ サインド アップ フォー ザ ジム イン ジャニュアリー バット アイブ オンリー ビーン ゼア トゥワイス|アイ サインダップ フォ ザ ジム イン ジャニュエリ、 バライヴ オウンリ ビン ゼア トゥワイス|1月にジムに入会したのに、2回しか行ってないんだ。
+=0
+~I signed up for the gym in January, but I've only been there once.|アイ サインダップ フォ ザ ジム イン ジャニュエリ、 バライヴ オウンリ ビン ゼア ワンス|1月にジムに入会したのに、1回しか行ってないんだ。
+~I'll sign up for the gym in January, and I'll go there twice a week.|アイゥ サイナップ フォ ザ ジム イン ジャニュエリ、 アナイゥ ゴウ ゼア トゥワイサ ウィーク|1月にジムに入会して、週2回通うつもり。
+~I signed up for the pool in January, but I've only been there twice.|アイ サインダップ フォ ザ プーゥ イン ジャニュエリ、 バライヴ オウンリ ビン ゼア トゥワイス|1月にプールに入会したのに、2回しか行ってないんだ。
+?彼について正しいのは？|入会したけど、ほとんど行っていない|毎日ジムに通っている|これから入会する|1回も行っていない
+!signed up は「入会した、申し込んだ」。d がくっついて「サインダップ」
+!but I've は「バライヴ」。've はほとんど聞こえない
+!only ... twice は「2回だけ」。only が聞こえたら、少ないと言っている
+88 g 遅れる連絡|留守電で
+F|I'm stuck in traffic, so I'll be about twenty minutes late. Go ahead and start without me.|アイム スタック イン トラフィック ソー アイル ビー アバウト トゥエンティ ミニッツ レイト。ゴー アヘッド アンド スタート ウィザウト ミー|アイム スタッキン チュラフィック、 ソウ アイゥ ビ アバウッ トゥエニ ミニッツ レイッ。 ゴウ アヘッダン スターッ ウィザウッ ミ|渋滞にはまってて、20分くらい遅れそう。先に始めてて。
+=0
+~I'm stuck in traffic, so I'll be about thirty minutes late. Go ahead and start without me.|アイム スタッキン チュラフィック、 ソウ アイゥ ビ アバウッ サーリ ミニッツ レイッ。 ゴウ アヘッダン スターッ ウィザウッ ミ|渋滞にはまってて、30分くらい遅れそう。先に始めてて。
+~I'm stuck in traffic, so I'll be about twenty minutes late. Don't start without me.|アイム スタッキン チュラフィック、 ソウ アイゥ ビ アバウッ トゥエニ ミニッツ レイッ。 ドウン スターッ ウィザウッ ミ|渋滞にはまってて、20分くらい遅れそう。始めずに待っててね。
+~I'm stuck at work, so I'll be about twenty minutes late. Go ahead and start without me.|アイム スタッカッ ワーク、 ソウ アイゥ ビ アバウッ トゥエニ ミニッツ レイッ。 ゴウ アヘッダン スターッ ウィザウッ ミ|仕事が終わらなくて、20分くらい遅れそう。先に始めてて。
+?どうしてほしいと言っている？|先に始めていてほしい|始めずに待っていてほしい|先に食べていてほしい|迎えに来てほしい
+!stuck in は k がくっついて「スタッキン」。「〜にはまって動けない」
+!twenty は nt の t が消えて「トゥエニ」
+!Go ahead and は全部つながって「ゴウ アヘッダン」。「どうぞ〜して」
+89 g ルームメイトへの不満|友だちに
+M|He never does the dishes, and when I ask him to, he just says he'll do it later.|ヒー ネバー ダズ ザ ディッシズ アンド ウェン アイ アスク ヒム トゥ ヒー ジャスト セズ ヒール ドゥー イット レイター|ヒ ネヴァ ダズ ザ ディシズ、 アン ウェナイ アスキム トゥ、 ヒ ジャス セズ ヒゥ ドゥイッ レイラ|あいつ、全然皿を洗わないんだ。頼んでも「あとでやる」って言うだけ。
+=0
+~He never does the laundry, and when I ask him to, he just says he'll do it later.|ヒ ネヴァ ダズ ザ ローンドゥリ、 アン ウェナイ アスキム トゥ、 ヒ ジャス セズ ヒゥ ドゥイッ レイラ|あいつ、全然洗濯しないんだ。頼んでも「あとでやる」って言うだけ。
+~He always does the dishes, and when I ask him to, he just does it right away.|ヒ オーウェイズ ダズ ザ ディシズ、 アン ウェナイ アスキム トゥ、 ヒ ジャス ダズィッ ライラウェイ|あいつ、いつも皿を洗ってくれるんだ。頼めばすぐやってくれる。
+~She never does the dishes, and when I ask her to, she just says she'll do it later.|シ ネヴァ ダズ ザ ディシズ、 アン ウェナイ アスカ トゥ、 シ ジャス セズ シゥ ドゥイッ レイラ|あの子、全然皿を洗わないんだ。頼んでも「あとでやる」って言うだけ。
+?何に困っている？|ルームメイトが皿を洗わない|ルームメイトが洗濯しない|ルームメイトがいつも疲れている|ルームメイトが掃除しすぎる
+!does the dishes は「皿を洗う」。never がついて「全然洗わない」
+!ask him to は h が消えて「アスキム トゥ」。to のあとの do the dishes が省かれている
+!he'll do it は「ヒゥ ドゥイッ」。'll はほとんど「ゥ」
+90 g 明日の計画|家族で
+F|If the weather's nice tomorrow, we could drive up to the lake and have a picnic.|イフ ザ ウェザーズ ナイス トゥモロー ウィー クッド ドライブ アップ トゥ ザ レイク アンド ハブ ア ピクニック|イフ ザ ウェザズ ナイス トゥマロウ、 ウィ クッ ドゥライヴァップ タ ザ レイカン ハヴァ ピクニック|明日天気がよかったら、湖まで車で行ってピクニックしようか。
+=0
+~If the weather's nice tomorrow, we could drive up to the lake and go fishing.|イフ ザ ウェザズ ナイス トゥマロウ、 ウィ クッ ドゥライヴァップ タ ザ レイカン ゴウ フィシン|明日天気がよかったら、湖まで車で行って釣りしようか。
+~The weather was nice yesterday, so we drove up to the lake and had a picnic.|ザ ウェザ ワズ ナイス イェスタデイ、 ソウ ウィ ドゥロウヴァップ タ ザ レイカン ハダ ピクニック|昨日は天気がよかったから、湖まで車で行ってピクニックしたよ。
+~If the weather's nice tomorrow, we could walk down to the lake and have a picnic.|イフ ザ ウェザズ ナイス トゥマロウ、 ウィ クッ ウォーッ ダウン タ ザ レイカン ハヴァ ピクニック|明日天気がよかったら、湖まで歩いて行ってピクニックしようか。
+?明日の提案は？|晴れたら湖でピクニック|晴れたら湖で釣り|雨でも湖に行く|公園まで歩く
+!could は「〜しようか」というやわらかい提案。can より控えめ
+!drive up to は v がくっついて「ドゥライヴァップ タ」
+!lake and have a は全部つながって「レイカン ハヴァ」
