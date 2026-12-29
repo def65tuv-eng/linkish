@@ -441,3 +441,328 @@ F|If the weather's nice tomorrow, we could drive up to the lake and have a picni
 !could は「〜しようか」というやわらかい提案。can より控えめ
 !drive up to は v がくっついて「ドゥライヴァップ タ」
 !lake and have a は全部つながって「レイカン ハヴァ」
+91 k 落とし物|カフェで
+F|Excuse me, I think you dropped your wallet.|エクスキューズ ミー アイ シンク ユー ドロップト ユア ウォレット|スキューズ ミ、 アイ スィンキュ ドゥラップチュア ワーレッ|すみません、お財布を落としましたよ。
+M|Oh, thank you so much! I didn't even notice.|オー サンキュー ソー マッチ。アイ ディドント イーブン ノーティス|オウ、 サンキュ ソウ マッチ！ アイ ディドゥン イーヴン ノウリス|わあ、本当にありがとう！ 全然気づかなかった。
+=0
+~Excuse me, I think you dropped your phone.|スキューズ ミ、 アイ スィンキュ ドゥラップチュア フォウン|すみません、スマホを落としましたよ。
+~Excuse me, I think you'll drop your wallet.|スキューズ ミ、 アイ スィンキュゥ ドゥラップ ユア ワーレッ|すみません、お財布が落ちそうですよ。
+~Excuse me, I think you forgot your wallet.|スキューズ ミ、 アイ スィンキュ ファガッチュア ワーレッ|すみません、お財布をお忘れですよ。
+?何が起きた？|彼が財布を落とした|彼女が財布を拾ってもらった|彼がスマホを忘れた|彼女が財布をなくした
+!dropped your は d と y が混ざって「ドゥラップチュア」
+!think you は k がくっついて「スィンキュ」
+!didn't even notice は「全然気づかなかった」。even で強めている
+92 k ペットの世話|出かける前に
+M|Could you feed the cat while I'm away?|クッド ユー フィード ザ キャット ワイル アイム アウェイ|クジュ フィーッ ザ キャッ ワイライマウェイ？|留守の間、猫にえさをあげてくれる？
+F|Sure. How long are you going to be gone?|シュア。ハウ ロング アー ユー ゴーイング トゥ ビー ゴーン|シュア。 ハウ ローンガユ ガナ ビ ゴーン？|いいよ。どのくらい留守にするの？
+M|Just a few days. I'll be back on Friday.|ジャスト ア フュー デイズ。アイル ビー バック オン フライデー|ジャスタ フュー デイズ。 アイゥ ビ バーコン フライデイ|数日だけ。金曜に戻るよ。
+=0
+~Could you feed the dog while I'm away?|クジュ フィーッ ザ ドーグ ワイライマウェイ？|留守の間、犬にえさをあげてくれる？
+~Did you feed the cat while I was away?|ディジュ フィーッ ザ キャッ ワイライ ワザウェイ？|留守の間、猫にえさをあげてくれた？
+~Could you watch the cat while I'm away?|クジュ ワッチ ザ キャッ ワイライマウェイ？|留守の間、猫を見ててくれる？
+?彼が頼んだことは？|留守の間、猫にえさをやる|金曜に迎えに来る|犬の散歩をする|数日泊まりに来る
+!while I'm away は全部つながって「ワイライマウェイ」。「留守の間」
+!How long are you going to be gone? は「どのくらい留守にするの？」
+!Just a がつながって「ジャスタ」。a few days は「数日」
+93 k 体調不良|職場で
+F|You don't look so good. Are you okay?|ユー ドント ルック ソー グッド。アー ユー オーケー|ユ ドウン ルッ ソウ グッ。 アユ オウケイ？|顔色悪いよ。大丈夫？
+M|I've got a headache. I think I'm going to go home early.|アイブ ゴット ア ヘッデイク。アイ シンク アイム ゴーイング トゥ ゴー ホーム アーリー|アイヴ ガラ ヘデイク。 アイ スィンカイム ガナ ゴウ ホウム アーリ|頭が痛くて。早めに帰ろうと思う。
+=1
+~I've got a cold. I think I'm going to go home early.|アイヴ ガラ コウルド。 アイ スィンカイム ガナ ゴウ ホウム アーリ|風邪ひいちゃって。早めに帰ろうと思う。
+~I had a headache. I think I'm going to stay late.|アイ ハダ ヘデイク。 アイ スィンカイム ガナ ステイ レイッ|頭が痛かったけど、遅くまで残ろうと思う。
+~I've got a headache. I think I'm going to lie down.|アイヴ ガラ ヘデイク。 アイ スィンカイム ガナ ライ ダウン|頭が痛くて。横になろうと思う。
+?彼はどうする？|早めに家に帰る|遅くまで残る|薬を飲む|横になって休む
+!don't look so good は「顔色が悪い」の決まり文句
+!I've got a は「ガラ」。got a がラ行っぽくつながる
+!going to go home は「ガナ ゴウ ホウム」
+94 k 割り勘|レストランで
+M|Let's split the bill. How much do I owe you?|レッツ スプリット ザ ビル。ハウ マッチ ドゥー アイ オウ ユー|レッツ スプリッ ザ ビゥ。 ハウ マッチ ドゥ アイ オウユ？|割り勘にしよう。いくら払えばいい？
+F|Don't worry about it. It's on me tonight.|ドント ウォーリー アバウト イット。イッツ オン ミー トゥナイト|ドウン ワーリ アバウリッ。 イッツォン ミ トゥナイッ|気にしないで。今夜は私のおごり。
+M|Really? Then I'll get the next one.|リアリー。ゼン アイル ゲット ザ ネクスト ワン|リーリ？ ゼン アイゥ ゲッ ザ ネクス ワン|ほんと？ じゃあ次はぼくが払うね。
+=1
+~Don't worry about it. It was on me last time.|ドウン ワーリ アバウリッ。 イッ ワゾン ミ ラス タイム|気にしないで。前回は私のおごりだったけど。
+~Don't worry about it. It's on sale tonight.|ドウン ワーリ アバウリッ。 イッツォン セイゥ トゥナイッ|気にしないで。今夜はセールなの。
+~Don't worry about it. It's on him tonight.|ドウン ワーリ アバウリッ。 イッツォン ヒム トゥナイッ|気にしないで。今夜は彼のおごり。
+?会計はどうなった？|彼女がおごる|割り勘にする|彼がおごる|セールで安くなった
+!split the bill は「割り勘にする」
+!It's on me. は「私のおごり」。It's on がつながって「イッツォン」
+!How much do I owe you? は「いくら払えばいい？」
+95 k 寝坊|電話で
+F|Where are you? The movie starts in ten minutes!|ウェア アー ユー。ザ ムービー スターツ イン テン ミニッツ|ウェラユ？ ザ ムーヴィ スターツィン テン ミニッツ！|どこにいるの？ 映画、あと10分で始まるよ！
+M|I'm so sorry. I overslept. Just go in without me.|アイム ソー ソーリー。アイ オーバースレプト。ジャスト ゴー イン ウィザウト ミー|アイム ソウ ソーリ。 アイ オウヴァスレプッ。 ジャス ゴウ イン ウィザウッ ミ|ほんとごめん。寝坊した。先に入ってて。
+=1
+~I'm so sorry. I overslept. Just wait for me.|アイム ソウ ソーリ。 アイ オウヴァスレプッ。 ジャス ウェイッ フォ ミ|ほんとごめん。寝坊した。待ってて。
+~I'm so sorry. I'll oversleep. Just go in without me.|アイム ソウ ソーリ。 アイゥ オウヴァスリープ。 ジャス ゴウ イン ウィザウッ ミ|ほんとごめん。寝坊しそう。先に入ってて。
+~I'm so sorry. I got lost. Just go in without me.|アイム ソウ ソーリ。 アイ ガッ ロース。 ジャス ゴウ イン ウィザウッ ミ|ほんとごめん。道に迷った。先に入ってて。
+?彼は何をしてほしい？|先に映画館に入っていてほしい|入り口で待っていてほしい|映画を中止してほしい|迎えに来てほしい
+!overslept は「寝坊した」。最後の t はほとんど聞こえない
+!go in without me は「私抜きで入って」
+!starts in は s がくっついて「スターツィン」。in ten minutes は「10分後に」
+96 k 引っ越しの手伝い|電話で
+M|Are you free on Sunday? I could use some help with the move.|アー ユー フリー オン サンデー。アイ クッド ユーズ サム ヘルプ ウィズ ザ ムーブ|アユ フリー オン サンデイ？ アイ クッ ユーズ サム ヘゥプ ウィズ ザ ムーヴ|日曜あいてる？ 引っ越しを手伝ってくれると助かるんだけど。
+F|I'm busy in the morning, but I can come over after lunch.|アイム ビジー イン ザ モーニング バット アイ キャン カム オーバー アフター ランチ|アイム ビズィ イン ザ モーニン、 バライ クン カモウヴァ アフタ ランチ|午前は忙しいけど、お昼のあとなら行けるよ。
+=1
+~I'm busy in the morning, but I can come over before lunch.|アイム ビズィ イン ザ モーニン、 バライ クン カモウヴァ ビフォー ランチ|午前は忙しいけど、お昼の前なら行けるよ。
+~I'm busy in the morning, so I can't come over after lunch.|アイム ビズィ イン ザ モーニン、 ソウ アイ キャーン カモウヴァ アフタ ランチ|午前は忙しいから、お昼のあとも行けないよ。
+~He's busy in the morning, but he can come over after lunch.|ヒーズ ビズィ イン ザ モーニン、 バリ クン カモウヴァ アフタ ランチ|彼は午前は忙しいけど、お昼のあとなら行けるよ。
+?彼女はいつ手伝える？|日曜のお昼のあと|日曜の午前中|日曜は一日中|手伝えない
+!I could use some help は「手伝ってもらえると助かる」
+!but I can は「バライ クン」。can は弱く「クン」
+!come over は「（家に）行く、来る」。つながって「カモウヴァ」
+97 k ケーキの注文|ケーキ屋で
+F|I'd like to order a birthday cake for Saturday.|アイド ライク トゥ オーダー ア バースデー ケーキ フォー サタデー|アイッ ライク タ オーダラ バースデイ ケイク フォ サラデイ|土曜日用に誕生日ケーキを注文したいんですが。
+M|Of course. What would you like us to write on it?|オブ コース。ワット ウッド ユー ライク アス トゥ ライト オン イット|オヴ コース。 ワッ ウジュ ライカス タ ライロニッ？|かしこまりました。ケーキに何と書きましょうか？
+F|Just "Happy Birthday, Tom."|ジャスト ハッピー バースデー トム|ジャス ハピ バースデイ、 ターム|「ハッピーバースデー、トム」だけで。
+=1
+~Of course. What would you like us to put on it?|オヴ コース。 ワッ ウジュ ライカス タ プロニッ？|かしこまりました。上に何をのせましょうか？
+~Of course. What did you write on it?|オヴ コース。 ワディジュ ライロニッ？|かしこまりました。何と書きましたか？
+~Of course. What would you like us to bring with it?|オヴ コース。 ワッ ウジュ ライカス タ ブリン ウィズィッ？|かしこまりました。一緒に何をお付けしましょうか？
+?店員が聞いたことは？|ケーキに書く言葉|ケーキの大きさ|受け取りの日|ケーキの上にのせるもの
+!I'd like to は「〜したいのですが」のていねいな言い方
+!write on it は全部つながって「ライロニッ」
+!like us to は「ライカス タ」。us が弱く短くなる
+98 k 鍵の閉め忘れ|駅で
+M|Wait, did you lock the door when we left?|ウェイト ディド ユー ロック ザ ドア ウェン ウィー レフト|ウェイッ、 ディジュ ラック ザ ドア ウェン ウィ レフッ？|待って、出るとき玄関の鍵閉めた？
+F|I thought you did!|アイ ソート ユー ディド|アイ ソーチュ ディッ！|あなたが閉めたと思ってた！
+M|Great. We'd better go back and check.|グレイト。ウィード ベター ゴー バック アンド チェック|グレイッ。 ウィッ ベラ ゴウ バッカン チェック|最悪。戻って確かめたほうがいいね。
+=0
+~Wait, did you lock the car when we left?|ウェイッ、 ディジュ ラック ザ カー ウェン ウィ レフッ？|待って、出るとき車の鍵閉めた？
+~Wait, did you close the window when we left?|ウェイッ、 ディジュ クロウズ ザ ウィンドウ ウェン ウィ レフッ？|待って、出るとき窓閉めた？
+~Wait, should we lock the door when we leave?|ウェイッ、 シュッウィ ラック ザ ドア ウェン ウィ リーヴ？|待って、出るとき玄関の鍵閉めたほうがいい？
+?2人はどうする？|家に戻って確かめる|そのまま出かける|彼女が電話で確かめる|車で待つ
+!I thought you did! は「あなたがやったと思ってた」。thought you がつながって「ソーチュ」
+!We'd better は「〜したほうがいい」。'd はほとんど聞こえない
+!Great. は、ここでは皮肉で「最悪」
+99 k プレゼント選び|デパートで
+F|What should I get my dad for Christmas?|ワット シュッド アイ ゲット マイ ダッド フォー クリスマス|ワッ シュダイ ゲッ マイ ダーッ フォ クリスマス？|クリスマスにお父さんに何を買えばいいかな？
+M|How about a nice pair of gloves? He's always complaining that his hands are cold.|ハウ アバウト ア ナイス ペア オブ グラブズ。ヒー イズ オールウェイズ コンプレイニング ザット ヒズ ハンズ アー コールド|ハウバウラ ナイス ペアラヴ グラヴズ？ ヒーズ オーウェイズ カンプレイニン ザリズ ハンザ コウルド|いい手袋はどう？ お父さん、いつも手が冷たいって言ってるし。
+=1
+~How about a nice pair of socks? He's always complaining that his feet are cold.|ハウバウラ ナイス ペアラヴ サックス？ ヒーズ オーウェイズ カンプレイニン ザリズ フィーラ コウルド|いい靴下はどう？ お父さん、いつも足が冷たいって言ってるし。
+~How about a nice pair of gloves? He never complains that his hands are cold.|ハウバウラ ナイス ペアラヴ グラヴズ？ ヒ ネヴァ カンプレインズ ザリズ ハンザ コウルド|いい手袋はどう？ お父さん、手が冷たいなんて言わないけど。
+~How about a nice pair of gloves? She's always complaining that her hands are cold.|ハウバウラ ナイス ペアラヴ グラヴズ？ シーズ オーウェイズ カンプレイニン ザラ ハンザ コウルド|いい手袋はどう？ 彼女、いつも手が冷たいって言ってるし。
+?何をすすめた？|手袋|靴下|靴|マフラー
+!How about a は全部つながって「ハウバウラ」。「〜はどう？」
+!pair of は r と o がつながって「ペアラヴ」
+!complaining that は「〜だと文句を言っている」。always で「いつも」
+100 k 締め切り|オフィスで
+M|Can you finish the report by Friday?|キャン ユー フィニッシュ ザ レポート バイ フライデー|ケニュ フィニシュ ザ リポーッ バイ フライデイ？|金曜までに報告書を仕上げられる？
+F|I'll try, but I might need a couple more days.|アイル トライ バット アイ マイト ニード ア カップル モア デイズ|アイゥ チュライ、 バライ マイッ ニーダ カポゥ モア デイズ|やってみますけど、あと2、3日必要かもしれません。
+=1
+~I'll try, but I might need a couple more people.|アイゥ チュライ、 バライ マイッ ニーダ カポゥ モア ピーポゥ|やってみますけど、あと2、3人必要かもしれません。
+~I'll try, and I won't need any more days.|アイゥ チュライ、 アナイ ウォウン ニーッ エニ モア デイズ|やってみます。日数は足りると思います。
+~I'll try, but she might need a couple more days.|アイゥ チュライ、 バッ シ マイッ ニーダ カポゥ モア デイズ|やってみますけど、彼女はあと2、3日必要かもしれません。
+?彼女の答えは？|やるけど、あと数日かかるかも|金曜までに必ず終わる|手伝いが2、3人必要|もう終わった
+!by Friday は「金曜までに」
+!might は「〜かもしれない」。t は飲み込まれて「マイッ」
+!a couple more days は「あと2、3日」。need a がつながって「ニーダ」
+101 k 天気予報|朝の玄関で
+F|You should take an umbrella. It's supposed to rain this afternoon.|ユー シュッド テイク アン アンブレラ。イッツ サポーズド トゥ レイン ディス アフタヌーン|ユ シュッ テイカナンブレラ。 イッツ サポウスタ レイン ディサフタヌーン|傘を持っていったほうがいいよ。午後は雨らしいから。
+M|Really? It's so sunny right now.|リアリー。イッツ ソー サニー ライト ナウ|リーリ？ イッツ ソウ サニ ライッ ナウ|ほんと？ 今こんなに晴れてるのに。
+=0
+~You should take a jacket. It's supposed to rain this afternoon.|ユ シュッ テイカ ジャケッ。 イッツ サポウスタ レイン ディサフタヌーン|上着を持っていったほうがいいよ。午後は雨らしいから。
+~You don't need an umbrella. It's not supposed to rain this afternoon.|ユ ドウン ニーダナンブレラ。 イッツ ナッ サポウスタ レイン ディサフタヌーン|傘はいらないよ。午後は雨じゃないらしいから。
+~You should take an umbrella. It's supposed to snow this afternoon.|ユ シュッ テイカナンブレラ。 イッツ サポウスタ スノウ ディサフタヌーン|傘を持っていったほうがいいよ。午後は雪らしいから。
+?彼女が言ったことは？|午後は雨らしいから傘を持っていって|午後は雪らしい|雨は降らないから傘はいらない|夕方まで晴れる
+!take an umbrella は全部つながって「テイカナンブレラ」
+!supposed to は「〜らしい、〜のはず」。「サポウスタ」と縮む
+!this afternoon は s がくっついて「ディサフタヌーン」
+102 k 味見|キッチンで
+M|Can you taste this? I think it needs more salt.|キャン ユー テイスト ディス。アイ シンク イット ニーズ モア ソルト|ケニュ テイス ディス？ アイ スィンキッ ニーズ モア ソーゥ|これ、味見してくれる？ 塩が足りない気がする。
+F|Hmm, it's actually a little too salty already.|フーム イッツ アクチュアリー ア リトル トゥー ソルティー オールレディ|ン、 イッツ アクチュリ ア リロゥ トゥー ソーゥティ オーレリ|うーん、むしろもうちょっとしょっぱすぎるくらい。
+=1
+~Hmm, it's actually a little too sweet already.|ン、 イッツ アクチュリ ア リロゥ トゥー スウィーッ オーレリ|うーん、むしろもうちょっと甘すぎるくらい。
+~Hmm, it's actually not salty enough yet.|ン、 イッツ アクチュリ ナッ ソーゥティ イナフ イェッ|うーん、確かにまだしょっぱさが足りないね。
+~Hmm, it's actually a little too spicy already.|ン、 イッツ アクチュリ ア リロゥ トゥー スパイスィ オーレリ|うーん、むしろもうちょっと辛すぎるくらい。
+?彼女の感想は？|もうしょっぱすぎる|塩が足りない|甘すぎる|辛すぎる
+!actually は「実は、むしろ」。相手と逆のことを言うときによく使う
+!a little too は「ちょっと〜すぎる」。little の tt がラ行っぽくなって「リロゥ」
+!salt の l は「ゥ」に近く「ソーゥ」
+103 k 上司はどこ？|オフィスで
+F|Have you seen the boss? He's not in his office.|ハブ ユー シーン ザ ボス。ヒー イズ ノット イン ヒズ オフィス|ハヴュ スィーン ザ ボース？ ヒーズ ナリニズ オーフィス|上司見なかった？ オフィスにいないんだけど。
+M|He just went out for coffee. He'll be back in a few minutes.|ヒー ジャスト ウェント アウト フォー コーヒー。ヒール ビー バック イン ア フュー ミニッツ|ヒ ジャス ウェンタウッ フォ コーフィ。 ヒゥ ビ バッキナ フュー ミニッツ|ちょうどコーヒーを買いに出たよ。数分で戻るって。
+=1
+~He just went out for lunch. He'll be back in a few minutes.|ヒ ジャス ウェンタウッ フォ ランチ。 ヒゥ ビ バッキナ フュー ミニッツ|ちょうどお昼に出たよ。数分で戻るって。
+~He just went out for coffee. He won't be back today.|ヒ ジャス ウェンタウッ フォ コーフィ。 ヒ ウォウン ビ バック トゥデイ|ちょうどコーヒーを買いに出たよ。今日はもう戻らないって。
+~She just went out for coffee. She'll be back in a few minutes.|シ ジャス ウェンタウッ フォ コーフィ。 シゥ ビ バッキナ フュー ミニッツ|彼女、ちょうどコーヒーを買いに出たよ。数分で戻るって。
+?上司はどこ？|コーヒーを買いに出ている|お昼に出ている|会議中|今日はもう戻らない
+!not in his は全部つながって「ナリニズ」
+!went out for は「〜しに出かけた」。つながって「ウェンタウッ」
+!back in a は全部つながって「バッキナ」
+104 k 新しい仕事|友だちに
+M|So how's the new job going?|ソー ハウズ ザ ニュー ジョブ ゴーイング|ソウ ハウズ ザ ヌー ジャーブ ゴウイン？|で、新しい仕事はどう？
+F|It's great, but the hours are really long. I don't get home until nine.|イッツ グレイト バット ジ アワーズ アー リアリー ロング。アイ ドント ゲット ホーム アンティル ナイン|イッツ グレイッ、 バッ ズィ アワザ リーリ ローン。 アイ ドウン ゲッ ホウマンティゥ ナイン|すごくいいんだけど、勤務時間が本当に長くて。9時まで家に帰れないの。
+=1
+~It's great, but the people are really strange. I don't get home until nine.|イッツ グレイッ、 バッ ザ ピーポゥ ア リーリ ストゥレインジ。 アイ ドウン ゲッ ホウマンティゥ ナイン|すごくいいんだけど、職場の人が本当に変わってて。9時まで家に帰れないの。
+~It's great, and the hours aren't long. I get home at five.|イッツ グレイッ、 アン ズィ アワザーン ローン。 アイ ゲッ ホウマッ ファイヴ|すごくいいし、勤務時間も長くないの。5時に家に帰れるよ。
+~It's great, but the hours are really long. I don't get home until five.|イッツ グレイッ、 バッ ズィ アワザ リーリ ローン。 アイ ドウン ゲッ ホウマンティゥ ファイヴ|すごくいいんだけど、勤務時間が本当に長くて。5時まで家に帰れないの。
+?新しい仕事の困ったところは？|勤務時間が長い|職場の人が変わっている|電車が混んでいる|給料が安い
+!How's ... going? は「〜はどう？」の決まり文句
+!the hours は「勤務時間」。hours are がつながって「アワザ」
+!not ... until nine は「9時になるまで〜しない」＝9時まで帰れない
+105 k 遅れる飛行機|空港で
+M|Excuse me, has the flight to Chicago been delayed?|エクスキューズ ミー ハズ ザ フライト トゥ シカゴ ビーン ディレイド|スキューズ ミ、 ハズ ザ フライッ タ シカーゴウ ビン ディレイッ？|すみません、シカゴ行きの便は遅れていますか？
+F|Yes, I'm afraid it's been delayed by about an hour.|イエス アイム アフレイド イッツ ビーン ディレイド バイ アバウト アン アワー|イェス、 アイマフレイッ イッツ ビン ディレイッ バイ アバウラナワ|はい、申し訳ありませんが、1時間ほど遅れております。
+=1
+~Yes, I'm afraid it's been canceled.|イェス、 アイマフレイッ イッツ ビン キャンスゥド|はい、申し訳ありませんが、欠航になりました。
+~No, it won't be delayed at all.|ノウ、 イッ ウォウン ビ ディレイダローゥ|いいえ、まったく遅れはありません。
+~Yes, I'm afraid it's been delayed by about two hours.|イェス、 アイマフレイッ イッツ ビン ディレイッ バイ アバウッ トゥー アワズ|はい、申し訳ありませんが、2時間ほど遅れております。
+?便はどうなっている？|約1時間遅れている|約2時間遅れている|欠航になった|搭乗口が変わった
+!been delayed は「遅れている」
+!I'm afraid は「残念ながら」。悪い知らせの前置き
+!about an hour は全部つながって「アバウラナワ」
+106 k 乗り換え|駅で
+F|Does this train go to Brooklyn?|ダズ ディス トレイン ゴー トゥ ブルックリン|ダズ ディス チュレイン ゴウ タ ブルックリン？|この電車、ブルックリンに行きますか？
+M|No, you'll have to get off at the next stop and change trains.|ノー ユール ハブ トゥ ゲット オフ アット ザ ネクスト ストップ アンド チェンジ トレインズ|ノウ、 ユゥ ハフタ ゲロファッ ザ ネクス スタッパン チェインジ チュレインズ|いいえ、次の駅で降りて乗り換えないといけませんよ。
+=1
+~No, you'll have to get off at the last stop and take a bus.|ノウ、 ユゥ ハフタ ゲロファッ ザ ラス スタッパン テイカ バス|いいえ、終点で降りてバスに乗らないといけませんよ。
+~Yes, you won't have to change trains.|イェス、 ユ ウォウン ハフタ チェインジ チュレインズ|はい、乗り換えなしで行けますよ。
+~No, you'll have to get on at the next stop and change trains.|ノウ、 ユゥ ハフタ ゲロナッ ザ ネクス スタッパン チェインジ チュレインズ|いいえ、次の駅から乗って乗り換えないといけませんよ。
+?彼女はどうすればいい？|次の駅で降りて乗り換える|このまま乗っていく|終点でバスに乗る|前の駅に戻る
+!get off at は全部つながって「ゲロファッ」。「〜で降りる」
+!change trains は「乗り換える」
+!stop and は p がくっついて「スタッパン」
+107 k 音楽がうるさい|夜の部屋で
+M|Could you turn your music down a little? I'm trying to sleep.|クッド ユー ターン ユア ミュージック ダウン ア リトル。アイム トライイング トゥ スリープ|クジュ ターニュア ミューズィック ダウナ リロゥ？ アイム チュライン タ スリープ|音楽、ちょっと小さくしてくれる？ 寝ようとしてるんだ。
+F|Oh, sorry! I didn't know you were in bed already.|オー ソーリー。アイ ディドント ノウ ユー ワー イン ベッド オールレディ|オウ、 ソーリ！ アイ ディドゥン ノウ ユ ワ イン ベッ オーレリ|あ、ごめん！ もう寝てるって知らなかった。
+=0
+~Could you turn your music up a little? I'm trying to dance.|クジュ ターニュア ミューズィカッパ リロゥ？ アイム チュライン タ ダンス|音楽、ちょっと大きくしてくれる？ 踊ろうとしてるんだ。
+~Could you turn your music down a little? I'm trying to study.|クジュ ターニュア ミューズィック ダウナ リロゥ？ アイム チュライン タ スタディ|音楽、ちょっと小さくしてくれる？ 勉強しようとしてるんだ。
+~You didn't turn your music down. I was trying to sleep.|ユ ディドゥン ターニュア ミューズィック ダウン。 アイ ワズ チュライン タ スリープ|音楽、小さくしてくれなかったね。寝ようとしてたのに。
+?彼が頼んだことは？|音楽の音を小さくする|音楽を大きくする|テレビを消す|静かに勉強する
+!turn ... down は「（音を）小さくする」。up なら「大きくする」
+!down a little は全部つながって「ダウナ リロゥ」
+!I'm trying to は「〜しようとしている」
+108 k 落ち込む友だち|帰り道で
+F|You seem kind of down today. Is everything okay?|ユー シーム カインド オブ ダウン トゥデイ。イズ エブリシング オーケー|ユ スィーム カイナ ダウン トゥデイ。 イズ エヴリスィン オウケイ？|今日ちょっと元気ないね。大丈夫？
+M|Not really. I didn't get the job I applied for.|ノット リアリー。アイ ディドント ゲット ザ ジョブ アイ アプライド フォー|ナッ リーリ。 アイ ディドゥン ゲッ ザ ジャーバイ アプライッ フォー|あんまり。応募してた仕事、だめだったんだ。
+=1
+~Not really. I didn't get the apartment I applied for.|ナッ リーリ。 アイ ディドゥン ゲッ ズィ アパーッメンタイ アプライッ フォー|あんまり。申し込んでたアパート、だめだったんだ。
+~Not really. I'm still waiting to hear about the job.|ナッ リーリ。 アイム スティゥ ウェイリン タ ヒア アバウッ ザ ジャーブ|あんまり。仕事の結果をまだ待ってるんだ。
+~Not really. I lost the job I really liked.|ナッ リーリ。 アイ ロース ザ ジャーバイ リーリ ライクッ|あんまり。すごく好きだった仕事をなくしたんだ。
+?彼が落ち込んでいる理由は？|応募した仕事に受からなかった|アパートの申し込みが通らなかった|仕事を辞めた|まだ結果が来ない
+!down は「元気がない」。kind of down で「ちょっと元気がない」
+!didn't get the job は「仕事がもらえなかった」＝不採用
+!job I は b がくっついて「ジャーバイ」
+109 k お母さんへの電話|夜に
+M|Have you called your mom lately?|ハブ ユー コールド ユア マム レイトリー|ハヴュ コーゥジュア マーム レイッリ？|最近お母さんに電話した？
+F|Not for a couple of weeks. I keep forgetting.|ノット フォー ア カップル オブ ウィークス。アイ キープ フォゲッティング|ナッ フォラ カポゥヴ ウィークス。 アイ キープ ファゲリン|2週間くらいしてない。つい忘れちゃうの。
+M|You should call her tonight. She worries about you.|ユー シュッド コール ハー トゥナイト。シー ウォーリーズ アバウト ユー|ユ シュッ コーラ トゥナイッ。 シ ワーリーザバウチュ|今夜電話しなよ。心配してるよ。
+=1
+~Not for a couple of days. I keep forgetting.|ナッ フォラ カポゥヴ デイズ。 アイ キープ ファゲリン|2、3日してない。つい忘れちゃうの。
+~Yes, I called her last night. I didn't forget.|イェス、 アイ コーゥダ ラス ナイッ。 アイ ディドゥン ファゲッ|うん、ゆうべ電話したよ。忘れなかった。
+~Not for a couple of weeks. I keep losing my phone.|ナッ フォラ カポゥヴ ウィークス。 アイ キープ ルーズィン マイ フォウン|2週間くらいしてない。スマホをよくなくすの。
+?彼女はどのくらいお母さんに電話していない？|2週間くらい|2、3日|2、3か月|ゆうべ電話した
+!lately は「最近」。called your は d と y が混ざって「コーゥジュア」
+!a couple of weeks は「2週間くらい」。つながって「フォラ カポゥヴ ウィークス」
+!keep forgetting は「つい忘れてしまう」
+110 k 閉店時間|電話で
+F|Hi, what time do you close tonight?|ハイ ワット タイム ドゥー ユー クローズ トゥナイト|ハイ、 ワッ タイム ドゥユ クロウズ トゥナイッ？|もしもし、今夜は何時に閉まりますか？
+M|We usually close at ten, but tonight we're closing early, at eight.|ウィー ユージュアリー クローズ アット テン バット トゥナイト ウィー アー クロージング アーリー アット エイト|ウィ ユージュリ クロウザッ テン、 バッ トゥナイッ ウィア クロウズィン アーリ、 アッ エイッ|いつもは10時閉店ですが、今夜は早めの8時に閉めます。
+=1
+~We usually close at ten, and tonight we're closing late, at eleven.|ウィ ユージュリ クロウザッ テン、 アン トゥナイッ ウィア クロウズィン レイッ、 アリレヴン|いつもは10時閉店で、今夜は遅めの11時まで開けています。
+~We usually close at eight, but tonight we're closing at ten.|ウィ ユージュリ クロウザッ エイッ、 バッ トゥナイッ ウィア クロウズィナッ テン|いつもは8時閉店ですが、今夜は10時に閉めます。
+~We usually close at ten, but tonight we won't close early.|ウィ ユージュリ クロウザッ テン、 バッ トゥナイッ ウィ ウォウン クロウズ アーリ|いつもは10時閉店ですが、今夜も早く閉めたりはしません。
+?今夜は何時に閉まる？|8時|10時|11時|閉まらない
+!usually は「いつもは」。but tonight が来たら「今夜は違う」
+!close at は e がくっついて「クロウザッ」
+!closing early は「早めに閉める」。今の形で今夜の予定を言っている
+111 g 料理の腕前|友だちに
+F|I'm not a great cook, but I can make a pretty good pasta if you give me some time.|アイム ノット ア グレイト クック バット アイ キャン メイク ア プリティー グッド パスタ イフ ユー ギブ ミー サム タイム|アイム ナラ グレイッ クック、 バライ クン メイカ プリリ グッ パースタ、 イフュ ギミ サム タイム|料理は得意じゃないけど、時間をくれたら、けっこうおいしいパスタなら作れるよ。
+=0
+~I'm not a great cook, but I can make a pretty good pizza if you give me some time.|アイム ナラ グレイッ クック、 バライ クン メイカ プリリ グッ ピーツァ、 イフュ ギミ サム タイム|料理は得意じゃないけど、時間をくれたら、けっこうおいしいピザなら作れるよ。
+~I'm a great cook, so I can make a pretty good pasta in no time.|アイマ グレイッ クック、 ソウ アイ クン メイカ プリリ グッ パースタ イン ノウ タイム|料理は得意だから、すぐにけっこうおいしいパスタを作れるよ。
+~I'm not a great cook, but I can make a pretty good pasta if you help me.|アイム ナラ グレイッ クック、 バライ クン メイカ プリリ グッ パースタ、 イフュ ヘゥプ ミ|料理は得意じゃないけど、手伝ってくれたら、けっこうおいしいパスタなら作れるよ。
+?彼女が言ったことは？|時間があればパスタなら作れる|料理はとても得意|ピザなら作れる|手伝ってもらえれば作れる
+!not a great cook は「料理が得意ではない」。not a がつながって「ナラ」
+!pretty good は「けっこういい」。pretty の tt がラ行っぽくなって「プリリ」
+!give me は「ギミ」に縮む。if のあとが条件
+112 g 道案内|駅前で
+M|Go straight down this street, turn right at the bank, and you'll see the museum on your left.|ゴー ストレイト ダウン ディス ストリート ターン ライト アット ザ バンク アンド ユール シー ザ ミュージアム オン ユア レフト|ゴウ スチュレイッ ダウン ディス スチュリーッ、 ターン ライラッ ザ バンク、 アン ユゥ スィー ザ ミューズィアモニュア レフッ|この通りをまっすぐ行って、銀行を右に曲がると、左手に美術館が見えますよ。
+=0
+~Go straight down this street, turn left at the bank, and you'll see the museum on your right.|ゴウ スチュレイッ ダウン ディス スチュリーッ、 ターン レフタッ ザ バンク、 アン ユゥ スィー ザ ミューズィアモニュア ライッ|この通りをまっすぐ行って、銀行を左に曲がると、右手に美術館が見えますよ。
+~Go straight down this street, turn right at the park, and you'll see the museum on your left.|ゴウ スチュレイッ ダウン ディス スチュリーッ、 ターン ライラッ ザ パーク、 アン ユゥ スィー ザ ミューズィアモニュア レフッ|この通りをまっすぐ行って、公園を右に曲がると、左手に美術館が見えますよ。
+~Don't go down this street, or you won't see the museum.|ドウン ゴウ ダウン ディス スチュリーッ、 オア ユ ウォウン スィー ザ ミューズィアム|この通りに行くと、美術館は見えませんよ。
+?美術館への行き方は？|まっすぐ行き、銀行を右、左手にある|まっすぐ行き、銀行を左、右手にある|公園を右に曲がる|この通りには行かない
+!right at は t がラ行っぽくなって「ライラッ」
+!on your left は全部つながって「オニュア レフッ」
+!道案内は、動詞（go, turn）と方向（right, left）だけ拾えばOK
+113 g 雨のハワイ|写真を見ながら
+F|We went to Hawaii last summer, but it rained almost every day, so we spent most of the time in the hotel.|ウィー ウェント トゥ ハワイ ラスト サマー バット イット レインド オールモスト エブリー デイ ソー ウィー スペント モスト オブ ザ タイム イン ザ ホテル|ウィ ウェン タ ハワーイ ラス サマ、 バリッ レインド オーモウス エヴリ デイ、 ソウ ウィ スペン モウスタ ザ タイム イン ザ ホウテゥ|去年の夏ハワイに行ったんだけど、ほぼ毎日雨で、ほとんどホテルで過ごしたの。
+=0
+~We went to Hawaii last summer, and it was sunny every day, so we spent most of the time on the beach.|ウィ ウェン タ ハワーイ ラス サマ、 アニッ ワズ サニ エヴリ デイ、 ソウ ウィ スペン モウスタ ザ タイム オン ザ ビーチ|去年の夏ハワイに行ったら、毎日晴れて、ほとんどビーチで過ごしたの。
+~We went to Hawaii last summer, but it rained almost every day, so we spent most of the time shopping.|ウィ ウェン タ ハワーイ ラス サマ、 バリッ レインド オーモウス エヴリ デイ、 ソウ ウィ スペン モウスタ ザ タイム シャーピン|去年の夏ハワイに行ったんだけど、ほぼ毎日雨で、ほとんど買い物してたの。
+~We went to Hawaii last winter, but it rained almost every day, so we spent most of the time in the hotel.|ウィ ウェン タ ハワーイ ラス ウィンタ、 バリッ レインド オーモウス エヴリ デイ、 ソウ ウィ スペン モウスタ ザ タイム イン ザ ホウテゥ|去年の冬ハワイに行ったんだけど、ほぼ毎日雨で、ほとんどホテルで過ごしたの。
+?旅行はどうだった？|雨続きで、ほとんどホテルにいた|毎日晴れてビーチで過ごした|雨の日は買い物をした|風が強かった
+!but のあとに「でも雨だった」、so のあとに「だからホテル」と続く
+!most of the は「モウスタ ザ」。of がほとんど消える
+!almost every day は「ほぼ毎日」。almost の t は消える
+114 g ネットで買った服|友だちに
+M|I bought this jacket online, but when it arrived, it was way too small, so I have to send it back.|アイ ボート ディス ジャケット オンライン バット ウェン イット アライブド イット ワズ ウェイ トゥー スモール ソー アイ ハブ トゥ センド イット バック|アイ ボーッ ディス ジャケロンライン、 バッ ウェニラライヴド、 イッ ワズ ウェイ トゥー スモーゥ、 ソウ アイ ハフタ センディッ バック|このジャケット、ネットで買ったんだけど、届いたら小さすぎて、返品しなきゃいけないんだ。
+=0
+~I bought this jacket online, but when it arrived, it was way too big, so I have to send it back.|アイ ボーッ ディス ジャケロンライン、 バッ ウェニラライヴド、 イッ ワズ ウェイ トゥー ビッグ、 ソウ アイ ハフタ センディッ バック|このジャケット、ネットで買ったんだけど、届いたら大きすぎて、返品しなきゃいけないんだ。
+~I bought this jacket online, and when it arrived, it was just right, so I don't have to send it back.|アイ ボーッ ディス ジャケロンライン、 アン ウェニラライヴド、 イッ ワズ ジャス ライッ、 ソウ アイ ドウン ハフタ センディッ バック|このジャケット、ネットで買って、届いたらちょうどよかったから、返品しなくていいんだ。
+~I bought this jacket at the store, but when I got home, it was way too small, so I have to take it back.|アイ ボーッ ディス ジャケラッ ザ ストア、 バッ ウェナイ ガッ ホウム、 イッ ワズ ウェイ トゥー スモーゥ、 ソウ アイ ハフタ テイキッ バック|このジャケット、お店で買ったんだけど、家で着たら小さすぎて、お店に返しに行かなきゃ。
+?彼はどうする？|小さすぎたので返品する|大きすぎたので返品する|ちょうどいいので返品しない|色が違うので交換する
+!online は「ネットで」。jacket online がつながって「ジャケロンライン」
+!way too small は「小さすぎる」。way で強めている
+!send it back は「返品する」。つながって「センディッ バック」
+115 g 新しいお隣さん|友だちに
+F|My new neighbor seems really nice, but he plays the drums until midnight almost every night.|マイ ニュー ネイバー シームズ リアリー ナイス バット ヒー プレイズ ザ ドラムズ アンティル ミッドナイト オールモスト エブリー ナイト|マイ ヌー ネイバ スィームズ リーリ ナイス、 バリ プレイズ ザ ドゥラムズ アンティゥ ミッナイッ オーモウス エヴリ ナイッ|新しいお隣さん、すごくいい人そうなんだけど、ほぼ毎晩夜中までドラムを叩くの。
+=0
+~My new neighbor seems really nice, but he plays the guitar until midnight almost every night.|マイ ヌー ネイバ スィームズ リーリ ナイス、 バリ プレイズ ザ ギター アンティゥ ミッナイッ オーモウス エヴリ ナイッ|新しいお隣さん、すごくいい人そうなんだけど、ほぼ毎晩夜中までギターを弾くの。
+~My new neighbor seems really nice, and he never plays the drums at night.|マイ ヌー ネイバ スィームズ リーリ ナイス、 アンディ ネヴァ プレイズ ザ ドゥラムズ アッ ナイッ|新しいお隣さん、すごくいい人そうで、夜にドラムを叩いたりもしないの。
+~My new neighbor seems really nice, but she plays the drums until midnight almost every night.|マイ ヌー ネイバ スィームズ リーリ ナイス、 バッ シ プレイズ ザ ドゥラムズ アンティゥ ミッナイッ オーモウス エヴリ ナイッ|新しいお隣さん、すごくいい人そうなんだけど、彼女、ほぼ毎晩夜中までドラムを叩くの。
+?困っていることは？|お隣さんが毎晩遅くまでドラムを叩く|お隣さんがギターを弾く|お隣さんの犬が吠える|お隣さんが感じ悪い
+!seems really nice は「すごくいい人そう」。but のあとが本題
+!but he は h が消えて「バリ」
+!until midnight は「夜中まで」。midnight は「ミッナイッ」
+116 g テストの点数|家族に
+M|I studied really hard for the test, so I was surprised when I only got a sixty.|アイ スタディード リアリー ハード フォー ザ テスト ソー アイ ワズ サプライズド ウェン アイ オンリー ゴット ア シックスティー|アイ スタディッ リーリ ハーッ フォ ザ テス、 ソウ アイ ワズ サプライズッ ウェナイ オウンリ ガラ スィクスティ|テストのためにすごく勉強したから、60点しか取れなくてびっくりした。
+=0
+~I studied really hard for the test, so I was happy when I got a ninety.|アイ スタディッ リーリ ハーッ フォ ザ テス、 ソウ アイ ワズ ハピ ウェナイ ガラ ナインティ|テストのためにすごく勉強したから、90点取れてうれしかった。
+~I didn't study for the test, so I wasn't surprised when I only got a sixty.|アイ ディドゥン スタディ フォ ザ テス、 ソウ アイ ワズン サプライズッ ウェナイ オウンリ ガラ スィクスティ|テストの勉強をしなかったから、60点しか取れなくても驚かなかった。
+~I studied really hard for the test, so I was surprised when I only got a sixteen.|アイ スタディッ リーリ ハーッ フォ ザ テス、 ソウ アイ ワズ サプライズッ ウェナイ オウンリ ガラ スィクスティーン|テストのためにすごく勉強したから、16点しか取れなくてびっくりした。
+?結果はどうだった？|勉強したのに60点だった|90点でうれしかった|勉強しなかったので60点だった|16点だった
+!only got a sixty は「60点しか取れなかった」。only が「〜しか」
+!sixty と sixteen は強さで聞き分ける。sixTEEN は後ろが強く長い
+!got a は t がラ行っぽくなって「ガラ」
+117 g 歩いて通勤|同僚に
+F|I've been trying to walk to work instead of taking the bus, but it's hard to get up early enough.|アイブ ビーン トライイング トゥ ウォーク トゥ ワーク インステッド オブ テイキング ザ バス バット イッツ ハード トゥ ゲット アップ アーリー イナフ|アイヴ ビン チュライン タ ウォーク タ ワーク インステダヴ テイキン ザ バス、 バリッツ ハーッ タ ゲラップ アーリ イナフ|バスじゃなくて歩いて通勤しようとしてるんだけど、早起きするのが大変なの。
+=0
+~I've been trying to bike to work instead of taking the bus, but it's hard to get up early enough.|アイヴ ビン チュライン タ バイク タ ワーク インステダヴ テイキン ザ バス、 バリッツ ハーッ タ ゲラップ アーリ イナフ|バスじゃなくて自転車で通勤しようとしてるんだけど、早起きするのが大変なの。
+~I've been walking to work instead of taking the bus, and it's easy to get up early.|アイヴ ビン ウォーキン タ ワーク インステダヴ テイキン ザ バス、 アニッツ イーズィ タ ゲラップ アーリ|バスじゃなくて歩いて通勤してるけど、早起きも楽だよ。
+~I've been trying to walk to work instead of taking the train, but it's hard to get up early enough.|アイヴ ビン チュライン タ ウォーク タ ワーク インステダヴ テイキン ザ チュレイン、 バリッツ ハーッ タ ゲラップ アーリ イナフ|電車じゃなくて歩いて通勤しようとしてるんだけど、早起きするのが大変なの。
+?彼女が大変だと言っていることは？|早起きすること|歩く道が遠いこと|バスが混むこと|時間を作ること
+!I've been trying to は「ずっと〜しようとしている」
+!instead of は「〜の代わりに」。つながって「インステダヴ」
+!get up early enough は「十分早く起きる」。get up がつながって「ゲラップ」
+118 g 結婚式のスピーチ|友だちに
+M|My sister's getting married in June, and she wants me to give a speech, but I'm terrible at talking in front of people.|マイ シスターズ ゲッティング マリード イン ジューン アンド シー ウォンツ ミー トゥ ギブ ア スピーチ バット アイム テリブル アット トーキング イン フロント オブ ピープル|マイ スィスタズ ゲリン マリーディン ジューン、 アン シ ワンツ ミ タ ギヴァ スピーチ、 バライム テリボゥ アッ トーキン イン フランタヴ ピーポゥ|姉が6月に結婚するんだけど、スピーチを頼まれてて。でも人前で話すのが本当に苦手なんだ。
+=0
+~My sister's getting married in June, and she wants me to take the pictures, but I'm terrible at using cameras.|マイ スィスタズ ゲリン マリーディン ジューン、 アン シ ワンツ ミ タ テイク ザ ピクチャズ、 バライム テリボゥ アッ ユーズィン キャムラズ|姉が6月に結婚するんだけど、写真を頼まれてて。でもカメラが本当に苦手なんだ。
+~My sister got married in June, and I gave a speech, and I'm good at talking in front of people.|マイ スィスタ ガッ マリーディン ジューン、 アナイ ゲイヴァ スピーチ、 アナイム グッダッ トーキン イン フランタヴ ピーポゥ|姉が6月に結婚して、スピーチをしたよ。人前で話すのは得意なんだ。
+~My sister's getting married in July, and she wants me to give a speech, but I'm terrible at talking in front of people.|マイ スィスタズ ゲリン マリーディン ジュライ、 アン シ ワンツ ミ タ ギヴァ スピーチ、 バライム テリボゥ アッ トーキン イン フランタヴ ピーポゥ|姉が7月に結婚するんだけど、スピーチを頼まれてて。でも人前で話すのが本当に苦手なんだ。
+?彼の悩みは？|人前で話すのが苦手なのにスピーチを頼まれた|写真を頼まれたがカメラが苦手|歌を頼まれた|結婚式に行けない
+!getting married は「結婚する予定」。getting の tt がラ行っぽくなって「ゲリン」
+!wants me to は「私に〜してほしい」。give a speech で「スピーチをする」
+!terrible at は「〜が本当に苦手」。but のあとが悩み
+119 g 来ない電話|友だちに
+F|He said he'd call me after the meeting, but it's been three hours and I still haven't heard from him.|ヒー セッド ヒード コール ミー アフター ザ ミーティング バット イッツ ビーン スリー アワーズ アンド アイ スティル ハブント ハード フロム ヒム|ヒ セッディーッ コーゥ ミ アフタ ザ ミーリン、 バリッツ ビン スリー アワズ、 アナイ スティゥ ハヴン ハーッ フロミム|会議のあとに電話するって言ってたのに、もう3時間たって、まだ連絡がないの。
+=0
+~He said he'd call me after the meeting, and he called me three hours later.|ヒ セッディーッ コーゥ ミ アフタ ザ ミーリン、 アニ コーゥッ ミ スリー アワズ レイラ|会議のあとに電話するって言ってて、3時間後にかかってきたよ。
+~He said he'd email me after the meeting, but it's been three hours and I still haven't heard from him.|ヒ セッディーッ イーメイゥ ミ アフタ ザ ミーリン、 バリッツ ビン スリー アワズ、 アナイ スティゥ ハヴン ハーッ フロミム|会議のあとにメールするって言ってたのに、もう3時間たって、まだ連絡がないの。
+~He said he'd call me after the meeting, but it's been three days and I still haven't heard from him.|ヒ セッディーッ コーゥ ミ アフタ ザ ミーリン、 バリッツ ビン スリー デイズ、 アナイ スティゥ ハヴン ハーッ フロミム|会議のあとに電話するって言ってたのに、もう3日たって、まだ連絡がないの。
+?今の状況は？|約束の電話がまだ来ない|3時間後に電話が来た|3日連絡がない|メールを待っている
+!he'd は he would の短い形。「〜するつもりだ」と言っていた
+!it's been three hours は「3時間たった」。but it's がつながって「バリッツ」
+!haven't heard from him は「彼から連絡がない」。from him は「フロミム」
+120 g 免許の更新|家族に
+M|I need to renew my driver's license, but the office is only open on weekdays, so I'll have to take a day off.|アイ ニード トゥ リニュー マイ ドライバーズ ライセンス バット ジ オフィス イズ オンリー オープン オン ウィークデーズ ソー アイル ハブ トゥ テイク ア デイ オフ|アイ ニーッ タ リヌー マイ ドゥライヴァズ ライスンス、 バッ ズィ オーフィスィズ オウンリ オウプノン ウィークデイズ、 ソウ アイゥ ハフタ テイカ デイ オフ|運転免許を更新しなきゃいけないんだけど、窓口が平日しか開いてないから、1日休まないと。
+=0
+~I need to renew my driver's license, and the office is open on weekends, so I won't have to take a day off.|アイ ニーッ タ リヌー マイ ドゥライヴァズ ライスンス、 アン ズィ オーフィスィズ オウプノン ウィーケンズ、 ソウ アイ ウォウン ハフタ テイカ デイ オフ|運転免許を更新しなきゃいけないけど、窓口が週末も開いてるから、休まなくていいんだ。
+~I need to renew my passport, but the office is only open on weekdays, so I'll have to take a day off.|アイ ニーッ タ リヌー マイ パースポーッ、 バッ ズィ オーフィスィズ オウンリ オウプノン ウィークデイズ、 ソウ アイゥ ハフタ テイカ デイ オフ|パスポートを更新しなきゃいけないんだけど、窓口が平日しか開いてないから、1日休まないと。
+~I need to renew my driver's license, but the office is only open in the morning, so I'll have to go in late.|アイ ニーッ タ リヌー マイ ドゥライヴァズ ライスンス、 バッ ズィ オーフィスィズ オウンリ オウプニン ザ モーニン、 ソウ アイゥ ハフタ ゴウ イン レイッ|運転免許を更新しなきゃいけないんだけど、窓口が午前しか開いてないから、遅刻して行かないと。
+?彼はどうする？|仕事を1日休む|週末に行く|早退する|遅刻して行く
+!renew は「更新する」。need to は「ニーッ タ」
+!only open on weekdays は「平日しか開いていない」。only が大事
+!take a day off は「1日休みを取る」。take a がつながって「テイカ」

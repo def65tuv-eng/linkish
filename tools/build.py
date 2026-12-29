@@ -27,11 +27,13 @@ def steps(items):
       for i,d in enumerate(S): d.append(int(l[2+i]) if i<3 else 1 if len(d)>3 and d[3]=='+' else 3)
       s['ch']=[]
     elif l[0]=='c': s['ch'].append(l[2:].split('|'))
+    elif l[0]=='w': s.setdefault('w',[]).append(l[2:].split('|'))
+    elif l[0]=='h': s['hn']=l[2:]
     else:
       x=l[2:].split('|');assert len(x)==3,l
       S.append(x+([int(l[0])] if 'x' in s else ['-',int(l[0])]))
   for s in items:
-    S=s['x']['v'] if 'x' in s else s['d'];t=[d[-1] for d in S];assert t.count(1)>=3 and t.count(2)>=1 and s['ch'],(s['id'],t)
+    S=s['x']['v'] if 'x' in s else s['d'];t=[d[-1] for d in S];assert t.count(1)>=2 and t.count(2)>=1 and s['ch'] and (not 'x' in s or s.get('w') and s.get('hn')),(s['id'],t)
     k=s['d'][s['x']['k']] if 'x' in s else [s['en'].replace('_',' '),s['nv'],s['ja']]
     for f in range(3):
       c=[k[f]]+[d[f] for d in S];assert len(set(c))==len(c),(s['id'],[x for x in c if c.count(x)>1])

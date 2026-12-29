@@ -726,3 +726,501 @@ c have a picnic|ハヴァ ピクニック|ピクニックする
 3 If the weather's nice tomorrow, they could drive up to the lake and have a picnic.|イフ ザ ウェザズ ナイス トゥマロウ、 ゼイ クッ ドゥライヴァップ タ ザ レイカン ハヴァ ピクニック|明日天気がよかったら、あの人たちは湖まで車で行ってピクニックできるね。
 2 If the weather's nice tomorrow, we should drive up to the lake and have a picnic.|イフ ザ ウェザズ ナイス トゥマロウ、 ウィ シュッ ドゥライヴァップ タ ザ レイカン ハヴァ ピクニック|明日天気がよかったら、絶対湖まで車で行ってピクニックしよう。
 2 If the weather's bad tomorrow, we won't drive up to the lake and have a picnic.|イフ ザ ウェザズ バーッ トゥマロウ、 ウィ ウォウン ドゥライヴァップ タ ザ レイカン ハヴァ ピクニック|明日天気が悪かったら、湖へのピクニックはやめよう。
+# 2026-12-29 会話20本と長い文10本、単語とヒント
+91
+T 121
+1 Excuse me, I think you dropped your keys.|スキューズ ミ、 アイ スィンキュ ドゥラップチュア キーズ|すみません、鍵を落としましたよ。
+2 Excuse me, I don't think you dropped your wallet.|スキューズ ミ、 アイ ドウン スィンキュ ドゥラップチュア ワーレッ|すみません、お財布を落としたわけじゃなさそうです。
+c dropped your wallet|ドゥラップチュア ワーレッ|財布を落とした
+c didn't even notice|ディドゥン イーヴン ノウリス|全然気づかなかった
+w drop|落とす
+w wallet|財布
+w notice|気づく
+h 最初のせりふの、最後の2語を聞いて
+92
+T 121
+1 Could you feed the fish while I'm away?|クジュ フィーッ ザ フィッシュ ワイライマウェイ？|留守の間、魚にえさをあげてくれる？
+2 You don't have to feed the cat while I'm away.|ユ ドウン ハフタ フィーッ ザ キャッ ワイライマウェイ|留守の間、猫にえさはあげなくていいよ。
+c feed the cat|フィーッ ザ キャッ|猫にえさをやる
+c while I'm away|ワイライマウェイ|留守の間
+w feed|えさをやる
+w away|留守で、離れて
+w be gone|留守にする
+h 最初のせりふの動詞と、そのあとを聞いて
+93
+T 121
+1 I've got a headache. I think I'm going to take some medicine.|アイヴ ガラ ヘデイク。 アイ スィンカイム ガナ テイク サム メディスン|頭が痛くて。薬を飲もうと思う。
+2 I've got a headache, but I'm not going to go home early.|アイヴ ガラ ヘデイク、 バライム ナッ ガナ ゴウ ホウム アーリ|頭が痛いけど、早めには帰らないよ。
+c got a headache|ガラ ヘデイク|頭が痛い
+c go home early|ゴウ ホウム アーリ|早めに帰る
+w headache|頭痛
+w early|早く
+w look good|元気そうに見える
+h 2つ目のせりふの going to のあとを聞いて
+94
+T 213
+1 Don't worry about it. It's free tonight.|ドウン ワーリ アバウリッ。 イッツ フリー トゥナイッ|気にしないで。今夜は無料なの。
+1 Don't talk about it. It's on me tonight.|ドウン トーカバウリッ。 イッツォン ミ トゥナイッ|その話はやめて。今夜は私のおごり。
+2 You should worry about it. It's not on me tonight.|ユ シュッ ワーリ アバウリッ。 イッツ ナロン ミ トゥナイッ|ちゃんと気にして。今夜はおごりじゃないよ。
+c it's on me|イッツォン ミ|私のおごり
+c split the bill|スプリッ ザ ビゥ|割り勘にする
+w split|分ける
+w bill|勘定
+w owe|借りがある
+h 2つ目のせりふの It's on のあとを聞いて
+95
+T 121
+1 I'm so sorry. I missed the train. Just go in without me.|アイム ソウ ソーリ。 アイ ミスッ ザ チュレイン。 ジャス ゴウ イン ウィザウッ ミ|ほんとごめん。電車に乗り遅れた。先に入ってて。
+2 I'm so sorry. I overslept. Don't go in without me.|アイム ソウ ソーリ。 アイ オウヴァスレプッ。 ドウン ゴウ イン ウィザウッ ミ|ほんとごめん。寝坊した。先に入らないで。
+c overslept|オウヴァスレプッ|寝坊した
+c go in without me|ゴウ イン ウィザウッ ミ|先に入って
+w oversleep|寝坊する
+w without|〜なしで
+h 2つ目のせりふの最後の文を聞いて
+96
+T 123
+1 I'm free in the morning, but I can't stay after lunch.|アイム フリー イン ザ モーニン、 バライ キャーン ステイ アフタ ランチ|午前はあいてるけど、お昼のあとはいられないよ。
+1 I'm busy in the morning, but I can bring you lunch.|アイム ビズィ イン ザ モーニン、 バライ クン ブリンギュ ランチ|午前は忙しいけど、お昼ごはんを持っていけるよ。
+2 I was busy in the morning, but I came over after lunch.|アイ ワズ ビズィ イン ザ モーニン、 バライ ケイモウヴァ アフタ ランチ|午前は忙しかったけど、お昼のあとに行ったよ。
+c could use some help|クッ ユーズ サム ヘゥプ|手伝ってもらえると助かる
+c come over after lunch|カモウヴァ アフタ ランチ|お昼のあとに行く
+w move|引っ越し
+w come over|（家に）来る、行く
+w free|ひまな
+h 2つ目のせりふの but のあとを聞いて
+97
+T 121
+1 Of course. What size would you like?|オヴ コース。 ワッ サイズ ウジュ ライク？|かしこまりました。サイズはどうなさいますか？
+2 Of course. What should we write on it?|オヴ コース。 ワッ シュッウィ ライロニッ？|かしこまりました。何と書いたらいいでしょう？
+c order a birthday cake|オーダラ バースデイ ケイク|誕生日ケーキを注文する
+c write on it|ライロニッ|その上に書く
+w order|注文する
+w write|書く
+h 2つ目のせりふの like us to のあとの動詞を聞いて
+98
+T 112
+1 Wait, did you turn off the lights when we left?|ウェイッ、 ディジュ ターノフ ザ ライツ ウェン ウィ レフッ？|待って、出るとき電気消した？
+2 Wait, didn't you lock the door when we left?|ウェイッ、 ディドゥンチュ ラック ザ ドア ウェン ウィ レフッ？|待って、出るとき玄関の鍵閉めなかったの？
+c lock the door|ラック ザ ドア|鍵を閉める
+c we'd better go back|ウィッ ベラ ゴウ バック|戻ったほうがいい
+w lock|鍵を閉める
+w left|出た（leave の過去）
+w had better|〜したほうがいい
+h 最後のせりふの We'd better のあとを聞いて
+99
+T 123
+1 How about a nice pair of shoes? He's always complaining that his feet hurt.|ハウバウラ ナイス ペアラヴ シューズ？ ヒーズ オーウェイズ カンプレイニン ザリズ フィーッ ハーッ|いい靴はどう？ お父さん、いつも足が痛いって言ってるし。
+1 How about a nice pair of gloves? He's always losing them.|ハウバウラ ナイス ペアラヴ グラヴズ？ ヒーズ オーウェイズ ルーズィン ゼム|いい手袋はどう？ お父さん、いつもなくしてるし。
+2 How about a nice pair of gloves? He was complaining that his hands were cold.|ハウバウラ ナイス ペアラヴ グラヴズ？ ヒ ワズ カンプレイニン ザリズ ハンズ ワ コウルド|いい手袋はどう？ お父さん、手が冷たいって言ってたよ。
+c how about a|ハウバウラ|〜はどう？
+c pair of gloves|ペアラヴ グラヴズ|手袋1組
+w gloves|手袋
+w complain|文句を言う
+w pair|1組
+h 2つ目のせりふの最初の文の、最後の単語を聞いて
+100
+T 123
+1 I'll try, but I might need a little more help.|アイゥ チュライ、 バライ マイッ ニーダ リロゥ モア ヘゥプ|やってみますけど、もう少し手伝いが必要かもしれません。
+1 I'll try, but I might need a couple more hours.|アイゥ チュライ、 バライ マイッ ニーダ カポゥ モア アワズ|やってみますけど、あと2、3時間必要かもしれません。
+2 I tried, but I needed a couple more days.|アイ チュライッ、 バライ ニーディラ カポゥ モア デイズ|やってみたんですけど、あと2、3日必要でした。
+c by Friday|バイ フライデイ|金曜までに
+c a couple more days|ア カポゥ モア デイズ|あと2、3日
+w report|報告書
+w might|〜かもしれない
+w a couple|2、3の
+h 2つ目のせりふの but のあとを聞いて
+101
+T 121
+1 You should take an umbrella. It's supposed to rain this evening.|ユ シュッ テイカナンブレラ。 イッツ サポウスタ レイン ディス イーヴニン|傘を持っていったほうがいいよ。夕方は雨らしいから。
+2 You should have taken an umbrella. It rained this afternoon.|ユ シュダ テイクナナンブレラ。 イッ レインッ ディサフタヌーン|傘を持っていけばよかったのに。午後は雨だったよ。
+c supposed to rain|サポウスタ レイン|雨が降るらしい
+c take an umbrella|テイカナンブレラ|傘を持っていく
+w umbrella|傘
+w supposed to|〜らしい、〜のはず
+w afternoon|午後
+h 最初のせりふの2つ目の文の、to のあとを聞いて
+102
+T 121
+1 Hmm, it's actually a little too cold already.|ン、 イッツ アクチュリ ア リロゥ トゥー コウルド オーレリ|うーん、むしろもう冷めちゃってる。
+2 Hmm, it was a little too salty yesterday.|ン、 イッ ワザ リロゥ トゥー ソーゥティ イェスタデイ|うーん、昨日のはちょっとしょっぱすぎたね。
+c needs more salt|ニーズ モア ソーゥ|塩が足りない
+c too salty|トゥー ソーゥティ|しょっぱすぎる
+w taste|味見する
+w salt / salty|塩／しょっぱい
+w actually|実は、むしろ
+h 2つ目のせりふの too のあとを聞いて
+103
+T 123
+1 He just went to a meeting. He'll be back in an hour.|ヒ ジャス ウェン タ ア ミーリン。 ヒゥ ビ バッキナナワ|ちょうど会議に行ったよ。1時間で戻るって。
+1 He just went out for coffee. He'll be back in a few hours.|ヒ ジャス ウェンタウッ フォ コーフィ。 ヒゥ ビ バッキナ フュー アワズ|ちょうどコーヒーを買いに出たよ。数時間で戻るって。
+2 He's going out for coffee. He'll be back in a few minutes.|ヒーズ ゴウイナウッ フォ コーフィ。 ヒゥ ビ バッキナ フュー ミニッツ|これからコーヒーを買いに出るって。数分で戻るよ。
+c went out for coffee|ウェンタウッ フォ コーフィ|コーヒーを買いに出た
+c back in a few minutes|バッキナ フュー ミニッツ|数分で戻る
+w boss|上司
+w a few|少しの
+h 2つ目のせりふの1つ目の文の for のあとを聞いて
+104
+T 121
+1 It's great, but the train is really crowded. I don't get home until nine.|イッツ グレイッ、 バッ ザ チュレイニズ リーリ クラウディッ。 アイ ドウン ゲッ ホウマンティゥ ナイン|すごくいいんだけど、電車が本当に混んでて。9時まで家に帰れないの。
+2 It was great, but the hours were really long. I didn't get home until nine.|イッ ワズ グレイッ、 バッ ズィ アワズ ワ リーリ ローン。 アイ ディドゥン ゲッ ホウマンティゥ ナイン|すごくよかったんだけど、勤務時間が本当に長くて。9時まで家に帰れなかったの。
+c the hours are really long|ズィ アワザ リーリ ローン|勤務時間が本当に長い
+c don't get home until nine|ドウン ゲッ ホウマンティゥ ナイン|9時まで家に帰れない
+w job|仕事
+w hours|勤務時間
+w until|〜まで
+h 2つ目のせりふの but のあとを聞いて
+105
+T 121
+1 Yes, I'm afraid it's been moved to another gate.|イェス、 アイマフレイッ イッツ ビン ムーヴッ タ アナザ ゲイッ|はい、申し訳ありませんが、別の搭乗口に変わりました。
+2 Yes, I'm afraid it might be delayed by about an hour.|イェス、 アイマフレイッ イッ マイッ ビ ディレイッ バイ アバウラナワ|はい、申し訳ありませんが、1時間ほど遅れるかもしれません。
+c been delayed|ビン ディレイッ|遅れている
+c about an hour|アバウラナワ|1時間くらい
+w flight|便、飛行機
+w delayed|遅れた
+w I'm afraid|残念ながら
+h 2つ目のせりふの by のあとを聞いて
+106
+T 121
+1 No, you'll have to get off at the next stop and walk.|ノウ、 ユゥ ハフタ ゲロファッ ザ ネクス スタッパン ウォーク|いいえ、次の駅で降りて歩かないといけませんよ。
+2 No, you should have gotten off at the last stop.|ノウ、 ユ シュダ ガットゥノファッ ザ ラス スタップ|いいえ、前の駅で降りるべきでしたね。
+c get off at the next stop|ゲロファッ ザ ネクス スタップ|次の駅で降りる
+c change trains|チェインジ チュレインズ|乗り換える
+w get off|降りる
+w stop|駅、停留所
+w change|乗り換える
+h 2つ目のせりふの have to のあとの動詞を聞いて
+107
+T 112
+1 Could you turn your TV off? I'm trying to sleep.|クジュ ターニュア ティーヴィー オフ？ アイム チュライン タ スリープ|テレビ、消してくれる？ 寝ようとしてるんだ。
+2 Should I turn my music down a little? Are you trying to sleep?|シュダイ ターン マイ ミューズィック ダウナ リロゥ？ アユ チュライン タ スリープ？|音楽、ちょっと小さくしようか？ 寝ようとしてる？
+c turn your music down|ターニュア ミューズィック ダウン|音楽を小さくする
+c trying to sleep|チュライン タ スリープ|寝ようとしている
+w turn down|（音を）小さくする
+w try to|〜しようとする
+h 最初のせりふの music のあとを聞いて。down か up か
+108
+T 121
+2 Really. I got the job I applied for.|リーリ。 アイ ガッ ザ ジャーバイ アプライッ フォー|うん。応募してた仕事、受かったんだ。
+3 Not really. She didn't get the job she applied for.|ナッ リーリ。 シ ディドゥン ゲッ ザ ジャーブ シ アプライッ フォー|あんまり。彼女、応募してた仕事がだめだったんだ。
+c didn't get the job|ディドゥン ゲッ ザ ジャーブ|仕事に受からなかった
+c applied for|アプライッ フォー|応募した
+w apply for|応募する、申し込む
+w down|元気がない
+h 2つ目のせりふの didn't get のあとを聞いて
+109
+T 121
+1 Not for a couple of months. I keep forgetting.|ナッ フォラ カポゥヴ マンス。 アイ キープ ファゲリン|2、3か月してない。つい忘れちゃうの。
+2 Not for a couple of weeks. I'll call her tomorrow.|ナッ フォラ カポゥヴ ウィークス。 アイゥ コーラ トゥマロウ|2週間くらいしてない。明日電話するね。
+c a couple of weeks|ア カポゥヴ ウィークス|2週間くらい
+c keep forgetting|キープ ファゲリン|つい忘れてしまう
+w lately|最近
+w keep ~ing|〜し続ける
+w worry|心配する
+h 2つ目のせりふの最初の文を聞いて
+110
+T 112
+1 We usually close at ten, but tonight we're opening late, at eight.|ウィ ユージュリ クロウザッ テン、 バッ トゥナイッ ウィア オウプニン レイッ、 アッ エイッ|いつもは10時閉店ですが、今夜は遅めの8時に開けます。
+2 We used to close at ten, but now we close early, at eight.|ウィ ユーストゥ クロウザッ テン、 バッ ナウ ウィ クロウザーリ、 アッ エイッ|前は10時閉店でしたが、今は早めの8時に閉めています。
+c close at ten|クロウザッ テン|10時に閉まる
+c closing early|クロウズィン アーリ|早めに閉める
+w usually|いつもは
+w close|閉まる
+w early|早く
+h 2つ目のせりふの but tonight のあとを聞いて
+111
+T 121
+1 I'm not a great cook, but I can buy a pretty good pasta if you give me some time.|アイム ナラ グレイッ クック、 バライ クン バイ ア プリリ グッ パースタ、 イフュ ギミ サム タイム|料理は得意じゃないけど、時間をくれたら、けっこうおいしいパスタなら買ってこられるよ。
+2 I'm not a great cook, and I can't make a good pasta even if you give me some time.|アイム ナラ グレイッ クック、 アナイ キャーン メイカ グッ パースタ、 イーヴニフュ ギミ サム タイム|料理は得意じゃないし、時間をもらってもおいしいパスタは作れないよ。
+c not a great cook|ナラ グレイッ クック|料理が得意ではない
+c pretty good pasta|プリリ グッ パースタ|けっこうおいしいパスタ
+w cook|料理する人
+w pretty good|けっこういい
+h but のあとの make のあとと、if のあとを聞いて
+112
+T 112
+1 Go straight down this street, turn right at the bank, and you'll see the station on your left.|ゴウ スチュレイッ ダウン ディス スチュリーッ、 ターン ライラッ ザ バンク、 アン ユゥ スィー ザ ステイシュノニュア レフッ|この通りをまっすぐ行って、銀行を右に曲がると、左手に駅が見えますよ。
+2 You should have turned right at the bank to see the museum.|ユ シュダ ターンッ ライラッ ザ バンク タ スィー ザ ミューズィアム|美術館に行くなら、銀行を右に曲がるべきでしたね。
+c turn right at the bank|ターン ライラッ ザ バンク|銀行を右に曲がる
+c on your left|オニュア レフッ|左手に
+w straight|まっすぐ
+w turn right|右に曲がる
+w museum|美術館、博物館
+h turn のあとの right か left と、最後の left か right を聞いて
+113
+T 211
+1 We went to Hawaii last summer, but it was windy almost every day, so we spent most of the time in the hotel.|ウィ ウェン タ ハワーイ ラス サマ、 バリッ ワズ ウィンディ オーモウス エヴリ デイ、 ソウ ウィ スペン モウスタ ザ タイム イン ザ ホウテゥ|去年の夏ハワイに行ったんだけど、ほぼ毎日風が強くて、ほとんどホテルで過ごしたの。
+2 We're going to Hawaii next summer, but it might rain every day.|ウィア ゴウイン タ ハワーイ ネクス サマ、 バリッ マイッ レイン エヴリ デイ|来年の夏ハワイに行くけど、毎日雨かもしれない。
+c rained almost every day|レインド オーモウス エヴリ デイ|ほぼ毎日雨だった
+c spent most of the time|スペン モウスタ ザ タイム|ほとんどの時間を過ごした
+w spend (spent)|過ごす（過ごした）
+w almost|ほとんど
+w most of|〜のほとんど
+h but と so のあとを聞いて
+114
+T 121
+1 I bought this jacket online, but when it arrived, it was the wrong color, so I have to send it back.|アイ ボーッ ディス ジャケロンライン、 バッ ウェニラライヴド、 イッ ワズ ザ ローン カラ、 ソウ アイ ハフタ センディッ バック|このジャケット、ネットで買ったんだけど、届いたら色が違って、返品しなきゃいけないんだ。
+2 I'm going to buy this jacket online, but if it's too small, I'll send it back.|アイム ガナ バイ ディス ジャケロンライン、 バリフィッツ トゥー スモーゥ、 アイゥ センディッ バック|このジャケット、ネットで買うつもり。小さすぎたら返品するよ。
+c way too small|ウェイ トゥー スモーゥ|小さすぎる
+c send it back|センディッ バック|返品する
+w online|ネットで
+w arrive|届く
+w send back|送り返す
+h but のあとの too のあとを聞いて
+115
+T 123
+1 My new neighbor seems really nice, but he plays the drums until noon almost every day.|マイ ヌー ネイバ スィームズ リーリ ナイス、 バリ プレイズ ザ ドゥラムズ アンティゥ ヌーン オーモウス エヴリ デイ|新しいお隣さん、すごくいい人そうなんだけど、ほぼ毎日お昼までドラムを叩くの。
+1 My new neighbor seems really nice, but his dog barks until midnight almost every night.|マイ ヌー ネイバ スィームズ リーリ ナイス、 バリズ ドーグ バークス アンティゥ ミッナイッ オーモウス エヴリ ナイッ|新しいお隣さん、すごくいい人そうなんだけど、犬がほぼ毎晩夜中まで吠えるの。
+2 My new neighbor seemed really nice, but he played the drums until midnight last night.|マイ ヌー ネイバ スィームド リーリ ナイス、 バリ プレイッ ザ ドゥラムズ アンティゥ ミッナイッ ラス ナイッ|新しいお隣さん、すごくいい人そうだったけど、ゆうべ夜中までドラムを叩いてたの。
+c plays the drums|プレイズ ザ ドゥラムズ|ドラムを叩く
+c until midnight|アンティゥ ミッナイッ|夜中まで
+w neighbor|隣の人
+w midnight|夜中の12時
+w seem|〜のように見える
+h but のあとを聞いて
+116
+T 121
+1 I studied really hard for the test, so I was surprised when I got a hundred.|アイ スタディッ リーリ ハーッ フォ ザ テス、 ソウ アイ ワズ サプライズッ ウェナイ ガラ ハンドゥレッ|テストのためにすごく勉強したから、100点でびっくりした。
+2 I'll study really hard for the test, so I won't be surprised if I get a sixty.|アイゥ スタディ リーリ ハーッ フォ ザ テス、 ソウ アイ ウォウン ビ サプライズッ イファイ ゲラ スィクスティ|テストのためにすごく勉強するから、60点でも驚かないよ。
+c studied really hard|スタディッ リーリ ハーッ|すごく勉強した
+c only got a sixty|オウンリ ガラ スィクスティ|60点しか取れなかった
+w test|テスト
+w surprised|驚いた
+w only|〜だけ、〜しか
+h when のあとの only got a のあとを聞いて
+117
+T 121
+1 I've been trying to walk to work instead of taking the bus, but it's hard to find the time.|アイヴ ビン チュライン タ ウォーク タ ワーク インステダヴ テイキン ザ バス、 バリッツ ハーッ タ ファイン ザ タイム|バスじゃなくて歩いて通勤しようとしてるんだけど、時間を作るのが大変なの。
+2 I'm going to walk to work instead of taking the bus, so I'll have to get up early.|アイム ガナ ウォーク タ ワーク インステダヴ テイキン ザ バス、 ソウ アイゥ ハフタ ゲラップ アーリ|バスじゃなくて歩いて通勤するつもりだから、早起きしなきゃ。
+c walk to work|ウォーク タ ワーク|歩いて通勤する
+c instead of taking the bus|インステダヴ テイキン ザ バス|バスに乗る代わりに
+w instead of|〜の代わりに
+w get up|起きる
+w enough|十分に
+h but のあとの hard to のあとを聞いて
+118
+T 121
+1 My sister's getting married in June, and she wants me to sing a song, but I'm terrible at singing in front of people.|マイ スィスタズ ゲリン マリーディン ジューン、 アン シ ワンツ ミ タ スィンガ ソーン、 バライム テリボゥ アッ スィンギン イン フランタヴ ピーポゥ|姉が6月に結婚するんだけど、歌を頼まれてて。でも人前で歌うのが本当に苦手なんだ。
+2 My sister's getting married in June, but she doesn't want me to give a speech.|マイ スィスタズ ゲリン マリーディン ジューン、 バッ シ ダズン ワン ミ タ ギヴァ スピーチ|姉が6月に結婚するけど、スピーチはしなくていいって。
+3 My brother's getting married in June, and he wants me to give a speech, but I'm terrible at talking in front of people.|マイ ブラザズ ゲリン マリーディン ジューン、 アニ ワンツ ミ タ ギヴァ スピーチ、 バライム テリボゥ アッ トーキン イン フランタヴ ピーポゥ|兄が6月に結婚するんだけど、スピーチを頼まれてて。でも人前で話すのが本当に苦手なんだ。
+c give a speech|ギヴァ スピーチ|スピーチをする
+c terrible at talking|テリボゥ アッ トーキン|話すのが苦手
+w get married|結婚する
+w speech|スピーチ
+w in front of|〜の前で
+h wants me to のあとと、terrible at のあとを聞いて
+119
+T 211
+1 He said he'd call me after lunch, but it's been three hours and I still haven't heard from him.|ヒ セッディーッ コーゥ ミ アフタ ランチ、 バリッツ ビン スリー アワズ、 アナイ スティゥ ハヴン ハーッ フロミム|お昼のあとに電話するって言ってたのに、もう3時間たって、まだ連絡がないの。
+2 He said he couldn't call me after the meeting, so I'm not waiting for him.|ヒ セッディ クドゥン コーゥ ミ アフタ ザ ミーリン、 ソウ アイム ナッ ウェイリン フォリム|会議のあとは電話できないって言ってたから、待ってないよ。
+3 She said she'd call me after the meeting, but it's been three hours and I still haven't heard from her.|シ セッ シーッ コーゥ ミ アフタ ザ ミーリン、 バリッツ ビン スリー アワズ、 アナイ スティゥ ハヴン ハーッ フロマ|彼女、会議のあとに電話するって言ってたのに、もう3時間たって、まだ連絡がないの。
+c he'd call me|ヒーッ コーゥ ミ|電話するつもりだと
+c haven't heard from him|ハヴン ハーッ フロミム|彼から連絡がない
+w meeting|会議
+w hear from|〜から連絡がある
+w still|まだ
+h but のあとを聞いて
+120
+T 211
+1 I need to renew my driver's license, but the office is only open on weekdays, so I'll have to leave work early.|アイ ニーッ タ リヌー マイ ドゥライヴァズ ライスンス、 バッ ズィ オーフィスィズ オウンリ オウプノン ウィークデイズ、 ソウ アイゥ ハフタ リーヴ ワーク アーリ|運転免許を更新しなきゃいけないんだけど、窓口が平日しか開いてないから、早退しないと。
+2 I renewed my driver's license, but the office was only open on weekdays, so I had to take a day off.|アイ リヌーッ マイ ドゥライヴァズ ライスンス、 バッ ズィ オーフィス ワズ オウンリ オウプノン ウィークデイズ、 ソウ アイ ハッ タ テイカ デイ オフ|運転免許を更新したんだけど、窓口が平日しか開いてなかったから、1日休んだよ。
+c renew my driver's license|リヌー マイ ドゥライヴァズ ライスンス|運転免許を更新する
+c take a day off|テイカ デイ オフ|1日休みを取る
+w renew|更新する
+w weekdays|平日
+w day off|休み
+h so のあとを聞いて
+51
+w wrong|間違った
+w train|電車
+w kidding|冗談を言っている
+h 2つ目のせりふの got on のあとを聞いて
+52
+w last piece|最後のひと切れ
+w brother|兄弟
+w told me to|〜するように言った
+h 最後のせりふの I did. を聞き逃さないで
+53
+w still|まだ
+w work late|残業する
+w bring|持ってくる
+h 2つ目のせりふの but のあとを聞いて
+54
+w keys|鍵
+w check|確かめる
+w leave (left)|置いたままにする（した）
+h 最後のせりふの2つ目の文を聞いて
+55
+w move out|引っ越す
+w need a hand|手伝いがほしい
+w meant|〜という意味だった
+h 最後のせりふの I meant のあとを聞いて
+56
+w interview|面接
+w pretty well|けっこううまく
+w not yet|まだ
+h 最後のせりふの Don't のあとを聞いて
+57
+w last night|ゆうべ
+w owner|飼い主
+w scary|怖い
+h 最後のせりふの but のあとを聞いて
+58
+w bagel|ベーグル
+w to go|持ち帰り
+w in a minute|すぐに
+h 2つ目と3つ目のせりふを聞いて。to go か here か
+59
+w familiar|見覚えがある
+w boss|上司
+w go out with|付き合う
+h 最後のせりふの went out with を聞いて
+60
+w scarf|スカーフ
+w birthday|誕生日
+w wait|待って
+h 3つ目のせりふを聞いて。彼が知らなかったことは？
+61
+w fall asleep|寝てしまう
+w couch|ソファ
+w was going to|〜するつもりだった
+h but のあとを聞いて
+62
+w tell him|彼に言う
+w have got to|〜しなきゃいけない
+h just のあとを聞いて
+63
+w worry|心配する
+w be up all night|一晩中起きている
+h but のあとを聞いて
+64
+w pick up|買ってくる
+w on your way home|帰り道に
+w almost out|もうすぐなくなる
+h 最初の文の pick up のあとを聞いて
+65
+w say to|〜に言う
+w talk to|〜と話す
+w at all|全然
+h but のあとを聞いて
+66
+w the look on his face|彼の表情
+w quit|辞める
+w should have seen|見せたかった
+h when のあとを聞いて
+67
+w a lot of time|たっぷりの時間
+w turn out|実は〜だとわかる
+w due|締め切りの
+h but のあとの due のあとを聞いて
+68
+w be about to|ちょうど〜するところ
+w lights|電気
+w go out (went out)|消える（消えた）
+h when のあとを聞いて
+69
+w help out|手伝う
+w out of here|ここを出る
+w in five minutes|5分後に
+h but のあとを聞いて
+70
+w already|もう
+w a quarter to nine|9時15分前（8時45分）
+h but のあとの a quarter to のあとを聞いて
+71
+w borrow|借りる
+w fill up|満タンにする
+w deal|それで決まり
+h 2つ目のせりふの have to のあとを聞いて
+72
+w fall asleep|寝てしまう
+w halfway through|途中で
+w kidding|冗談を言っている
+h 2つ目のせりふの I のあとを聞いて
+73
+w party|パーティー
+w make it|来られる、間に合う
+w until|〜まで
+h 最後のせりふの come by after を聞いて
+74
+w lost|迷った
+w turn left|左に曲がる
+w ago|〜前
+h 最後のせりふを聞いて。何が言いたい？
+75
+w out sick|病気で休み
+w message|伝言
+h 2つ目のせりふの最初の文を聞いて
+76
+w different|違う
+w cut|切る
+w great|すてきな
+h 2つ目のせりふの got it のあとを聞いて
+77
+w finish|終える
+w copy|写す
+w almost|ほとんど
+h 最後のせりふの Can I のあとを聞いて
+78
+w pouring|どしゃ降り
+w umbrella|傘
+w lose (lost)|なくす（なくした）
+h 2つ目のせりふと、最後の how を聞いて
+79
+w smell|におい
+w burn|焦げる
+w order|注文する
+h 最後のせりふの just のあとを聞いて
+80
+w sit|座る
+w save|（席を）取っておく
+w another|ほかの
+h 2つ目のせりふの saving it for のあとを聞いて
+81
+w alarm|目覚まし
+w go off|鳴る
+w station|駅
+h so のあとを聞いて
+82
+w reservation|予約
+w table|席
+w someone else|ほかの人
+h but のあとを聞いて
+83
+w If I were you|ぼくだったら
+w boss|上司
+w decision|決めること
+h I'd のあとを聞いて
+84
+w in ages|ずっと長いあいだ
+w be up to|（最近）している
+h 2つ目の文全体を聞いて
+85
+w sister|姉、妹
+w already|もう
+w take (took)|連れていく（連れていった）
+h but のあとを聞いて
+86
+w bigger place|広い家
+w parents|両親
+w live with|一緒に住む
+h because のあとを聞いて
+87
+w sign up|入会する
+w gym|ジム
+w twice|2回
+h but のあとの only を聞いて
+88
+w stuck|動けない
+w traffic|渋滞
+w go ahead|どうぞ（先に）
+h 2つ目の文を聞いて
+89
+w do the dishes|皿を洗う
+w later|あとで
+w never|全然〜しない
+h he just says のあとを聞いて
+90
+w weather|天気
+w lake|湖
+w picnic|ピクニック
+h we could のあとを聞いて
